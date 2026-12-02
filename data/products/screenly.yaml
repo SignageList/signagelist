@@ -65,6 +65,11 @@ compliance:
     status: certified
     source: https://www.screenly.io/security/
     checked: 2026-11
+  wcag:
+    status: in_progress
+    detail: 2.2 AA (release notes call 26.11.7 a big step toward it)
+    source: https://www.screenly.io/releases/screenly/26.11.7/keyboard-and-screen-readers/
+    checked: 2026-12
 notes: []
 reviews:
   g2:
