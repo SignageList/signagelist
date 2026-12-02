@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 268" fill="none">
+  <defs>
+    <linearGradient id="rm-front" x1="160" y1="250" x2="390" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6b35f2"/>
+      <stop offset=".55" stop-color="#3f6bff"/>
+      <stop offset="1" stop-color="#16d6f5"/>
+    </linearGradient>
+    <linearGradient id="rm-glass" x1="170" y1="30" x2="380" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e6e2ff"/>
+      <stop offset="1" stop-color="#cdeeff"/>
+    </linearGradient>
+    <linearGradient id="rm-mid" x1="80" y1="0" x2="200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4f5a78"/>
+      <stop offset="1" stop-color="#7d88a6" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="rm-back" x1="10" y1="0" x2="110" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8f97a8"/>
+      <stop offset="1" stop-color="#b8bfcc" stop-opacity=".6"/>
+    </linearGradient>
+  </defs>
+  <path d="M14 78 L112 96 L112 172 L14 190 Z" stroke="url(#rm-back)" stroke-width="15" stroke-linejoin="round"/>
+  <path d="M84 48 L206 74 L206 194 L84 220 Z" stroke="url(#rm-mid)" stroke-width="15" stroke-linejoin="round"/>
+  <path d="M170 20 L378 74 Q388 77 388 87 L388 181 Q388 191 378 194 L170 248 Q160 250 160 240 L160 28 Q160 18 170 20 Z" fill="url(#rm-glass)" stroke="url(#rm-front)" stroke-width="17" stroke-linejoin="round"/>
+</svg>
