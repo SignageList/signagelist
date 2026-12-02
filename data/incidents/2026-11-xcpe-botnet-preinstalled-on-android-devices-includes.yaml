@@ -1,0 +1,14 @@
+date: "2026-11-02"
+title: "XCPE botnet preinstalled on Android devices includes digital signage systems"
+location: "Global"
+country: "Global"
+sector: other
+type: malware
+summary: "Google's Threat Intelligence Group and partners took down the XCPE botnet, which ran on more than 1.3 million Android TV set-top boxes. The malware came preinstalled and rented out the owner's internet connection as a proxy and committed ad fraud. Google attributes it with high confidence to the Chinese device maker Videostrong Technology. Google's report lists digital signage systems among the other Android-based products carrying the same malware, next to telehealth devices and karaoke machines. No signage brand, model or device count is given."
+sources:
+  - url: "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet"
+    publisher: "Google Threat Intelligence Group"
+    title: "Shutting the Door on the XCPE Botnet"
+  - url: "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/"
+    publisher: "Krebs on Security"
+    title: "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies"
