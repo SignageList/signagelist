@@ -1,0 +1,23 @@
+date: "2026-11-19"
+title: "ScreenTinker stored XSS in kiosk page buttons can hijack an admin session (CVE-2026-132752)"
+location: "Global"
+country: "Global"
+sector: vendor
+type: vulnerability
+summary: "ScreenTinker before 3.2.4 lets a user with kiosk page edit rights store a javascript: URL in a page button. When an administrator activates the button, the script runs in the dashboard's origin, which can hijack the session and give full control of the instance. VulnCheck scores it 5.4 under CVSS 3.1. The fix is in version 3.2.4."
+products:
+  - "ScreenTinker"
+cve:
+  - CVE-2026-132752
+related_products:
+  - screentinker
+sources:
+  - url: "https://nvd.nist.gov/vuln/detail/CVE-2026-132752"
+    publisher: "NIST NVD"
+    title: "CVE-2026-132752"
+  - url: "https://github.com/screentinker/screentinker/security/advisories/GHSA-g46x-g9mc-g2hp"
+    publisher: "ScreenTinker"
+    title: "Stored XSS in kiosk page rendering (javascript: URL in \"page\" button) on the dashboard origin"
+  - url: "https://www.vulncheck.com/advisories/screentinker-before-3.2.4-stored-xss-via-kiosk-page-button-javascript-url"
+    publisher: "VulnCheck"
+    title: "ScreenTinker before 3.2.4 Stored XSS via Kiosk Page Button javascript: URL"

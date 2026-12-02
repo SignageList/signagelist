@@ -1,0 +1,14 @@
+date: "2026-11"
+title: "German fast food franchisee's menu board prices raised by attackers"
+location: "Germany"
+country: "Germany"
+sector: restaurant
+type: hijack
+summary: "Trade publication invidis reported that attackers raised the prices shown on the digital menu boards of a German franchisee of a well-known quick-service restaurant chain in the first week of November 2026. The change went unnoticed until customers reported the higher prices. According to invidis, the attackers apparently guessed a weak default password to get into the content management system. The chain, the location, the number of restaurants and the software are not named, and no statement from the franchisee or police was reported."
+sources:
+  - url: "https://invidis.de/2026/11/cyber-security-wenn-auf-dem-menueboard-ploetzlich-die-preise-steigen/"
+    publisher: "invidis"
+    title: "Cybersecurity: Wenn auf dem Menüboard plötzlich die Preise steigen"
+  - url: "https://www.avinteractive.com/news/cybersecurity/hackers-amend-the-prices-on-qsrs-digital-menu-boards-09-11-2026/"
+    publisher: "AV Magazine"
+    title: "Hackers change the prices on QSR digital menu boards"

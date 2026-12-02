@@ -1,0 +1,29 @@
+date: "2026-11-17"
+title: "Xibo CMS flaw exposes other users' DataSet RSS feeds (CVE-2026-130584)"
+location: "Global"
+country: "Global"
+sector: vendor
+type: vulnerability
+summary: "Xibo CMS before 4.5.3 does not check ownership of DataSet RSS feeds. A logged-in user with permission to modify DataSets can pair their own DataSet id with another DataSet's RSS id to read, edit or delete that feed, take its key, and then pull the other DataSet's rows through the unauthenticated RSS endpoint. VulnCheck scores it 8.3 under CVSS 3.1. Xibo published the advisory on October 20, 2026 and NVD listed the CVE on November 17. Xibo also published three advisories in the same period that have no CVE: disabled TLS validation for CAS sign-in (September 17), and a rate limit bypass and an authenticated SSRF bypass (both November 6)."
+products:
+  - "Xibo CMS"
+cve:
+  - CVE-2026-130584
+related_products:
+  - xibo
+sources:
+  - url: "https://nvd.nist.gov/vuln/detail/CVE-2026-130584"
+    publisher: "NIST NVD"
+    title: "CVE-2026-130584"
+  - url: "https://github.com/xibosignage/xibo-cms/security/advisories/GHSA-6482-4m2h-rjg6"
+    publisher: "Xibo"
+    title: "Broken Object-Level Authorization on DataSet RSS feeds allows for data exfiltration of other DataSets"
+  - url: "https://github.com/xibosignage/xibo-cms/security/advisories/GHSA-mp2g-h9hj-2j83"
+    publisher: "Xibo"
+    title: "CMS instances using CAS authentication are vulnerable to man-in-the-middle attacks due to disabled TLS validation"
+  - url: "https://github.com/xibosignage/xibo-cms/security/advisories/GHSA-vp9x-p25w-q6fj"
+    publisher: "Xibo"
+    title: "Rate Limit Bypass via X-Forwarded-For Header Manipulation in xibo-cms"
+  - url: "https://github.com/xibosignage/xibo-cms/security/advisories/GHSA-xc74-4734-2vg8"
+    publisher: "Xibo"
+    title: "Authenticated Server-Side Request Forgery (SSRF) via NAT64/6to4/Teredo bypass"
