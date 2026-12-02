@@ -1,0 +1,46 @@
+name: Reemova
+slug: reemova
+description: Digital signage CMS for factory, retail and corporate screens, offered as a cloud service or installed on the customer's own server.
+website: https://reemova.com/
+year_founded: 2026
+headquarters:
+  - Turkey
+open_source: false
+self_signup: false
+discontinued: false
+categories:
+  - CMS
+platforms:
+  - Android
+  - ChromeOS
+  - Linux
+  - NovaStar
+  - Tizen
+  - Web Browser
+  - Windows
+models:
+  - delivery: cloud
+    free_trial: false
+    pricing_available: false
+    has_freemium: false
+    pricing: []
+  - delivery: on-premise
+    free_trial: false
+    pricing_available: false
+    has_freemium: false
+    pricing: []
+stats: {}
+notes:
+  - Reemova is developed and sold by Morekod, a software company in Izmir.
+  - Pricing is by quote. The cloud plans are billed per screen per month, and the on-premise option is a license by screen count plus yearly maintenance. The vendor sets up a trial with a few screens on request.
+  - The on-premise server runs on Linux and can work without internet access, including on closed networks.
+  - On Windows, Linux and ChromeOS the player is a URL opened in Chrome in kiosk mode. Samsung Smart Signage screens load it through URL Launcher, and Android devices and NovaStar Taurus LED controllers use a native app.
+  - The website is in Turkish.
+features: []
+integrations: []
+target_audience: []
+deployment_options: []
+support_channels: []
+languages: []
+screenshots: []
+last_verified: null
