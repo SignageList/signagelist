@@ -24,6 +24,12 @@ models:
     has_freemium: false
     pricing: []
 stats: {}
+compliance:
+  wcag:
+    status: compliant
+    detail: 2.2 AA
+    source: https://anthias.screenly.io/features/
+    checked: 2026-12
 notes: []
 reviews:
   g2:
