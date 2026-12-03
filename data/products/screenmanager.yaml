@@ -36,9 +36,9 @@ models:
         yearly: 72
 stats:
   screens:
-    total: 9345
+    total: 4594
     source: https://screenmanager.tech/
-    date: 2025-04
+    date: 2026-12
 compliance:
   gdpr:
     status: compliant

@@ -33,9 +33,9 @@ models:
         yearly: null
 stats:
   screens:
-    total: 35000
+    total: 120000
     source: https://posterbooking.com/
-    date: 2025-04
+    date: 2026-12
 compliance:
   gdpr:
     status: compliant

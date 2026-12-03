@@ -24,9 +24,9 @@ models:
     pricing: []
 stats:
   screens:
-    total: 25000
+    total: 30000
     source: https://www.cenareo.com/fr/a-propos
-    date: 2025-04
+    date: 2026-12
 notes: []
 features: []
 integrations: []

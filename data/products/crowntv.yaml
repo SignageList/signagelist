@@ -21,9 +21,9 @@ models:
     pricing: []
 stats:
   screens:
-    total: 13500
+    total: 10000
     source: https://www.crowntv-us.com/
-    date: 2025-04
+    date: 2026-12
 notes: []
 features: []
 integrations: []

@@ -30,9 +30,9 @@ models:
         yearly: 139
 stats:
   screens:
-    total: 2500000
+    total: 3000000
     source: https://www.brightsign.biz/
-    date: 2025-04
+    date: 2026-12
 notes: []
 reviews:
   g2:

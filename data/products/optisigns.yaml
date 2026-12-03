@@ -46,9 +46,9 @@ models:
         yearly: 108
 stats:
   screens:
-    total: 175605
+    total: 230000
     source: https://www.optisigns.com/
-    date: 2025-04
+    date: 2026-12
 compliance:
   soc2:
     status: certified

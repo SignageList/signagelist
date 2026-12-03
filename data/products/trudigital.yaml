@@ -35,9 +35,9 @@ models:
         yearly: null
 stats:
   screens:
-    total: 10000
+    total: 8000
     source: https://www.trudigital.com/about
-    date: 2025-04
+    date: 2026-12
 notes:
   - Total screens is based on the number of active users
 reviews:
