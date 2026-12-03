@@ -1,7 +1,13 @@
 {
   "source": "FrontFace",
-  "fetched_at": "2026-12-01T23:37:56.633Z",
+  "fetched_at": "2026-12-03T04:46:32.174Z",
   "items": [
+    {
+      "title": "FrontFace 5 Beta Is Here: Digital Signage Now Runs on Linux, Raspberry Pi and in the Browser",
+      "link": "https://blog.mirabyte.com/en/frontface-5-beta/",
+      "date": "2026-12-02T11:28:58.000Z",
+      "description": "Version 5 of our digital signage software FrontFace is now available as a beta for you to try out. It adds support for new platforms, makes connecting players easier and introduces a handy caption fe…"
+    },
     {
       "title": "More Platforms for Digital Signage: FrontFace to Support Linux and Raspberry Pi for Greater Sustainability",
       "link": "https://blog.mirabyte.com/en/digital-signage-software-frontface-supports-linux-and-raspberry-pi/",
