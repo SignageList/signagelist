@@ -54,8 +54,7 @@ compliance:
     status: compliant
     source: https://www.pickcel.com/
     checked: 2026-11
-notes:
-  - The screen count is based on the number of provided connected locations. The actual screen count may vary.
+notes: []
 reviews:
   g2:
     url: https://www.g2.com/products/pickcel/reviews

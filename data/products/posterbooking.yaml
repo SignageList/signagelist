@@ -41,8 +41,7 @@ compliance:
     status: compliant
     source: https://posterbooking.com/gdpr
     checked: 2026-11
-notes:
-  - We mention a minimum of 35000 connected screens based on customer count, but the actual number could be significantly higher.
+notes: []
 reviews:
   g2:
     url: https://www.g2.com/products/posterbooking/reviews
