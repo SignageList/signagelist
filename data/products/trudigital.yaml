@@ -35,11 +35,10 @@ models:
         yearly: null
 stats:
   screens:
-    total: 10000
+    total: 8000
     source: https://www.trudigital.com/about
-    date: 2025-04
-notes:
-  - Total screens is based on the number of active users
+    date: 2026-12
+notes: []
 reviews:
   g2:
     url: https://www.g2.com/products/trudigital-signage/reviews

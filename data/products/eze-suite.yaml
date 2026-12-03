@@ -22,9 +22,9 @@ models:
     pricing: []
 stats:
   screens:
-    total: 50000
+    total: 80000
     source: https://engagis.com/about-us/engagis-story/
-    date: 2025-04
+    date: 2026-12
 notes: []
 features: []
 integrations: []

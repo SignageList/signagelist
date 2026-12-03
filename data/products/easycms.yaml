@@ -30,9 +30,9 @@ models:
         yearly: null
 stats:
   screens:
-    total: 322
+    total: 22000
     source: https://www.myeasycms.com/
-    date: 2025-04
+    date: 2026-12
 compliance:
   gdpr:
     status: compliant

@@ -37,9 +37,9 @@ models:
         yearly: 162
 stats:
   screens:
-    total: 100000
+    total: 150000
     source: https://www.pickcel.com/
-    date: 2025-04
+    date: 2026-12
 compliance:
   soc2:
     status: certified
@@ -54,8 +54,7 @@ compliance:
     status: compliant
     source: https://www.pickcel.com/
     checked: 2026-11
-notes:
-  - The screen count is based on the number of provided connected locations. The actual screen count may vary.
+notes: []
 reviews:
   g2:
     url: https://www.g2.com/products/pickcel/reviews

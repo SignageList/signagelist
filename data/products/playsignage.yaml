@@ -41,9 +41,9 @@ models:
         yearly: 144
 stats:
   screens:
-    total: 17000
+    total: 25000
     source: https://playsignage.com/
-    date: 2025-04
+    date: 2026-12
 notes: []
 features: []
 integrations: []

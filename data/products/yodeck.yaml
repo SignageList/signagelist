@@ -42,9 +42,9 @@ models:
         yearly: null
 stats:
   screens:
-    total: 180000
-    source: https://www.yodeck.com/
-    date: 2025-04
+    total: 350000
+    source: https://invidis.com/news/2026/12/digital-signage-software-yodeck-records-279-three-year-revenue-growth/
+    date: 2026-12
 compliance:
   iso27001:
     status: certified

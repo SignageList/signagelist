@@ -37,9 +37,9 @@ models:
         yearly: 132
 stats:
   screens:
-    total: 60892
+    total: 77846
     source: https://www.risevision.com/
-    date: 2025-04
+    date: 2026-12
 compliance:
   soc2:
     status: certified
