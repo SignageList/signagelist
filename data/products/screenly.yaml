@@ -50,11 +50,7 @@ models:
         billing_basis: per_device
         monthly: null
         yearly: 300
-stats:
-  screens:
-    total: 10000
-    source: https://www.screenly.io/
-    date: 2025-04
+stats: {}
 compliance:
   soc2:
     status: certified
