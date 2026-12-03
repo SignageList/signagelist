@@ -5,6 +5,7 @@ website: https://www.neotess.fr/logiciel-daffichage-dynamique/
 year_founded: 2012
 headquarters:
   - France
+owner: cenareo
 open_source: false
 rss_feed_url: https://www.neotess.fr/logiciel-daffichage-dynamique/feed/
 has_docs: true

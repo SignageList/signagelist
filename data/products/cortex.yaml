@@ -5,6 +5,7 @@ website: https://www.vistarmedia.com/enterprise-operations
 year_founded: 2011
 headquarters:
   - USA
+owner: vistar-media
 open_source: false
 has_docs: true
 docs_url: https://help.vistarmedia.com/hc/en-us

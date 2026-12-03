@@ -1,0 +1,14 @@
+date: "2016-08"
+announced: "2016-08-15"
+type: acquisition
+title: "Stratacache acquires Scala"
+company: scala
+acquirer: stratacache
+products:
+  - scala
+outcome: continues
+summary: "Stratacache acquired a supermajority stake in Scala. The sum was not disclosed. Scala kept its brand and reseller channel."
+sources:
+  - url: "https://retailtouchpoints.com/features/mergers-and-acquisitions/stratacache-acquires-control-of-digital-signage-rival-scala/"
+    publisher: "Retail TouchPoints"
+    title: "STRATACACHE Acquires Control Of Digital Signage Rival Scala - Retail TouchPoints"

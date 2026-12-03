@@ -1,0 +1,13 @@
+date: "2022-12-06"
+type: rebrand
+title: "Screenly OSE renamed Anthias"
+company: screenly
+products:
+  - anthias
+outcome: renamed
+renamed_to: "Anthias"
+summary: "Screenly renamed its open source player Screenly OSE to Anthias on December 6, 2022. The vendor said the change was meant to clear up confusion between the open source project and its paid product."
+sources:
+  - url: "https://www.screenly.io/blog/2022/12/06/screenly-ose-now-called-anthias/"
+    publisher: "Screenly"
+    title: "Screenly OSE renamed to Anthias"

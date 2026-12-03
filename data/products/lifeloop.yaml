@@ -5,6 +5,7 @@ website: https://lifeloop.com/our-solution
 year_founded: 2025
 headquarters:
     - USA
+owner: lifeloop
 open_source: false
 has_docs: false
 docs_url: null

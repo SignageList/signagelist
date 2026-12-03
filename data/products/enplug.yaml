@@ -5,6 +5,7 @@ website: https://www.enplug.in/
 year_founded: 2012
 headquarters:
   - USA
+owner: spectrio
 open_source: false
 has_docs: true
 docs_url: https://support.enplug.com/hc/en-us
@@ -26,8 +27,7 @@ models:
         monthly: 32
         yearly: null
 stats: {}
-notes:
-  - Spectrio acquired Enplug in 2021.
+notes: []
 features: []
 integrations: []
 target_audience: []

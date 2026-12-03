@@ -30,6 +30,8 @@ Every page has a Markdown twin at the same URL plus `index.md`: for example {{ .
 - [Industry news]({{ .Site.BaseURL }}news/): headlines aggregated from vendor and trade feeds
 - [Directory changelog]({{ .Site.BaseURL }}updates/): what changed in the dataset and when
 - [Security incidents]({{ .Site.BaseURL }}incidents/): dated, sourced record of hijacked screens, ransomware and exploited vulnerabilities in digital signage ([Markdown]({{ .Site.BaseURL }}incidents/index.md))
+- [Company changes]({{ .Site.BaseURL }}changes/): dated, sourced record of acquisitions, mergers, rebrands, liquidations and shutdowns among digital signage companies ([Markdown]({{ .Site.BaseURL }}changes/index.md))
+- [Companies]({{ .Site.BaseURL }}companies/): the owners behind listed products, with the products each one owns ([Markdown]({{ .Site.BaseURL }}companies/index.md))
 - [About]({{ .Site.BaseURL }}about/): who maintains this and how records are verified
 
 ## Categories

@@ -21,6 +21,9 @@ Source: {{ .Permalink }}
 {{- with $p.headquarters }}{{ if gt (len .) 0 }}
 | Headquarters | {{ delimit . ", " }} |
 {{- end }}{{ end }}
+{{- with $p.owner }}{{ with site.GetPage (printf "/companies/%s" .) }}
+| Owner | [{{ .Title }}]({{ .Permalink }}) |
+{{- end }}{{ end }}
 {{- with $p.year_founded }}
 | Founded | {{ . }} |
 {{- end }}
@@ -91,6 +94,12 @@ Not published. Contact the vendor for a quote.
 ## Reviews elsewhere
 
 {{ range . }}- {{ .label }}: {{ with .d.rating }}{{ . }}/5{{ end }}{{ with .d.review_count }} from {{ . }} reviews{{ end }}{{ with .d.retrieved }} (read {{ . }}){{ end }}. {{ .d.url }}
+{{ end }}{{ end }}
+{{- $chg := slice }}{{ range where site.RegularPages "Section" "changes" }}{{ if or (in (.Params.products | default slice) $p.slug) (eq .Params.merged_into $p.slug) }}{{ $chg = $chg | append . }}{{ end }}{{ end }}
+{{- with $chg }}
+## Company changes
+
+{{ range sort . "Date" "desc" }}- {{ .Params.change_date }}: [{{ .Title }}]({{ .Permalink }})
 {{ end }}{{ end }}
 ## Frequently asked questions
 

@@ -1,0 +1,14 @@
+date: "2026-02"
+announced: "2026-02-02"
+type: acquisition
+title: "Cenareo acquires Neotess, maker of Dedicast"
+company: neotess
+acquirer: cenareo
+products:
+  - neotess
+outcome: continues
+summary: "Cenareo of Toulouse acquired Neotess, the Saint-Etienne company behind the Dedicast CMS. The price was not disclosed. The deal adds 7,500 active players, and both platforms continue in parallel with Neotess positioned as Cenareo's industrial solution."
+sources:
+  - url: "https://invidis.com/news/2026/02/ma-cenareo-acquires-french-cms-dedicast/"
+    publisher: "invidis"
+    title: "M&A: Cenareo Acquires French CMS Dedicast | invidis"

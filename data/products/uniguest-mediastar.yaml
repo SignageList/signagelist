@@ -5,6 +5,7 @@ website: https://uniguest.com/mediastar/
 year_founded: 2022
 headquarters:
   - USA
+owner: uniguest
 open_source: false
 has_docs: false
 docs_url: null
@@ -20,8 +21,7 @@ models:
     has_freemium: false
     pricing: []
 stats: {}
-notes:
-  - MediaStar Systems acquired by Uniguest in November 2022, originally founded in the UK.
+notes: []
 features: []
 integrations: []
 target_audience: []

@@ -5,6 +5,7 @@ website: https://www.upshow.tv/
 year_founded: 2015
 headquarters:
   - USA
+owner: everpass-media
 open_source: false
 has_docs: true
 docs_url: https://help.upshow.tv/hc/en-us
@@ -26,8 +27,7 @@ models:
         monthly: 50
         yearly: null
 stats: {}
-notes:
-  - Acquired by EverPass Media
+notes: []
 reviews:
   g2:
     url: https://www.g2.com/products/upshow/reviews

@@ -1,0 +1,11 @@
+{{/* Generate one page per YAML file in data/companies/ */}}
+{{ range $slug, $c := site.Data.companies }}
+  {{ $page := dict
+    "kind" "page"
+    "path" $slug
+    "title" $c.name
+    "params" (merge $c (dict "company_slug" $slug))
+    "content" (dict "mediaType" "text/html" "value" "")
+  }}
+  {{ $.AddPage $page }}
+{{ end }}

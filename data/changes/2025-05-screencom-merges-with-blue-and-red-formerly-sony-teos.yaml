@@ -1,0 +1,14 @@
+date: "2025-05-27"
+type: merger
+title: "ScreenCom merges with Blue and Red, formerly Sony TEOS"
+company: blue-and-red
+acquirer: screencom
+products:
+  - teos
+  - tdm-signage
+outcome: continues
+summary: "Dutch integrator ScreenCom merged with Blue and Red, the software developer known until April 2025 as Sony TEOS. The merger completed on 27 May 2025 and the combined company operates as ScreenCom Group. TEOS Manage and TDM Signage continue under the new group."
+sources:
+  - url: "https://invidis.com/news/2025/05/digital-signage-screencom-acquires-sony-software-developer"
+    publisher: "invidis"
+    title: "Digital Signage: Screencom Acquires Sony Software Developer"

@@ -1,0 +1,14 @@
+date: "2025-02-03"
+announced: "2025-01-13"
+type: acquisition
+title: "T-Mobile closes its acquisition of Vistar Media"
+company: vistar-media
+acquirer: t-mobile
+products:
+  - cortex
+outcome: continues
+summary: "T-Mobile closed its acquisition of Vistar Media, owner of the Cortex signage CMS, on 3 February 2025. The fetched report does not give the price; other coverage reported about USD 600 million at announcement."
+sources:
+  - url: "https://www.telecompetitor.com/t-mobile-closes-vistar-media-acquisition-and-announces-blis-acquisition/"
+    publisher: "Telecompetitor"
+    title: "T-Mobile Closes Vistar Media Acquisition and Announces Blis Acquisition"

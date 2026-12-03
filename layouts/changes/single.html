@@ -1,0 +1,57 @@
+{{ define "main" }}
+
+{{ $p := .Params }}
+{{ $l := partial "change/labels.html" $p }}
+
+<div class="max-w-3xl mx-auto px-6 py-8">
+
+  <a href="/changes/" class="inline-flex items-center gap-1.5 text-sm text-neutral-500 hover:text-neutral-900 transition-colors mb-6">
+    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+    All company changes
+  </a>
+
+  <article class="bg-white rounded-2xl border border-neutral-200/80 shadow-sm overflow-hidden">
+    <div class="p-5 sm:p-6">
+      <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-neutral-500">
+        <time datetime="{{ $p.change_date }}" class="tabular-nums">{{ $l.date }}</time>
+        <span class="bg-neutral-100 text-neutral-600 px-2 py-0.5 rounded-md font-medium">{{ $l.type }}</span>
+      </div>
+      <h1 class="text-xl font-semibold text-neutral-900 mt-2 text-balance">{{ .Title }}</h1>
+      <p class="text-sm text-neutral-600 mt-3 leading-relaxed">{{ $p.summary }}</p>
+
+      <dl class="grid grid-cols-2 sm:grid-cols-3 gap-4 mt-5 pt-5 border-t border-neutral-100 text-sm">
+        <div><dt class="text-xs text-neutral-400">Company</dt><dd class="text-neutral-900 mt-0.5">{{ partial "change/company-link.html" $p.company }}</dd></div>
+        {{ with $p.acquirer }}<div><dt class="text-xs text-neutral-400">New owner</dt><dd class="text-neutral-900 mt-0.5">{{ partial "change/company-link.html" . }}</dd></div>{{ end }}
+        {{ with $l.price }}<div><dt class="text-xs text-neutral-400">Price</dt><dd class="text-neutral-900 mt-0.5 tabular-nums">{{ . }}</dd></div>{{ end }}
+        {{ with $p.announced }}{{ if ne . $p.change_date }}<div><dt class="text-xs text-neutral-400">Announced</dt><dd class="text-neutral-900 mt-0.5 tabular-nums">{{ (partial "change/labels.html" (dict "date" . "type" $p.type)).date }}</dd></div>{{ end }}{{ end }}
+        <div><dt class="text-xs text-neutral-400">Outcome</dt><dd class="text-neutral-900 mt-0.5">
+          {{ if and (eq $p.outcome "merged_into") $p.merged_into }}{{ with site.GetPage (printf "/products/%s" $p.merged_into) }}Merged into <a href="{{ .RelPermalink }}" class="underline underline-offset-2 hover:text-neutral-600">{{ .Params.name }}</a>{{ end }}
+          {{ else if and (eq $p.outcome "renamed") $p.renamed_to }}Renamed to {{ $p.renamed_to }}
+          {{ else }}{{ $l.outcome }}{{ end }}
+        </dd></div>
+      </dl>
+
+      {{ with $p.products }}
+      <div class="mt-5 pt-5 border-t border-neutral-100">
+        <h2 class="text-xs text-neutral-400 mb-2">Products in the directory</h2>
+        <ul class="divide-y divide-neutral-100">
+          {{ range . }}{{ with site.GetPage (printf "/products/%s" .) }}
+          <li><a href="{{ .RelPermalink }}" class="flex items-center gap-3 py-2 text-sm text-neutral-900 hover:text-neutral-600 transition-colors">{{ partial "product-logo.html" (dict "Params" .Params "size" "sm") }}<span>{{ .Params.name }}</span>{{ if .Params.discontinued }}<span class="text-xs text-neutral-400">Discontinued</span>{{ end }}</a></li>
+          {{ end }}{{ end }}
+        </ul>
+      </div>
+      {{ end }}
+    </div>
+
+    <div class="border-t border-neutral-100 px-5 sm:px-6 py-4 bg-neutral-50/60">
+      <h2 class="text-xs text-neutral-400 mb-2">Sources</h2>
+      <ul class="space-y-1.5">
+        {{ range $p.sources }}
+        <li class="text-sm"><a href="{{ .url }}" target="_blank" rel="noopener nofollow" class="text-neutral-900 underline underline-offset-2 hover:text-neutral-600">{{ .title | default .url }}</a>{{ with .publisher }} <span class="text-neutral-500">· {{ . }}</span>{{ end }}</li>
+        {{ end }}
+      </ul>
+    </div>
+  </article>
+</div>
+
+{{ end }}

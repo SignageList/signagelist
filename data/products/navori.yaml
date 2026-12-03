@@ -5,6 +5,7 @@ website: https://navori.com/
 year_founded: 1998
 headquarters:
   - Switzerland
+owner: navori-labs
 open_source: false
 rss_feed_url: https://navori.com/blog/feed/
 has_docs: true

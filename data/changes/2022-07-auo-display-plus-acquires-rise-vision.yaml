@@ -1,0 +1,17 @@
+date: "2022-07"
+announced: "2022-07-27"
+type: acquisition
+title: "AUO Display Plus acquires Rise Vision"
+company: rise-vision
+acquirer: au-optronics
+products:
+  - rise-vision
+price:
+  amount: 29250000
+  currency: USD
+outcome: continues
+summary: "AUO Display Plus, a unit of AU Optronics, acquired 100 percent of Rise Vision. A filing capped the transaction at USD 29.25 million. Rise Vision said it would keep operating without significant changes to software, service or pricing."
+sources:
+  - url: "https://invidis.com/2022/07/27/auo-display-plus-acquires-digital-signage-software-platform-rise-vision-in-29m-deal/"
+    publisher: "Sixteen:Nine (invidis)"
+    title: "AUO Display Plus Acquires Digital Signage Software Platform Rise Vision in $29M Deal | invidis"

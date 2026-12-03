@@ -1,0 +1,15 @@
+{{/* Generate one page per YAML file in data/changes/ */}}
+{{ range $slug, $c := site.Data.changes }}
+  {{/* Dates may be YYYY, YYYY-MM or YYYY-MM-DD; pad for sorting */}}
+  {{ $d := $c.date }}
+  {{ if eq (len $d) 4 }}{{ $d = printf "%s-01-01" $d }}{{ else if eq (len $d) 7 }}{{ $d = printf "%s-01" $d }}{{ end }}
+  {{ $page := dict
+    "kind" "page"
+    "path" $slug
+    "title" $c.title
+    "dates" (dict "date" (time.AsTime $d))
+    "params" (merge $c (dict "change_date" $c.date))
+    "content" (dict "mediaType" "text/html" "value" "")
+  }}
+  {{ $.AddPage $page }}
+{{ end }}

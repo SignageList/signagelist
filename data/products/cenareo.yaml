@@ -5,6 +5,7 @@ website: https://www.cenareo.com/en
 year_founded: 2012
 headquarters:
   - France
+owner: cenareo
 open_source: false
 has_docs: true
 docs_url: https://help.cenareo.com/kb/en/

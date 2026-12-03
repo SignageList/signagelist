@@ -1,0 +1,14 @@
+date: "2020-12"
+announced: "2020-12-29"
+type: acquisition
+title: "The Jordan Company acquires Spectrio"
+company: spectrio
+acquirer: the-jordan-company
+products:
+  - spectrio
+outcome: continues
+summary: "The Jordan Company acquired Spectrio from Bertram Capital through its Resolute Fund IV. The price was not disclosed. Management stayed in place and Bertram kept a minority stake."
+sources:
+  - url: "https://invidis.com/sixteen-nine/2020/12/29/acquisitive-spectrio-is-itself-acquired-by-different-pe-firm/"
+    publisher: "Sixteen:Nine (invidis)"
+    title: "Acquisitive Spectrio Is Itself Acquired By Different PE Firm | invidis"

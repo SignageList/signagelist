@@ -5,6 +5,7 @@ website: https://comeen.com/products/digital-signage
 year_founded: 2013
 headquarters:
   - France
+owner: comeen
 open_source: false
 has_api: true
 developer_portal_url: https://api.comeen.io/docs/index.html

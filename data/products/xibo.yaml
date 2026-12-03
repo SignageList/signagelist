@@ -5,6 +5,7 @@ website: https://xibosignage.com/
 year_founded: 2004
 headquarters:
   - United Kingdom
+owner: xibo-signage
 open_source: true
 license: AGPL-3.0-or-later
 source_code_url: https://github.com/xibosignage/xibo-cms

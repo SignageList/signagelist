@@ -1,0 +1,17 @@
+date: "2021-05"
+announced: "2021-05-27"
+type: acquisition
+title: "Vertiseit acquires Grassfish"
+company: grassfish
+acquirer: vertiseit
+products:
+  - grassfish-ixm-platform
+price:
+  amount: 13500000
+  currency: EUR
+outcome: continues
+summary: "Vertiseit acquired the Vienna CMS provider Grassfish for EUR 13.5 million, paid as EUR 10 million in cash and EUR 3.5 million in Vertiseit shares. Grassfish became part of the Vertiseit group."
+sources:
+  - url: "https://invidis.com/sixteen-nine/2021/05/27/vertiseit-acquires-grassfish-creating-major-retail-digital-signage-provider/"
+    publisher: "Sixteen:Nine (invidis)"
+    title: "Vertiseit Acquires Grassfish, Creating Major Retail Digital Signage Provider"

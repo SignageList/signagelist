@@ -1,0 +1,18 @@
+date: "2025-11-07"
+announced: "2025-10-16"
+type: acquisition
+title: "Creative Realities acquires Cineplex Digital Media"
+company: cineplex-digital-media
+acquirer: creative-realities
+price:
+  amount: 70000000
+  currency: CAD
+outcome: continues
+summary: "Creative Realities closed its acquisition of Cineplex Digital Media of Toronto on 7 November 2025 for CAD 70 million in cash. The deal was announced on 16 October 2025. CDM's leadership stayed in place and its networks operate as part of Creative Realities."
+sources:
+  - url: "https://www.sec.gov/Archives/edgar/data/1356093/000143774925034248/ex_886033.htm"
+    publisher: "SEC (Creative Realities 8-K exhibit)"
+    title: "Creative Realities Closes Acquisition of Cineplex Digital Media"
+  - url: "https://invidis.com/sixteen-nine/2025/10/16/creative-realities-doubles-size-with-acquisition-of-cineplex-digital-media/"
+    publisher: "Sixteen:Nine (invidis)"
+    title: "Creative Realities Doubles Size with Acquisition of Cineplex Digital Media"

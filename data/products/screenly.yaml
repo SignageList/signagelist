@@ -5,6 +5,7 @@ website: https://www.screenly.io/
 year_founded: 2013
 headquarters:
   - USA
+owner: screenly
 open_source: false
 has_api: true
 developer_portal_url: https://developer.screenly.io

@@ -1,0 +1,18 @@
+date: "2025-05"
+announced: "2025-05-16"
+type: asset_purchase
+title: "Displai buys the assets of Raydiant"
+company: raydiant
+acquirer: displai
+products:
+  - displai
+outcome: renamed
+renamed_to: "Displai"
+summary: "Displai Systems acquired the assets of Raydiant, including its products, technology and customer contracts, after Raydiant failed to find a buyer for the whole company. The price was not disclosed. Displai said service would continue without interruption and the product now runs under the Displai name."
+sources:
+  - url: "https://www.displai.ai/blog/meet-displai-the-next-chapter-for-raydiants-customers/"
+    publisher: "Displai"
+    title: "Meet Displai: A New Chapter for Raydiant Customers | Displai"
+  - url: "https://invidis.com/news/2025/07/hospitality-displai-acquired-raydiant-assets/"
+    publisher: "invidis"
+    title: "M&A: Displai Systems Acquires Raydiant Assets"

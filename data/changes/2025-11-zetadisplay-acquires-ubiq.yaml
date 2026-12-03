@@ -1,0 +1,12 @@
+date: "2025-11-26"
+type: acquisition
+title: "ZetaDisplay acquires Ubiq"
+company: ubiq
+acquirer: zetadisplay
+outcome: merged_into
+merged_into: engagesuite
+summary: "ZetaDisplay acquired the Swedish integrator Ubiq AB from WOBI AB, effective on announcement. The price was not disclosed. Ubiq's customers will move gradually onto ZetaDisplay's offering."
+sources:
+  - url: "https://zetadisplay.com/zetadisplay-acquires-ubiq/"
+    publisher: "ZetaDisplay"
+    title: "ZetaDisplay acquires Ubiq AB and strengthens Swedish market position"

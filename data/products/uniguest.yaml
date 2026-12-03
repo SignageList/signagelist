@@ -5,6 +5,7 @@ website: https://uniguest.com/
 year_founded: 1986
 headquarters:
   - USA
+owner: uniguest
 open_source: false
 rss_feed_url: https://uniguest.com/feed/
 has_docs: true

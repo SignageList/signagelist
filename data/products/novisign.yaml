@@ -5,6 +5,7 @@ website: https://www.novisign.com/
 year_founded: 2011
 headquarters:
   - Israel
+owner: novisign
 open_source: false
 rss_feed_url: https://www.novisign.com/feed/
 has_api: true

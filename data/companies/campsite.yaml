@@ -1,0 +1,8 @@
+name: "Campsite"
+slug: campsite
+website: null
+headquarters:
+  - Canada
+parent: broadsign
+status: acquired
+notes: []

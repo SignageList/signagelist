@@ -26,6 +26,13 @@
 		</div>
 		{{ end }}{{ end }}
 
+		{{ with $p.owner }}{{ with site.GetPage (printf "/companies/%s" .) }}
+		<div class="min-w-0">
+			<dt class="text-xs text-neutral-400 mb-0.5">Owner</dt>
+			<dd class="truncate"><a href="{{ .RelPermalink }}" class="text-neutral-900 hover:text-neutral-600 transition-colors">{{ .Title }}</a></dd>
+		</div>
+		{{ end }}{{ end }}
+
 		{{ with $p.year_founded }}
 		<div>
 			<dt class="text-xs text-neutral-400 mb-0.5">Founded</dt>

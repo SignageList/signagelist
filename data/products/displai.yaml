@@ -5,6 +5,7 @@ website: https://www.displai.ai/
 year_founded: 2017
 headquarters:
   - USA
+owner: displai
 open_source: false
 has_docs: true
 docs_url: https://help.displai.ai/
@@ -33,8 +34,7 @@ compliance:
     status: compliant
     source: https://www.displai.ai/data-processing-agreement/
     checked: 2026-11
-notes:
-  - Displai Systems Inc. has acquired the assets of Raydiant
+notes: []
 reviews:
   g2:
     url: https://www.g2.com/products/displai/reviews

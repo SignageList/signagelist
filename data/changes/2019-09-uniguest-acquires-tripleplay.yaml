@@ -1,0 +1,14 @@
+date: "2019-09"
+announced: "2019-09-19"
+type: acquisition
+title: "Uniguest acquires Tripleplay"
+company: tripleplay
+acquirer: uniguest
+products:
+  - uniguest-tripleplay
+outcome: continues
+summary: "Uniguest acquired Tripleplay, a UK digital signage and IPTV company. The price was not disclosed. Tripleplay CEO Steve Rickless was to lead the combined Tripleplay and ONELAN group."
+sources:
+  - url: "https://invidis.com/sixteen-nine/2019/09/19/uniguest-acquires-tripleplay-on-heels-of-onelan-acquisition/"
+    publisher: "Sixteen:Nine (invidis)"
+    title: "Uniguest Acquires Tripleplay, On Heels of ONELAN Acquisition | invidis"

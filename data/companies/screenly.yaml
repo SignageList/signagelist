@@ -1,0 +1,9 @@
+name: "Screenly"
+slug: screenly
+website: https://www.screenly.io/
+headquarters:
+  - USA
+parent: null
+status: active
+notes:
+  - "Makes the commercial Screenly platform and maintains the open source Anthias."

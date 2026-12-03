@@ -1,0 +1,14 @@
+date: "2023-03"
+type: acquisition
+title: "M-Cube acquires The Notice Group"
+company: the-notice-group
+acquirer: m-cube
+products:
+  - notice-signage
+outcome: merged_into
+merged_into: m-cube
+summary: "M-Cube of Milan, backed by Groupe HLD, acquired The Notice Group, a Dutch supplier of in-store audio and video solutions with offices in the Netherlands and Spain. The price was not disclosed."
+sources:
+  - url: "https://www.clairfield.com/transaction/clairfield-advises-the-notice-group-on-the-sale-to-m-cube/"
+    publisher: "Clairfield International"
+    title: "Clairfield advises the Notice Group on the sale to M-Cube"
