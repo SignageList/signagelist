@@ -1,0 +1,19 @@
+date: "2026-08-13"
+type: acquisition
+title: "Uniguest acquires Visix"
+company: visix
+acquirer: uniguest
+products:
+  - axistv
+outcome: continues
+summary: "Uniguest acquired Visix, the Atlanta maker of AxisTV signage, room scheduling and wayfinding software with more than 4,000 customers. Terms were not disclosed. No change to the Visix products was announced."
+sources:
+  - url: "https://www.avinteractive.com/news/digital-signage-and-dooh/uniguest-acquires-visual-communications-provider-visix-13-08-2026/"
+    publisher: "AV Magazine"
+    title: "Uniguest acquires visual communications provider Visix"
+  - url: "https://invidis.com/news/2026/08/campus-and-workplace-uniguest-expands-reach-with-visix-acquisition/"
+    publisher: "invidis"
+    title: "Campus and Workplace: Uniguest Expands Reach With Visix Acquisition"
+  - url: "https://invidis.com/news/2026/08/from-acquisition-to-architecture-uniguests-next-move/"
+    publisher: "invidis"
+    title: "From Acquisition to Architecture: Uniguest's Next Move"

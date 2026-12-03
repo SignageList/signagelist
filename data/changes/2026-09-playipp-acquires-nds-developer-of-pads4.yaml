@@ -1,0 +1,16 @@
+date: "2026-09-09"
+type: acquisition
+title: "Playipp acquires NDS, developer of PADS4"
+company: nds
+acquirer: playipp
+products:
+  - pads4
+outcome: continues
+summary: "Playipp of Sweden acquired NDS, the Dutch-French developer of the PADS4 CMS. The price was not disclosed. The combined group reports more than 200,000 licenses and annual revenue above EUR 11 million. Playipp said it plans a unified offering but did not state the future of PADS4 as a standalone product."
+sources:
+  - url: "https://invidis.com/news/2026/09/ma-playipp-acquires-pads4-developer-nds/"
+    publisher: "invidis"
+    title: "M&A: Playipp Acquires PADS4 Developer NDS"
+  - url: "https://www.webdisclosure.com/press-release/playipp-etr-playipp-and-pads4-join-forces-to-build-a-new-european-force-in-ai-powered-digital-signage-solution-9AdAZH2TClS"
+    publisher: "EQS News via Webdisclosure"
+    title: "PLAYipp and PADS4 join forces to build a new European force in AI-powered digital signage solution"

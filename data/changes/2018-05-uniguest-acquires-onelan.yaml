@@ -1,0 +1,14 @@
+date: "2018-05"
+announced: "2018-05-03"
+type: acquisition
+title: "Uniguest acquires ONELAN"
+company: onelan
+acquirer: uniguest
+products:
+  - uniguest-onelan
+outcome: continues
+summary: "Uniguest acquired ONELAN, a digital signage and IPTV company in Reading, UK. The price was not disclosed. ONELAN was to operate as a standalone business with its existing team."
+sources:
+  - url: "https://www.installation-international.com/business/onelan-acquired-by-us-secure-systems-company-uniguest"
+    publisher: "Installation"
+    title: "ONELAN acquired by US secure systems company - Installation"

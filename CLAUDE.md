@@ -68,9 +68,19 @@ Unlike the previous Astro+React setup, there is no preprocessing step. `hugo --m
 - `/platforms/{name}/` — Products by platform (`layouts/platforms/term.html`)
 - `/compliance/{standard}/` — Products by held compliance claim (`layouts/standards/term.html`). Taxonomy `standards`, filled by the content adapter from certified/compliant claims; each standard needs `content/standards/{slug}/_index.md` with its title, SEO title and explanation
 
+### Companies and company changes
+
+Ownership lives in two data sets plus one product field, all validated by `bun run check`:
+
+- `data/companies/{slug}.yaml` is an owner: a parent group, a vendor with more than one product, or an outside buyer. Create one only when the company owns two or more listed products, has a parent, or is named in a change. Schema in `scripts/lib/companies.ts`
+- `data/changes/{date}-{slug}.yaml` is something that happened to a company or its products. Ownership types (`acquisition`, `asset_purchase`, `merger`, `spin_off`) require an `acquirer`; lifecycle types (`rebrand`, `liquidation`, `shutdown`, `end_of_life`) must not have one. `company` is the company it happened to: the target, the seller, or the one closing. The filename starts with the date, as with incidents. Schema in `scripts/lib/changes.ts`
+- `owner` on a product is the slug of its current owner. History is never stored on the product; it is derived from the changes that list it. The check fails when `owner` is not the acquirer of the product's latest ownership change, or a company under that acquirer
+
+Pages: `/changes/` and `/changes/{slug}/` (`layouts/changes/`), `/companies/` and `/companies/{slug}/` (`layouts/companies/`). `layouts/partials/company/data.html` derives a company's products, subsidiaries and changes. Product pages show the owner in Details and a "Company changes" block from `layouts/partials/product/changes.html`.
+
 ### Product Data Schema
 
-Each product YAML in `data/products/` has normalized fields: `name`, `slug`, `description`, `website`, `year_founded`, `headquarters` (always `string[]`), `open_source`, `self_signup`, `discontinued`, `has_logo`, `categories`, `platforms` (top-level, always `string[]`), `models` (pricing/delivery), `stats`, `notes`, and future fields (`features`, `integrations`, `target_audience`, etc.). See `scripts/lib/schema.ts` for the full Zod schema.
+Each product YAML in `data/products/` has normalized fields: `name`, `slug`, `description`, `website`, `year_founded`, `headquarters` (always `string[]`), `owner` (company slug or null), `open_source`, `self_signup`, `discontinued`, `has_logo`, `categories`, `platforms` (top-level, always `string[]`), `models` (pricing/delivery), `stats`, `notes`, and future fields (`features`, `integrations`, `target_audience`, etc.). See `scripts/lib/schema.ts` for the full Zod schema.
 
 ### SEO
 

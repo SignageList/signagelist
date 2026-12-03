@@ -5,6 +5,7 @@ website: https://rockbot.com/digital-signage-for-business
 year_founded: 2009
 headquarters:
   - USA
+owner: rockbot
 open_source: false
 has_docs: true
 docs_url: https://support.rockbot.com/hc/en-us

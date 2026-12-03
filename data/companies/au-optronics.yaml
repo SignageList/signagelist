@@ -1,0 +1,9 @@
+name: "AU Optronics"
+slug: au-optronics
+website: https://www.auo.com/
+headquarters:
+  - Taiwan
+parent: null
+status: active
+notes:
+  - "Display manufacturer. Its AUO Display Plus unit owns ComQi and Rise Vision."

@@ -5,6 +5,7 @@ website: https://www.carouselsignage.com/
 year_founded: 1997
 headquarters:
   - USA
+owner: navori-labs
 open_source: false
 has_api: true
 developer_portal_url: https://www.carouselsignage.com/cloud/api

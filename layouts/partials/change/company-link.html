@@ -1,0 +1,6 @@
+{{/* A company name, linked to its page when one exists. Input: company slug. */}}
+{{- with site.GetPage (printf "/companies/%s" .) -}}
+<a href="{{ .RelPermalink }}" class="text-neutral-900 underline underline-offset-2 hover:text-neutral-600">{{ .Title }}</a>
+{{- else -}}
+{{ . }}
+{{- end -}}

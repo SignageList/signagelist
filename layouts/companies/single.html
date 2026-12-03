@@ -1,0 +1,82 @@
+{{ define "main" }}
+
+{{ $p := .Params }}
+{{ $d := partial "company/data.html" $p.company_slug }}
+
+<div class="max-w-3xl mx-auto px-6 py-8">
+
+  <a href="/companies/" class="inline-flex items-center gap-1.5 text-sm text-neutral-500 hover:text-neutral-900 transition-colors mb-6">
+    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+    All companies
+  </a>
+
+  <div class="space-y-5">
+    <div class="bg-white rounded-2xl border border-neutral-200/80 shadow-sm p-5 sm:p-6">
+      <h1 class="text-xl font-semibold text-neutral-900">{{ .Title }}</h1>
+      <dl class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-4 text-sm">
+        <div><dt class="text-xs text-neutral-400">Status</dt><dd class="text-neutral-900 mt-0.5">{{ partial "company/status.html" $p.status }}</dd></div>
+        {{ with $p.headquarters }}<div><dt class="text-xs text-neutral-400">HQ</dt><dd class="text-neutral-900 mt-0.5">{{ delimit . ", " }}</dd></div>{{ end }}
+        {{ with $d.parent }}<div><dt class="text-xs text-neutral-400">Parent</dt><dd class="mt-0.5"><a href="{{ .RelPermalink }}" class="text-neutral-900 underline underline-offset-2 hover:text-neutral-600">{{ .Title }}</a></dd></div>{{ end }}
+        {{ with $p.website }}<div class="min-w-0"><dt class="text-xs text-neutral-400">Website</dt><dd class="mt-0.5 truncate"><a href="{{ partial "outbound-url.html" (dict "url" . "campaign" "company_page") | safeURL }}" target="_blank" rel="noopener nofollow" class="text-neutral-900 hover:text-neutral-600 transition-colors">{{ . | replaceRE "^https?://(www\\.)?" "" | strings.TrimRight "/" }}</a></dd></div>{{ end }}
+      </dl>
+      {{ with $p.notes }}
+      <ul class="mt-4 pt-4 border-t border-neutral-100 space-y-1.5 text-sm text-neutral-600">
+        {{ range . }}<li>{{ . }}</li>{{ end }}
+      </ul>
+      {{ end }}
+    </div>
+
+    {{ with $d.products }}
+    <div class="bg-white rounded-2xl border border-neutral-200/80 shadow-sm overflow-hidden">
+      <div class="px-5 sm:px-6 py-4 border-b border-neutral-100">
+        <h2 class="text-sm font-semibold text-neutral-900">Products</h2>
+        <p class="text-xs text-neutral-500 mt-0.5">Listed products owned by {{ $.Title }}{{ if $d.subsidiaries }} or its subsidiaries{{ end }}.</p>
+      </div>
+      <ul class="divide-y divide-neutral-100">
+        {{ range . }}
+        <li><a href="{{ .RelPermalink }}" class="flex items-center gap-3 px-5 sm:px-6 py-3 hover:bg-neutral-50 transition-colors">
+          {{ partial "product-logo.html" (dict "Params" .Params "size" "sm") }}
+          <span class="min-w-0">
+            <span class="block text-sm font-medium text-neutral-900">{{ .Params.name }}{{ if .Params.discontinued }} <span class="text-xs font-normal text-neutral-400">Discontinued</span>{{ end }}</span>
+            <span class="block text-xs text-neutral-500 truncate">{{ .Params.description }}</span>
+          </span>
+        </a></li>
+        {{ end }}
+      </ul>
+    </div>
+    {{ end }}
+
+    {{ with $d.subsidiaries }}
+    <div class="bg-white rounded-2xl border border-neutral-200/80 shadow-sm overflow-hidden">
+      <div class="px-5 sm:px-6 py-4 border-b border-neutral-100">
+        <h2 class="text-sm font-semibold text-neutral-900">Subsidiaries</h2>
+      </div>
+      <ul class="divide-y divide-neutral-100">
+        {{ range sort . "Title" }}
+        <li><a href="{{ .RelPermalink }}" class="block px-5 sm:px-6 py-3 text-sm text-neutral-900 hover:bg-neutral-50 transition-colors">{{ .Title }}</a></li>
+        {{ end }}
+      </ul>
+    </div>
+    {{ end }}
+
+    {{ with $d.changes }}
+    <div class="bg-white rounded-2xl border border-neutral-200/80 shadow-sm overflow-hidden">
+      <div class="px-5 sm:px-6 py-4 border-b border-neutral-100">
+        <h2 class="text-sm font-semibold text-neutral-900">Company changes</h2>
+        <p class="text-xs text-neutral-500 mt-0.5">Acquisitions, mergers and closures that name {{ $.Title }}.</p>
+      </div>
+      <div class="divide-y divide-neutral-100">
+        {{ range . }}
+        {{ $l := partial "change/labels.html" .Params }}
+        <a href="{{ .RelPermalink }}" class="block px-5 sm:px-6 py-3 hover:bg-neutral-50 transition-colors">
+          <span class="text-xs text-neutral-500 tabular-nums">{{ $l.date }} · {{ $l.type }}</span>
+          <span class="block text-sm text-neutral-900 mt-0.5">{{ .Title }}</span>
+        </a>
+        {{ end }}
+      </div>
+    </div>
+    {{ end }}
+  </div>
+</div>
+
+{{ end }}

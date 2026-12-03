@@ -5,6 +5,7 @@ website: https://www.stratacache.com/
 year_founded: 1997
 headquarters:
   - USA
+owner: stratacache
 open_source: false
 rss_feed_url: https://www.stratacache.com/feed/
 has_docs: false

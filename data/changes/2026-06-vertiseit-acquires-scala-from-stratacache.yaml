@@ -1,0 +1,17 @@
+date: "2026-06-01"
+announced: "2026-05-20"
+type: acquisition
+title: "Vertiseit acquires Scala from Stratacache"
+company: stratacache
+acquirer: vertiseit
+products:
+  - scala
+price:
+  amount: 265000000
+  currency: SEK
+outcome: continues
+summary: "Vertiseit, through its subsidiary Dise, took control of the shares and assets of the Scala business for about SEK 265 million. The agreement was announced on May 20, 2026 and completed on June 1. Stratacache had owned Scala for about ten years."
+sources:
+  - url: "https://www.placera.se/pressmeddelanden/vertiseit-vertiseit-announces-the-completion-of-the-acquisition-of-scala-20260601"
+    publisher: "Vertiseit"
+    title: "Vertiseit announces the completion of the acquisition of Scala"

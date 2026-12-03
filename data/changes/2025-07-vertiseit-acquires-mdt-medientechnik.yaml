@@ -1,0 +1,15 @@
+date: "2025-07-07"
+type: acquisition
+title: "Vertiseit acquires MDT Medientechnik"
+company: mdt-medientechnik
+acquirer: vertiseit
+price:
+  amount: 87000000
+  currency: SEK
+outcome: merged_into
+merged_into: grassfish-ixm-platform
+summary: "Vertiseit acquired the German signage software vendor MDT Medientechnik for about SEK 87 million (roughly EUR 7.8 million). The deal was finalized on 7 July 2025. MDT is being integrated into Vertiseit's subsidiary Grassfish."
+sources:
+  - url: "https://invidis.com/news/2025/07/ma-vertiseit-acquires-mdt-medientechnik/"
+    publisher: "invidis"
+    title: "M&A: Vertiseit Acquires MDT Medientechnik | invidis"

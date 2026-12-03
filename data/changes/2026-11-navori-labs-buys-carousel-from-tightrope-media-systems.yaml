@@ -1,0 +1,16 @@
+date: "2026-11-09"
+type: asset_purchase
+title: "Navori Labs buys Carousel from Tightrope Media Systems"
+company: tightrope-media-systems
+acquirer: navori-labs
+products:
+  - carousel
+outcome: continues
+summary: "Navori Labs acquired Carousel Digital Signage from Tightrope Media Systems in a carve-out covering the technology, customers and more than 30 staff. The price was not disclosed. Carousel, with more than 1,100 customers, continues as a separate CMS platform in Navori's portfolio."
+sources:
+  - url: "https://invidis.com/news/2026/11/ma-navori-acquires-carousel-digital-signage/"
+    publisher: "invidis"
+    title: "M&A: Navori Acquires Carousel Digital Signage | invidis"
+  - url: "https://www.avinteractive.com/news/business/navori-labs-acquires-us-based-carousel-digital-signage-09-11-2026/"
+    publisher: "AV Magazine"
+    title: "Navori Labs acquires US-based Carousel Digital Signage | AV Magazine"

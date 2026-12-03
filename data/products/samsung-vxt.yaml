@@ -5,6 +5,7 @@ website: https://vxt.samsung.com/
 year_founded: 2024
 headquarters:
   - South Korea
+owner: samsung
 open_source: false
 has_docs: false
 docs_url: null

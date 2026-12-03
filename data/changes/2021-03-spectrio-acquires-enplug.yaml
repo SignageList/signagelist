@@ -1,0 +1,14 @@
+date: "2021-03"
+announced: "2021-03-30"
+type: acquisition
+title: "Spectrio acquires Enplug"
+company: enplug
+acquirer: spectrio
+products:
+  - enplug
+outcome: continues
+summary: "Spectrio acquired Enplug, a digital signage company in Culver City, California. The price was not disclosed. Spectrio said Enplug's platform would be combined with its other offerings."
+sources:
+  - url: "https://www.spectrio.com/company-news/spectrio-acquires-enplug/"
+    publisher: "Spectrio"
+    title: "Spectrio Acquires Enplug"

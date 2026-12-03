@@ -5,6 +5,7 @@ website: https://www.wallboard.us/
 year_founded: 2012
 headquarters:
   - USA
+owner: wallboard
 open_source: false
 has_docs: true
 docs_url: https://docs.wallboard.us/

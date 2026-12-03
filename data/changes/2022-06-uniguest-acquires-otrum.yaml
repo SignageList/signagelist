@@ -1,0 +1,14 @@
+date: "2022-06"
+announced: "2022-06-08"
+type: acquisition
+title: "Uniguest acquires Otrum"
+company: otrum
+acquirer: uniguest
+products:
+  - uniguest-otrum
+outcome: continues
+summary: "Uniguest acquired Otrum AS, an Oslo hospitality TV and signage software firm founded in 1985. The price was not disclosed. Otrum CEO Stein Surlien stayed on."
+sources:
+  - url: "https://invidis.com/sixteen-nine/2022/06/08/uniguest-continues-to-build-its-footprint-acquiring-norways-otrum-as/"
+    publisher: "Sixteen:Nine (invidis)"
+    title: "Uniguest Continues To Build Its Footprint, Acquiring Norway's Otrum AS"

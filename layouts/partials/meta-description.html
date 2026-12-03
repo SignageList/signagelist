@@ -4,6 +4,10 @@
 	{{- else -}}
 		{{- printf "%s digital signage software - Compare pricing, platforms, and features on SignageList." .Params.name -}}
 	{{- end -}}
+{{- else if and .IsPage (eq .Section "changes") -}}
+	{{- .Params.summary | truncate 160 -}}
+{{- else if and .IsPage (eq .Section "companies") -}}
+	{{- printf "%s: the digital signage products it owns, and the acquisitions, mergers and closures it has been part of." .Title -}}
 {{- else if .Description -}}
 	{{- .Description -}}
 {{- else -}}

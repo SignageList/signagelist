@@ -5,6 +5,7 @@ website: https://fyresign.com/en
 year_founded: 2013
 headquarters:
   - Norway
+owner: fyresign
 open_source: false
 rss_feed_url: https://fyresign.com/en/feed.xml
 has_docs: true

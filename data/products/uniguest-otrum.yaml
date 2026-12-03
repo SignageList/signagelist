@@ -5,6 +5,7 @@ website: https://otrumsignage.com/
 year_founded: 2007
 headquarters:
   - USA
+owner: uniguest
 open_source: false
 rss_feed_url: https://otrumsignage.com/feed/
 has_docs: true
@@ -25,8 +26,7 @@ models:
     has_freemium: false
     pricing: []
 stats: {}
-notes:
-  - Norwegian hospitality platform acquired by Uniguest in 2022.
+notes: []
 features: []
 integrations: []
 target_audience: []

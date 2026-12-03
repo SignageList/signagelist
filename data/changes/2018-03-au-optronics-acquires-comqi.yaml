@@ -1,0 +1,14 @@
+date: "2018-03"
+announced: "2018-03-15"
+type: acquisition
+title: "AU Optronics acquires ComQi"
+company: comqi
+acquirer: au-optronics
+products:
+  - engage
+outcome: continues
+summary: "AU Optronics, the Taiwanese display manufacturer, acquired New York-based ComQi, maker of the EnGage CMS. The acquisition completed in March 2018 and the price was not stated."
+sources:
+  - url: "https://comqi.com/comqi_acquired_by_au_optronics/"
+    publisher: "ComQi"
+    title: "Digital Signage Software and Services Provider ComQi Acquired By Display Giant AU Optronics"

@@ -1,0 +1,16 @@
+date: "2026-09-28"
+type: rebrand
+title: "Dise takes the Scala name after buying the company"
+company: vertiseit
+products:
+  - dise
+outcome: merged_into
+merged_into: scala
+summary: "Four months after Dise bought Scala, Vertiseit announced that Dise will become Scala and the combined business will operate under the Scala brand. Both the Dise and Scala platforms continue to be developed and are to move gradually onto Vertiseit's shared backend, IXM Grid. The release gives no effective date for the change."
+sources:
+  - url: "https://vertiseit.com/mfn_news/vertiseit-brings-dise-and-scala-together-under-the-scala-brand/"
+    publisher: "Vertiseit"
+    title: "Vertiseit brings Dise and Scala together under the Scala brand"
+  - url: "https://invidis.com/news/2026/09/vertiseit-dise-becomes-scala/"
+    publisher: "invidis"
+    title: "Vertiseit: Dise Becomes Scala"

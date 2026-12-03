@@ -1,0 +1,14 @@
+date: "2026-03"
+announced: "2026-03-26"
+type: acquisition
+title: "Canva acquires Doohly"
+company: doohly
+acquirer: canva
+products:
+  - doohly
+outcome: unknown
+summary: "Canva acquired Doohly, a Melbourne startup with a DOOH campaign management CMS. invidis reported the price at AUD 30 million (about USD 20.8 million). The future of the Doohly product was not stated."
+sources:
+  - url: "https://invidis.com/news/2026/03/30m-deal-canva-goes-ooh-with-doohly-acquisition/"
+    publisher: "invidis"
+    title: "$30M Deal: Canva Goes OoH with Doohly Acquisition"

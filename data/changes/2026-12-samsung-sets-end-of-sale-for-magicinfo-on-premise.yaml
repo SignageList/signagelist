@@ -1,0 +1,15 @@
+date: "2026-12-31"
+type: end_of_life
+title: "Samsung sets end of sale for MagicINFO On-Premise"
+company: samsung
+products:
+  - magicinfo
+outcome: discontinued
+summary: "Samsung's roadmap sets end of sale for MagicINFO On-Premise, for existing and new customers, at 31 December 2026. MagicINFO Cloud service ends on 28 February 2027 and MagicINFO support ends on 31 December 2029. Sales are standardized on Samsung VXT from 2027. Samsung Germany lists earlier regional dates."
+sources:
+  - url: "https://docs.samsungvx.com/docs/"
+    publisher: "Samsung VX documentation"
+    title: "Home - Global Site"
+  - url: "https://brixsignage.com/blog/magicinfo-end-of-life/"
+    publisher: "Brix"
+    title: "Samsung MagicInfo End of Life: Dates and What to Do"

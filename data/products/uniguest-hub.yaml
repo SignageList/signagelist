@@ -5,6 +5,7 @@ website: https://uniguest.com/hub/
 year_founded: 2024
 headquarters:
   - USA
+owner: uniguest
 open_source: false
 has_docs: true
 docs_url: https://docs.uniguest.com/

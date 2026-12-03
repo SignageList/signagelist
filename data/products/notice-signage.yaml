@@ -5,6 +5,7 @@ website: https://www.noticebrandedmedia.com/narrowcasting/
 year_founded: 2009
 headquarters:
   - Netherlands
+owner: m-cube
 open_source: false
 rss_feed_url: https://www.noticebrandedmedia.com/narrowcasting/feed/
 has_docs: false
@@ -22,8 +23,7 @@ models:
     has_freemium: false
     pricing: []
 stats: {}
-notes:
-  - "Acquired by and merged into mCubeDigital."
+notes: []
 features: []
 integrations: []
 target_audience: []

@@ -1,0 +1,46 @@
+{{/*
+	Everything a company page shows, derived from data/companies, data/changes and
+	product owners. Input: company slug. Returns:
+	  parent        company page or nil
+	  subsidiaries  company pages whose parent chain includes this company
+	  products      product pages owned by this company or a subsidiary
+	  changes       change pages naming this company as company or acquirer, newest first
+*/}}
+{{ $slug := . }}
+{{ $companies := where site.RegularPages "Section" "companies" }}
+
+{{/* Companies below this one: walk each company's parent chain upwards */}}
+{{ $family := slice $slug }}
+{{ $subsidiaries := slice }}
+{{ range $companies }}
+	{{ $c := . }}
+	{{ $cur := .Params.parent }}
+	{{ range seq 6 }}
+		{{ if $cur }}
+			{{ if eq $cur $slug }}
+				{{ $family = $family | append $c.Params.company_slug }}
+				{{ $subsidiaries = $subsidiaries | append $c }}
+				{{ $cur = "" }}
+			{{ else }}
+				{{ $next := "" }}
+				{{ with site.GetPage (printf "/companies/%s" $cur) }}{{ $next = .Params.parent | default "" }}{{ end }}
+				{{ $cur = $next }}
+			{{ end }}
+		{{ end }}
+	{{ end }}
+{{ end }}
+
+{{ $products := slice }}
+{{ range where site.RegularPages "Section" "products" }}
+	{{ if and .Params.owner (in $family .Params.owner) }}{{ $products = $products | append . }}{{ end }}
+{{ end }}
+
+{{ $changes := slice }}
+{{ range where site.RegularPages "Section" "changes" }}
+	{{ if or (eq .Params.company $slug) (eq .Params.acquirer $slug) }}{{ $changes = $changes | append . }}{{ end }}
+{{ end }}
+
+{{ $parent := false }}
+{{ with (site.GetPage (printf "/companies/%s" $slug)).Params.parent }}{{ $parent = site.GetPage (printf "/companies/%s" .) }}{{ end }}
+
+{{ return (dict "parent" $parent "subsidiaries" $subsidiaries "products" (sort $products "Title") "changes" (sort $changes "Date" "desc")) }}

@@ -1,0 +1,13 @@
+date: "2013-03"
+type: rebrand
+title: "Roqbot renamed Rockbot"
+company: rockbot
+products:
+  - rockbot
+outcome: renamed
+renamed_to: "Rockbot"
+summary: "Roqbot changed its name to Rockbot with the release of version 2.0 of its app. QSRweb reported the change on March 22, 2013."
+sources:
+  - url: "https://www.qsrweb.com/news/roqbot-announces-new-partnerships-changes-name-to-rockbot/"
+    publisher: "QSRweb"
+    title: "Roqbot announces new partnerships, changes name to Rockbot"

@@ -5,6 +5,7 @@ website: https://intuiface.com
 year_founded: 2002
 headquarters:
   - France
+owner: intuiface
 open_source: false
 rss_feed_url: https://intuiface.com/blog/rss.xml
 has_docs: true

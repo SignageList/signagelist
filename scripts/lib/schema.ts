@@ -125,6 +125,8 @@ const ProductSchema = z
 		website: z.string().url(),
 		year_founded: z.number().nullable(),
 		headquarters: z.array(z.string()),
+		// Slug of the company in data/companies that owns the product today
+		owner: z.string().nullable().default(null),
 		open_source: z.boolean(),
 		license: z.string().nullable().default(null),
 		source_code_url: z.string().url().nullable().default(null),

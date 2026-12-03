@@ -1,0 +1,17 @@
+date: "2022-11"
+announced: "2022-11-02"
+type: acquisition
+title: "Uniguest acquires MediaStar Systems"
+company: mediastar-systems
+acquirer: uniguest
+products:
+  - uniguest-mediastar
+outcome: continues
+summary: "Uniguest acquired MediaStar Systems (formerly Cabletime) of Newbury, UK, a maker of IPTV and digital signage hardware and software. The price was not disclosed. It was Uniguest's third acquisition of 2022 after Otrum and CPI Global's signage division."
+sources:
+  - url: "https://invidis.com/sixteen-nine/2022/11/02/35452/"
+    publisher: "Sixteen:Nine (invidis)"
+    title: "Uniguest Continues M&A Roll-Up, Acquiring UK-based IP Video Firm MediaStar Systems"
+  - url: "https://www.avinteractive.com/news/business/uniguest-announces-acquisition-of-mediastar-systems-03-11-2022/"
+    publisher: "AV Magazine"
+    title: "Uniguest announces acquisition of MediaStar Systems | AV Magazine"

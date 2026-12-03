@@ -1,0 +1,9 @@
+name: "The Jordan Company"
+slug: the-jordan-company
+website: null
+headquarters:
+  - USA
+parent: null
+status: active
+notes:
+  - "Private equity firm."

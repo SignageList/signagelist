@@ -1,0 +1,13 @@
+date: "2021-09"
+announced: "2021-09-23"
+type: acquisition
+title: "Uniguest acquires UCView"
+company: ucview
+acquirer: uniguest
+outcome: merged_into
+merged_into: uniguest-tripleplay
+summary: "Uniguest acquired UCView, a digital signage and IPTV software company near Los Angeles. The price was not disclosed. UCView was merged into Uniguest's Tripleplay division while continuing to serve its customers."
+sources:
+  - url: "https://www.avinteractive.com/news/business/tripleplay-merge-uniguest-digital-signage-iptv-brand-27-09-2021/"
+    publisher: "AV Magazine"
+    title: "Tripleplay parent company Uniguest acquires UCView | AV Magazine"

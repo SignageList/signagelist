@@ -1,0 +1,22 @@
+{{ define "main" }}
+
+<div class="max-w-5xl mx-auto px-6 py-8">
+
+  <div class="mb-6">
+    <h1 class="text-xl font-semibold text-neutral-900">Companies</h1>
+    <p class="text-sm text-neutral-600 mt-2 leading-relaxed max-w-3xl">The owners behind listed products: parent groups, vendors with more than one product, and buyers from outside the industry. A company appears here when it owns two or more listed products, has a parent, or is named in a <a href="/changes/" class="underline underline-offset-2 hover:text-neutral-900">company change</a>.</p>
+  </div>
+
+  <div class="bg-white rounded-2xl border border-neutral-200/80 shadow-sm divide-y divide-neutral-100 overflow-hidden">
+    {{ range sort .Pages "Title" }}
+    {{ $d := partial "company/data.html" .Params.company_slug }}
+    <a href="{{ .RelPermalink }}" class="flex flex-wrap items-baseline gap-x-3 gap-y-1 px-5 sm:px-6 py-3 hover:bg-neutral-50 transition-colors">
+      <span class="text-sm font-medium text-neutral-900">{{ .Title }}</span>
+      {{ if ne (.Params.status | default "active") "active" }}<span class="text-xs bg-neutral-100 text-neutral-600 px-2 py-0.5 rounded-md font-medium">{{ partial "company/status.html" .Params.status }}</span>{{ end }}
+      <span class="text-xs text-neutral-500 ml-auto tabular-nums">{{ len $d.products }} {{ if eq (len $d.products) 1 }}product{{ else }}products{{ end }} · {{ len $d.changes }} {{ if eq (len $d.changes) 1 }}change{{ else }}changes{{ end }}</span>
+    </a>
+    {{ end }}
+  </div>
+</div>
+
+{{ end }}
