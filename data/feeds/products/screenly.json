@@ -1,7 +1,13 @@
 {
   "source": "Screenly",
-  "fetched_at": "2026-12-03T04:46:32.174Z",
+  "fetched_at": "2026-12-04T05:50:57.628Z",
   "items": [
+    {
+      "title": "Anthias v2026.11: run every screen from one, set up Wi-Fi from your phone",
+      "link": "https://www.screenly.io/blog/2026/11/26/anthias-v2026-11-2/",
+      "date": "2026-11-26T00:00:00.000Z",
+      "description": "A lobby with 3 Anthias screens used to mean 3 browser tabs. You uploaded the same video 3 times, set the same schedule 3 times, and hoped you hadn't missed one. That changes with v2026.11.2 , out on …"
+    },
     {
       "title": "Screenly Sync 0x10: November updates from Screenly",
       "link": "https://www.screenly.io/blog/2026/11/06/screenly-sync-0x10/",
