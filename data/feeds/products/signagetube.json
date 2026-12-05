@@ -1,7 +1,19 @@
 {
   "source": "SignageTube",
-  "fetched_at": "2026-12-04T05:50:57.628Z",
+  "fetched_at": "2026-12-05T14:08:39.869Z",
   "items": [
+    {
+      "title": "What Is PowerPoint Live? Live Data in a PowerPoint Slideshow on One Screen",
+      "link": "https://signagetube.com/blog/what-is-powerpoint-live/",
+      "date": "2026-12-04T10:45:12.000Z",
+      "description": "PowerPoint Live is a Windows PowerPoint plugin that keeps a running slideshow up to date from Excel, text and JSON files. Made for one laptop and one screen. The post What Is PowerPoint Live? Live Da…"
+    },
+    {
+      "title": "How to Show Live Train Arrivals on a Screen, Built in PowerPoint",
+      "link": "https://signagetube.com/blog/live-train-arrivals-board-powerpoint/",
+      "date": "2026-12-04T10:45:01.000Z",
+      "description": "Build a live train arrivals board in PowerPoint with no coding: connect a JSON feed, link text boxes, copy the rows and turn on slide scrolling. The post How to Show Live Train Arrivals on a Screen, …"
+    },
     {
       "title": "How to Set Up Digital Signage with AI: Let ChatGPT, Claude or Gemini Do the Clicks",
       "link": "https://signagetube.com/blog/set-up-digital-signage-with-ai-assistant/",

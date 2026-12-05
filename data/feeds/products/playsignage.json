@@ -1,7 +1,13 @@
 {
   "source": "Play Digital Signage (PlaySignage)",
-  "fetched_at": "2026-12-04T05:50:57.628Z",
+  "fetched_at": "2026-12-05T14:08:39.869Z",
   "items": [
+    {
+      "title": "First Digital Signage MCP Connector With Full Control",
+      "link": "https://playsignage.com/blog/first-digital-signage-mcp-connector-full-control/",
+      "date": "2026-12-05T00:00:00.000Z",
+      "description": "Play Digital Signage (playsignage.com) is the first MCP connector in the world that gives anyone total control over their digital signage. Connect it once to Claude, ChatGPT, Grok or another AI app, …"
+    },
     {
       "title": "New: An Animated Wind Map for Your Screens",
       "link": "https://playsignage.com/blog/wind-map-animated-wind-on-your-screens/",
