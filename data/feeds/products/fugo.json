@@ -1,7 +1,13 @@
 {
   "source": "Fugo",
-  "fetched_at": "2026-12-06T14:17:52.604Z",
+  "fetched_at": "2026-12-07T16:48:34.764Z",
   "items": [
+    {
+      "title": "Grafana kiosk mode vs TV dashboard software for wall screens",
+      "link": "https://www.fugo.ai/blog/grafana-kiosk-mode-vs-tv-dashboard-software/",
+      "date": "2026-12-07T10:18:20.000Z",
+      "description": "Grafana kiosk mode makes a dashboard look right on a big screen, but it doesn't get it there or keep it signed in. Here's how kiosk mode compares with TV dashboard software."
+    },
     {
       "title": "Is it safe to put dashboards on a TV?",
       "link": "https://www.fugo.ai/blog/is-it-safe-to-put-dashboards-on-a-tv/",
