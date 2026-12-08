@@ -1,0 +1,42 @@
+name: Usono
+slug: usono
+description: Simple cloud digital signage for small businesses that runs on a TV's web browser or the Fire TV app, with screens manageable from ChatGPT or Claude.
+website: https://usono.co/
+year_founded: 2026
+headquarters:
+  - USA
+open_source: false
+has_mcp: true
+developer_portal_url: https://usono.co/ai
+self_signup: true
+discontinued: false
+categories:
+  - CMS
+platforms:
+  - Fire OS
+  - Web Browser
+models:
+  - delivery: cloud
+    free_trial: true
+    pricing_available: true
+    has_freemium: false
+    pricing:
+      - name: Monthly
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: 7
+        yearly: null
+stats: {}
+notes:
+  - Usono is made by Usono LLC, an independent company founded by Isaac Moreno in Oregon.
+  - The free trial lasts 7 days and needs no credit card. Team members can be added at no extra cost.
+  - A TV plays content by opening player.usono.co in its web browser and entering a 4-letter code, or through the Fire TV app.
+  - Screens can be managed from Claude and ChatGPT through an MCP connector, which can switch playlists, set schedules and refresh a screen.
+features: []
+integrations: []
+target_audience: []
+deployment_options: []
+support_channels: []
+languages: []
+screenshots: []
+last_verified: null
