@@ -1,15 +1,17 @@
-name: Look DS
+name: Look Digital Signage
 slug: look-ds
 description: Cloud-based digital signage software for remote screen management with templates, AI tools, and integrations.
 website: https://www.lookdigitalsignage.com/
 year_founded: 2016
 headquarters:
   - USA
-  - Russia
 open_source: false
 rss_feed_url: https://www.lookdigitalsignage.com/blog/rss.xml
 has_docs: true
 docs_url: https://www.lookdigitalsignage.com/knowledge-base
+has_api: true
+has_sso: true
+has_saml: true
 self_signup: true
 discontinued: false
 categories:
@@ -35,23 +37,69 @@ models:
         billing_basis: per_device
         monthly: 15
         yearly: 162
+        max_screens: 5
+      - name: 6-10 Screens
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: 13
+        yearly: 140.4
+        max_screens: 10
+      - name: 11-20 Screens
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: 12
+        yearly: 129.6
+        max_screens: 20
+      - name: 21-50 Screens
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: 10
+        yearly: 108
+        max_screens: 50
+      - name: 51-100 Screens
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: 9
+        yearly: 97.2
+        max_screens: 100
+      - name: 101-200 Screens
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: 8
+        yearly: 86.4
+        max_screens: 200
+      - name: 201+ Screens
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: 6
+        yearly: 64.8
 stats:
   screens:
-    total: 25000
-    source: https://www.lookdigitalsignage.com/about-us
-    date: 2025-04
+    total: 60000
+    source: https://www.lookdigitalsignage.com/
+    date: 2026-12
 compliance:
   gdpr:
     status: compliant
     source: https://www.lookdigitalsignage.com/privacy-policy
     checked: 2026-11
-notes: []
+notes:
+  - Look DS LLC is the company behind Look Digital Signage. It is registered in Wilmington, Delaware.
+  - Pricing is per screen, with the rate falling as the screen count grows, from $15 a screen a month for 1 to 5 screens to $6 for more than 200. Annual billing takes 10% off.
+  - SSO uses SAML 2.0, and the setup guide covers Okta.
+  - The API is used to trigger content changes on screens from other tools, through action links called with an API key. There is also a Zapier integration.
+  - The vendor reports more than 11,000 users in over 120 countries.
 reviews:
   g2:
     url: https://www.g2.com/products/look-digital-signage/reviews
     rating: 5.0
     review_count: 67
     retrieved: "2026-11-02"
+  capterra:
+    url: https://www.capterra.com/p/156798/Look/
+    rating: 4.9
+    review_count: 134
+    retrieved: "2026-12-08"
 features: []
 integrations: []
 target_audience: []
