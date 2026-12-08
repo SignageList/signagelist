@@ -1,7 +1,13 @@
 {
   "source": "SignageTube",
-  "fetched_at": "2026-12-07T16:48:34.764Z",
+  "fetched_at": "2026-12-08T16:26:53.198Z",
   "items": [
+    {
+      "title": "Oracle, ODBC and OPC: Getting Industry 4.0 Data Onto a Display",
+      "link": "https://signagetube.com/blog/industry-4-0-data-display/",
+      "date": "2026-12-08T09:00:00.000Z",
+      "description": "How industrial data actually reaches a screen: OPC for machines, ODBC for databases, Oracle for ERP. The post Oracle, ODBC and OPC: Getting Industry 4.0 Data Onto a Display first appeared on SignageT…"
+    },
     {
       "title": "What Is PowerPoint Live? Live Data in a PowerPoint Slideshow on One Screen",
       "link": "https://signagetube.com/blog/what-is-powerpoint-live/",

@@ -1,7 +1,13 @@
 {
   "source": "Screenly",
-  "fetched_at": "2026-12-07T16:48:34.764Z",
+  "fetched_at": "2026-12-08T16:26:53.198Z",
   "items": [
+    {
+      "title": "Screenly penetration test 2026: Pen Test Partners results",
+      "link": "https://www.screenly.io/blog/2026/12/04/pen-test-partners-network-assessment/",
+      "date": "2026-12-04T00:00:00.000Z",
+      "description": "From October 2 to 8, 2026, Pen Test Partners ran a penetration test on a Screenly Player Max running ScreenlyOS and on the Screenly cloud. They found two issues, both rated low risk and both fixed. N…"
+    },
     {
       "title": "Anthias v2026.11: run every screen from one, set up Wi-Fi from your phone",
       "link": "https://www.screenly.io/blog/2026/11/26/anthias-v2026-11-2/",
