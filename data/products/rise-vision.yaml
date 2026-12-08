@@ -10,6 +10,8 @@ open_source: false
 rss_feed_url: https://www.risevision.com/blog/rss.xml
 has_docs: true
 docs_url: https://help.risevision.com/hc/en-us
+has_sso: true
+has_saml: true
 self_signup: true
 discontinued: false
 categories:
@@ -36,6 +38,16 @@ models:
         billing_basis: per_device
         monthly: 12
         yearly: 132
+      - name: Advanced
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: null
+        yearly: 156
+      - name: Enterprise
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: null
+        yearly: 180
 stats:
   screens:
     total: 77846
@@ -47,11 +59,20 @@ compliance:
     detail: Type II
     source: https://www.risevision.com/security
     checked: 2026-11
+  tx_ramp:
+    status: certified
+    detail: Level 1
+    source: https://trust.risevision.com/
+    checked: 2026-12
   vpat:
     status: compliant
     source: https://www.risevision.com/security
     checked: 2026-11
-notes: []
+notes:
+  - SSO uses SAML and works with any SAML identity provider. Rise Vision has tested it with Microsoft Entra, Google Workspace, Okta and ClassLink.
+  - There is no built-in MFA. MFA can be enforced through an SSO identity provider such as Microsoft Entra or Google Workspace, or by signing in with Google.
+  - A HECVAT Lite self-assessment is available from the Rise Vision Trust Center.
+  - Listed prices are for businesses and government. Schools, higher education and non-profits pay less, from $11 a display a month or $119 a year on Basic, and K-12 schools can take Enterprise at $1,399 a school a year for unlimited displays. Advanced and Enterprise are billed yearly only, SSO is part of Enterprise, and volume discounts start at 11, 70 and 200 displays.
 reviews:
   g2:
     url: https://www.g2.com/products/rise-vision/reviews
