@@ -1,0 +1,79 @@
+name: Lucit
+slug: lucit
+description: Dynamic creative platform that connects data feeds to digital billboards and signage, for advertisers, agencies and media owners running DOOH campaigns.
+website: https://www.lucit.cc/
+year_founded: 2019
+headquarters:
+  - USA
+open_source: false
+has_api: true
+developer_portal_url: https://www.lucit.cc/developers
+has_docs: true
+docs_url: https://lucit.app/docs
+has_cli: true
+has_mcp: true
+self_signup: true
+discontinued: false
+categories:
+  - CMS
+  - Content provider
+platforms:
+  - Android
+  - iOS
+  - Linux
+  - Web Browser
+  - Windows
+models:
+  - delivery: cloud
+    free_trial: true
+    pricing_available: true
+    has_freemium: false
+    pricing:
+      - name: Advertiser
+        payment_model: subscription
+        billing_basis: flat_rate
+        monthly: 150
+        yearly: 1950
+      - name: Media Owner
+        payment_model: subscription
+        billing_basis: flat_rate
+        monthly: 500
+        yearly: 6500
+      - name: Ad Agency
+        payment_model: subscription
+        billing_basis: flat_rate
+        monthly: 500
+        yearly: 6500
+      - name: Lightning player
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: 24
+        yearly: 312
+      - name: Enterprise
+        payment_model: subscription
+        billing_basis: flat_rate
+        monthly: null
+        yearly: null
+stats:
+  screens:
+    total: 80000
+    source: https://www.lucit.cc/
+    date: 2026-12
+notes:
+  - Lucit is made by Lucit, LLC of Bismarck, North Dakota, co-founded in 2019 by Gina Gordon and Eric Kubischta.
+  - "Billing runs in 4-week cycles, 13 a year, in USD. The prices listed are per cycle, and the yearly figures are 13 cycles."
+  - The Advertiser plan includes 80,000 plays a cycle, then $2.50 per 1,000 plays up to 200,000 and $0.50 per 1,000 after that. The Media Owner and Ad Agency plans include 200,000 plays, then $0.50 per 1,000.
+  - The Lightning player has a $500 minimum per cycle, which covers up to 20 online devices. It is $24 per device for 21 to 100 devices and $23 for 101 to 1,000. Setup is $150 per device, or $350 with a cellular modem, and cellular service adds $15 per device per cycle.
+  - Lightning runs on devices that can run a Chrome-based browser, including most Android devices and Windows PCs. It is in invite-only pre-release testing.
+  - For programmatic campaigns, Place Exchange and Broadsign include the Lucit fee in their own pricing. Through Vistar, Lucit bills $0.50 per 1,000 impressions on top of Vistar's fees.
+  - The creatives can run on any digital signage player that supports HTML content.
+  - Two-factor authentication is required to sign in.
+  - The vendor reports that programmatic campaigns have run on more than 80,000 screens in the US, Canada and the UK.
+features: []
+integrations: []
+target_audience: []
+deployment_options: []
+support_channels: []
+languages: []
+screenshots: []
+last_verified: null
