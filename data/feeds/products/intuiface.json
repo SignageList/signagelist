@@ -1,7 +1,13 @@
 {
   "source": "Intuiface",
-  "fetched_at": "2026-12-07T16:48:34.764Z",
+  "fetched_at": "2026-12-08T16:26:53.198Z",
   "items": [
+    {
+      "title": "Good Enough for a Day: Why LLM-Built Interactive Experiences Don&#39;t Last",
+      "link": "https://www.intuiface.com/blog/good-enough-for-a-day-why-llm-built-interactive-experiences-dont-last",
+      "date": "2026-12-07T21:34:36.000Z",
+      "description": "Why LLM-built interactive kiosks and digital signage fall short, and how Intuiface's software solves each problem."
+    },
     {
       "title": "Opening Day Is the Easy Part",
       "link": "https://www.intuiface.com/blog/opening-day-is-the-easy-part",
