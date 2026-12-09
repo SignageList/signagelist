@@ -1,6 +1,6 @@
 name: CastHub
 slug: casthub
-description: Flat-rate digital signage with unlimited screens, enterprise features, and easy setup.
+description: Flat-rate digital signage CMS with a built-in AI assistant, an MCP server, and approved CMS partner status for the Amazon Signage Stick.
 website: https://cast-hub.com
 year_founded: 2025
 headquarters:
@@ -11,6 +11,9 @@ developer_portal_url: https://cast-hub.com/mcp/
 has_docs: true
 docs_url: https://cast-hub.com/docs/
 has_mcp: true
+has_cli: true
+has_sso: true
+has_saml: true
 rss_feed_url: https://cast-hub.com/feed/
 self_signup: true
 discontinued: false
@@ -21,37 +24,51 @@ platforms:
   - Android
   - ChromeOS
   - Fire OS
-  - iOS
   - Linux
   - macOS
   - Raspberry Pi
+  - Roku OS
   - Tizen
   - Web Browser
   - webOS
   - Windows
+  - tvOS
 models:
   - delivery: cloud
-    free_trial: true
+    free_trial: false
     pricing_available: true
-    has_freemium: false
+    has_freemium: true
     pricing:
-      - name: Basic
-        payment_model: subscription
+      - name: Free
+        payment_model: free
         billing_basis: flat_rate
-        monthly: 12
-        yearly: null
+        monthly: 0
+        yearly: 0
+        included_screens: 1
+        max_screens: 1
       - name: Pro
         payment_model: subscription
         billing_basis: flat_rate
-        monthly: 35
-        yearly: null
-      - name: Enterprise
+        monthly: 42
+        yearly: 420
+        included_screens: 10
+        max_screens: 10
+      - name: Team
         payment_model: subscription
         billing_basis: flat_rate
-        monthly: 95
-        yearly: null
+        monthly: 119
+        yearly: 1140
+        included_screens: 25
+        max_screens: 25
 stats: {}
-notes: []
+notes:
+  - Plans are a flat rate per account and count TVs running the CastHub app. Screens run from a web browser are free and unlimited on every plan.
+  - Team adds a login for each person with roles, SAML single sign-on, screen groups, schedules, emergency alerts and an audit log. An add-on for unlimited TVs costs $79 a month on yearly billing.
+  - The Basic plan is no longer offered to new customers, and the plan formerly called Enterprise was renamed Team on November 28, 2026.
+  - People can sign in with Microsoft or Google, so their organization's directory rules, multi-factor sign-in included, apply to CastHub.
+  - CastHub is an approved CMS partner for the Amazon Signage Stick. Players are also available for Fire TV, Android TV and Google TV, Samsung Tizen, LG webOS, Apple TV, Roku and Microsoft Teams Rooms, plus a browser player for computers.
+  - The MCP server works with Claude, ChatGPT, Microsoft Copilot, Gemini and Cursor, and a command-line tool covers scripts and agents that cannot use MCP.
+  - CastHub is based in Austin, Texas.
 reviews:
   g2:
     url: https://www.g2.com/products/casthub/reviews
