@@ -1,7 +1,7 @@
 name: GlooTV
 slug: glootv
 description: Multi-location platform combining local SEO, content creation, and in-store digital signage.
-website: https://glooclub.com/
+website: https://glooclub.com/e/lp/glootv/
 year_founded: 2022
 headquarters:
   - India
@@ -23,13 +23,17 @@ models:
     pricing_available: true
     has_freemium: false
     pricing:
-      - name: Simple pricing
+      - name: Premium
         payment_model: subscription
-        billing_basis: per_device
-        monthly: 15
-        yearly: 132
+        billing_basis: flat_rate
+        monthly: 29
+        yearly: null
+        included_screens: 3
+        max_screens: 3
 stats: {}
-notes: []
+notes:
+  - GlooTV is part of Gloo, which also offers local SEO and content tools for multi-location businesses.
+  - A free account is available to try GlooTV. The premium monthly plan covers up to 3 TVs for $29 in the US or ₹2,099 in India.
 features: []
 integrations: []
 target_audience: []
