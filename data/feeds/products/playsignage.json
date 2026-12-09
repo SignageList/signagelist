@@ -1,7 +1,13 @@
 {
   "source": "Play Digital Signage (PlaySignage)",
-  "fetched_at": "2026-12-08T16:26:53.198Z",
+  "fetched_at": "2026-12-09T18:47:53.542Z",
   "items": [
+    {
+      "title": "New: Live Traffic on Your Screens",
+      "link": "https://playsignage.com/blog/traffic-map-live-traffic-on-your-screens/",
+      "date": "2026-12-09T00:00:00.000Z",
+      "description": "Google Maps live traffic around your office, hotel or showroom, right where people stand before they leave. Three layouts, from the streets nearby to a whole region, and a QR code that puts the map o…"
+    },
     {
       "title": "First Digital Signage MCP Connector With Full Control",
       "link": "https://playsignage.com/blog/first-digital-signage-mcp-connector-full-control/",
