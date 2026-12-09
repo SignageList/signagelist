@@ -4,6 +4,7 @@ import { FilterEngine } from './filter'
 import { initGitHubStars } from './github-stars'
 import { initHomeUrlSync } from './home-url-sync'
 import { initProductModal } from './modal'
+import { initOutboundTracking } from './outbound-tracking'
 import { initPlatformDropdown } from './platform-dropdown'
 import { initSearch } from './search'
 import { initSort } from './sort'
@@ -27,6 +28,7 @@ document.addEventListener('DOMContentLoaded', () => {
 		})
 	}
 
+	initOutboundTracking()
 	initGitHubStars()
 
 	// Term pages (categories/platforms): store breadcrumb context on row click
@@ -219,14 +221,6 @@ document.addEventListener('DOMContentLoaded', () => {
 	initPlatformDropdown(engine)
 	initComplianceDropdown(engine)
 	initAuthenticationDropdown(engine)
-
-	document.addEventListener('click', (e) => {
-		const link = (e.target as HTMLElement).closest<HTMLAnchorElement>('a.outbound-link')
-		if (!link) return
-		if (typeof window.posthog?.capture === 'function') {
-			window.posthog.capture('outbound_link_click', { product: link.dataset.product || '', url: link.href })
-		}
-	})
 
 	engine.applyFilters()
 })
