@@ -1,0 +1,33 @@
+name: Groove Digital Signage
+slug: groove-digital-signage
+description: Managed digital signage service for multifamily properties, run from the Della OS cloud dashboard.
+website: https://www.getgrooven.com/solutions/digital-signage
+year_founded: null
+headquarters:
+  - USA
+open_source: false
+self_signup: false
+discontinued: false
+categories:
+  - CMS
+platforms: []
+models:
+  - delivery: cloud
+    free_trial: false
+    pricing_available: false
+    has_freemium: false
+    pricing: []
+notes:
+  - Groove Digital Signage runs on Della OS, a smart building platform. Groove Technology Solutions designs, installs and supports the service with an in-house US team.
+  - Della OS can pull in data from a property management system, community calendars and amenity schedules.
+  - Content can be published to one screen, one building or a whole portfolio. Pricing is by quote.
+stats: {}
+compliance: {}
+features: []
+integrations: []
+target_audience: []
+deployment_options: []
+support_channels: []
+languages: []
+screenshots: []
+last_verified: null

@@ -1,0 +1,34 @@
+name: VisionInfo CMS
+slug: visioninfo-cms
+description: Cloud digital signage content management and remote display management platform from Hisense.
+website: https://hisense-b2b.com/en/visioninfo-cms
+year_founded: null
+headquarters:
+  - China
+open_source: false
+self_signup: false
+discontinued: false
+categories:
+  - CMS
+platforms:
+  - Web Browser
+models:
+  - delivery: cloud
+    free_trial: false
+    pricing_available: false
+    has_freemium: false
+    pricing: []
+notes:
+  - VisionInfo CMS is made by Hisense and sold through its B2B business, which lists offices in Schiphol-Rijk (Netherlands) and Suwanee, Georgia (USA).
+  - Content is edited in a web browser editor, and the page mentions 4K playback and offline playback.
+  - Licences are requested through a form on the product page. No prices are published.
+stats: {}
+compliance: {}
+features: []
+integrations: []
+target_audience: []
+deployment_options: []
+support_channels: []
+languages: []
+screenshots: []
+last_verified: null

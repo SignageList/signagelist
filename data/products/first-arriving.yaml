@@ -1,0 +1,35 @@
+name: First Arriving
+slug: first-arriving
+description: Internal communications platform with digital signage for fire, EMS and local government departments.
+website: https://firstarriving.com
+year_founded: null
+headquarters:
+  - USA
+open_source: false
+has_api: true
+self_signup: false
+discontinued: false
+categories:
+  - CMS
+platforms: []
+models:
+  - delivery: cloud
+    free_trial: false
+    pricing_available: false
+    has_freemium: false
+    pricing: []
+notes:
+  - First Arriving is based in Richmond, Virginia and serves public safety and local government in North America.
+  - Content shows on station TVs and is also reachable from desktop, tablet and mobile.
+  - Data can be pushed in through an API, CSV by email or SFTP.
+  - Pricing is by quote or demo request.
+stats: {}
+compliance: {}
+features: []
+integrations: []
+target_audience: []
+deployment_options: []
+support_channels: []
+languages: []
+screenshots: []
+last_verified: null
