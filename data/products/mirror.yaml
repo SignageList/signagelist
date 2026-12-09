@@ -9,7 +9,7 @@ open_source: false
 has_docs: true
 docs_url: https://www.mirrorsignage.io/docs
 self_signup: true
-discontinued: false
+discontinued: true
 categories:
   - CMS
 platforms:
