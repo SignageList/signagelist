@@ -1,7 +1,13 @@
 {
   "source": "Voome",
-  "fetched_at": "2026-12-09T18:47:53.542Z",
+  "fetched_at": "2026-12-10T20:43:57.054Z",
   "items": [
+    {
+      "title": "Remote Diagnostics and Hardware Control in Digital Signage",
+      "link": "https://voome.com/remote-diagnostics-hardware-control-digital-signage/",
+      "date": "2026-12-10T11:31:46.000Z",
+      "description": "Field-Service &#38; AIOps Architecture Voome • ISO 27001 / 9001 Remote Diagnostics and Hardware Control in Digital Signage: Why Basic CMS Platforms Fall Short Knowing whether a media player is merely…"
+    },
     {
       "title": "Voome vs. ScreenCloud &#038; Yodeck: Why Enterprise Networks Outgrow SMB Signage Apps",
       "link": "https://voome.com/voome-vs-screencloud-yodeck-enterprise-digital-signage/",
