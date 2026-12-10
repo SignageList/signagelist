@@ -1,7 +1,7 @@
 name: Obscreen
 slug: obscreen
-description: Live media delivery platform for organizing and broadcasting content to monitors and TVs.
-website: https://www.obscreen.io/
+description: Digital signage CMS hosted in the EU or self-hosted with Docker, with scheduling, a layered composition editor, an MCP server, and native players for Android, Fire TV, Raspberry Pi, webOS, Tizen, Windows, macOS, and Linux.
+website: https://obscreen.com/
 year_founded: 2024
 headquarters:
   - France
@@ -10,26 +10,76 @@ has_api: true
 developer_portal_url: https://docs.obscreen.com/features/advanced/api
 has_docs: true
 docs_url: https://docs.obscreen.com
+has_mcp: true
 self_signup: true
 discontinued: false
 categories:
   - CMS
 platforms:
+  - Android
+  - Fire OS
   - Linux
+  - macOS
+  - Raspberry Pi
+  - Tizen
   - Web Browser
+  - webOS
+  - Windows
 models:
   - delivery: cloud
-    free_trial: true
+    free_trial: false
     pricing_available: true
     has_freemium: false
     pricing:
       - name: Basic Cloud
         payment_model: subscription
-        billing_basis: per_device
-        monthly: 3.43
+        billing_basis: flat_rate
+        monthly: 8
+        yearly: 76.8
+        included_screens: 2
+        overage_per_screen: 2
+      - name: Premium Cloud
+        payment_model: subscription
+        billing_basis: flat_rate
+        monthly: 18
+        yearly: 172.8
+        included_screens: 2
+        overage_per_screen: 2
+  - delivery: self-hosted
+    free_trial: true
+    pricing_available: true
+    has_freemium: true
+    pricing:
+      - name: Solo
+        payment_model: free
+        billing_basis: flat_rate
+        monthly: 0
+        yearly: 0
+        included_screens: 1
+        max_screens: 1
+      - name: Basic Desktop
+        payment_model: one-time
+        billing_basis: flat_rate
+        monthly: null
         yearly: null
+        price: 79
+        included_screens: 2
+        overage_per_screen: 2
+      - name: Premium Desktop
+        payment_model: one-time
+        billing_basis: flat_rate
+        monthly: null
+        yearly: null
+        price: 379
+        included_screens: 2
+        overage_per_screen: 2
 stats: {}
-notes: []
+notes:
+  - Pricing is listed in EUR. Every paid plan includes two screens; each extra screen is €2 per month, or €19.20 per year on yearly cloud billing.
+  - The self-hosted Basic and Premium licences are one-time payments with a 7-day free trial. The free Solo edition is limited to one screen, one playlist, and personal use.
+  - Native player apps, fleet management, and the REST API require a Premium plan. Basic and Solo play in a web browser only.
+  - White labeling (€3 per month) and live streaming (€20 per month) are paid options. A fully offline mode for networks without internet access is available on request.
+  - Obscreen is proprietary software under the Obscreen Private License. The public GitHub repository holds the Docker Compose file and documentation, not the source code.
 features: []
 integrations: []
 target_audience: []
