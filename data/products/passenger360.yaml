@@ -1,0 +1,33 @@
+name: Passenger360
+slug: passenger360
+description: Airport communication and digital signage platform from Synect for terminals, wayfinding and flight information displays.
+website: https://www.synectmedia.com/passenger360
+year_founded: null
+headquarters:
+  - USA
+open_source: false
+self_signup: false
+discontinued: false
+categories:
+  - CMS
+platforms: []
+models:
+  - delivery: cloud
+    free_trial: false
+    pricing_available: false
+    has_freemium: false
+    pricing: []
+notes:
+  - Passenger360 is made by Synect, which lists offices in Seattle, Washington and Orlando, Florida.
+  - The product page lists ticketing, wayfinding, security, FIDS, gates, baggage and multilingual content as touchpoints.
+  - No prices are published. Sales go through Synect.
+stats: {}
+compliance: {}
+features: []
+integrations: []
+target_audience: []
+deployment_options: []
+support_channels: []
+languages: []
+screenshots: []
+last_verified: null
