@@ -1,6 +1,6 @@
 {
   "source": "Taplist",
-  "fetched_at": "2026-12-03T04:46:32.174Z",
+  "fetched_at": "2026-12-11T21:52:41.803Z",
   "items": [
     {
       "title": "Easily restore your previous TV edits",
@@ -9,8 +9,20 @@
       "description": "Ever make a goof while editing your TV settings? We know we do!"
     },
     {
+      "title": "Easily restore your previous TV edits",
+      "link": "https://taplist.io/blog/easily-restore-your-previous-tv-edits",
+      "date": "2026-10-14T00:00:00.000Z",
+      "description": "Taplist.io now saves your recent TV edits automatically. Made a change you didn't like? Go back with the new Revert to a previous version button."
+    },
+    {
       "title": "Our menu editor just got better",
       "link": "https://taplistio-homepage.splatboard.workers.dev/blog/our-menu-editor-just-got-better",
+      "date": "2026-05-07T00:00:00.000Z",
+      "description": "Our menu editor just got a bunch of improvements! You can use it now, by navigating to Your Menus and editing your menus as usual."
+    },
+    {
+      "title": "Our menu editor just got better",
+      "link": "https://taplist.io/blog/our-menu-editor-just-got-better",
       "date": "2026-05-07T00:00:00.000Z",
       "description": "Our menu editor just got a bunch of improvements! You can use it now, by navigating to Your Menus and editing your menus as usual."
     },
@@ -21,10 +33,22 @@
       "description": "Five days in Philly with the independent beer community that built us. Taplist runs down CBC 2026."
     },
     {
+      "title": "We came. We saw. We drank. Taplist does CBC 2026.",
+      "link": "https://taplist.io/blog/cbc-2026-wrap-up",
+      "date": "2026-05-04T00:00:00.000Z",
+      "description": "Five days in Philadelphia with the independent beer community that built us. Read our recap of the 2026 Craft Brewers Conference."
+    },
+    {
       "title": "We're back at CBC — and powering the Official Beer Locator again",
       "link": "https://taplistio-homepage.splatboard.workers.dev/blog/were-back-at-cbc----and-powering-the-official-beer-locator-again",
       "date": "2026-04-15T00:00:00.000Z",
       "description": "Next week, the craft beer industry takes over Philadelphia for the Craft Brewers Conference. We'll be there too, and it's shaping up to be Taplist's biggest show yet."
+    },
+    {
+      "title": "We're back at CBC — and powering the Official Beer Locator again",
+      "link": "https://taplist.io/blog/were-back-at-cbc----and-powering-the-official-beer-locator-again",
+      "date": "2026-04-15T00:00:00.000Z",
+      "description": "The craft beer industry is heading to Philadelphia for CBC 2026. We'll be there too, powering the Official Beer Locator for the second year running."
     },
     {
       "title": "Better print menus are here!",
@@ -33,8 +57,20 @@
       "description": "We've just launched our new Print Menu Builder in beta. It has a ton of improvements."
     },
     {
+      "title": "Better print menus are here!",
+      "link": "https://taplist.io/blog/better-print-menus-are-here",
+      "date": "2026-04-01T00:00:00.000Z",
+      "description": "Our new Print Menu Builder is in beta. It brings a faster, more reliable designer, printing from your browser, page break control, and edit history."
+    },
+    {
       "title": "Taplist Now Pairing with Amazon Signage Stick",
       "link": "https://taplistio-homepage.splatboard.workers.dev/blog/taplist-amazon-signage-stick-support",
+      "date": "2026-03-10T00:00:00.000Z",
+      "description": "Taplist now works with Amazon Signage Stick—purpose-built hardware for breweries and bars managing multiple displays across one venue or multiple locations."
+    },
+    {
+      "title": "Taplist Now Pairing with Amazon Signage Stick",
+      "link": "https://taplist.io/blog/taplist-amazon-signage-stick-support",
       "date": "2026-03-10T00:00:00.000Z",
       "description": "Taplist now works with Amazon Signage Stick—purpose-built hardware for breweries and bars managing multiple displays across one venue or multiple locations."
     },
@@ -45,10 +81,22 @@
       "description": "How data-driven menu design turns your POS into a competitive advantage"
     },
     {
+      "title": "Turning Menu Data Into Sales Insight",
+      "link": "https://taplist.io/blog/turning-menu-data-into-sales-insight",
+      "date": "2026-01-06T00:00:00.000Z",
+      "description": "Most breweries have a goldmine of sales data sitting in their POS. Learn how data-driven menu design turns it into a competitive advantage."
+    },
+    {
       "title": "Taplist.io is the first Digital Menu System to support Fire TV 4K Select, Vega OS",
       "link": "https://taplistio-homepage.splatboard.workers.dev/blog/fire-tv-4k-select-and-vega-os",
       "date": "2025-12-21T00:00:00.000Z",
       "description": "Taplist.io continues to lead as the digital menu platform with the best and most reliable hardware support. We've launched our app on Amazon's brand new low cost device, the Fire TV 4K Select."
+    },
+    {
+      "title": "Taplist.io is the first Digital Menu System to support Fire TV 4K Select, Vega OS",
+      "link": "https://taplist.io/blog/fire-tv-4k-select-and-vega-os",
+      "date": "2025-12-21T00:00:00.000Z",
+      "description": "Taplist.io was the first digital menu system to support Amazon's Fire TV 4K Select and its new Vega OS. See the post for our current hardware advice."
     },
     {
       "title": "Our Dashboard Has a New Look",
@@ -57,8 +105,20 @@
       "description": "The Taplist.io dashboard has a brand new look and navigation structure! It's our first major UI refresh in many years."
     },
     {
+      "title": "Our Dashboard Has a New Look",
+      "link": "https://taplist.io/blog/our-dashboard-has-a-new-look",
+      "date": "2025-12-10T00:00:00.000Z",
+      "description": "The Taplist.io dashboard has a brand new look and navigation structure! It's our first major UI refresh in many years."
+    },
+    {
       "title": "Post live and recurring events with Taplist.io",
       "link": "https://taplistio-homepage.splatboard.workers.dev/blog/feature-live-events",
+      "date": "2025-11-20T00:00:00.000Z",
+      "description": "Taplist.io now supports events. Easily create web pages to advertise your one-off or recurring events like trivia nights, special events, and more."
+    },
+    {
+      "title": "Post live and recurring events with Taplist.io",
+      "link": "https://taplist.io/blog/feature-live-events",
       "date": "2025-11-20T00:00:00.000Z",
       "description": "Taplist.io now supports events. Easily create web pages to advertise your one-off or recurring events like trivia nights, special events, and more."
     },
