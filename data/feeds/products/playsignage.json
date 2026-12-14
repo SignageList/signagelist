@@ -1,7 +1,13 @@
 {
   "source": "Play Digital Signage (PlaySignage)",
-  "fetched_at": "2026-12-13T19:53:06.106Z",
+  "fetched_at": "2026-12-14T22:09:40.319Z",
   "items": [
+    {
+      "title": "How CAP Emergency Alerts Work in Play Digital Signage",
+      "link": "https://playsignage.com/blog/cap-emergency-alerts-play-digital-signage/",
+      "date": "2026-12-14T00:00:00.000Z",
+      "description": "Yes, Play Digital Signage supports CAP emergency alerts, and it is confirmed with Alertus and Raptor Alert. Most of the setup happens in the dashboard: an emergency playlist, the CAP alert plugin and…"
+    },
     {
       "title": "New: Live Traffic on Your Screens",
       "link": "https://playsignage.com/blog/traffic-map-live-traffic-on-your-screens/",
