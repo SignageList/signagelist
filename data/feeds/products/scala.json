@@ -1,7 +1,13 @@
 {
   "source": "Scala",
-  "fetched_at": "2026-12-16T15:55:53.470Z",
+  "fetched_at": "2026-12-17T11:33:36.221Z",
   "items": [
+    {
+      "title": "Security management: questions to ask about an in-store experience management platform",
+      "link": "https://www.scala.com/in-store-experience-management-platform-security/",
+      "date": "2026-12-17T07:00:00.000Z",
+      "description": "Security is a key consideration when choosing an in-store experience management platform. Explore six questions about access, governance, integrations, certifications, operations, and ongoing review—…"
+    },
     {
       "title": "Scala adds Quividi’s VidiReports, the leading and pioneering edge audience intelligence solution powered by sensors to its App Library to connect audience insights with in-store experiences",
       "link": "https://www.scala.com/scala-adds-quividi-to-app-library/",
