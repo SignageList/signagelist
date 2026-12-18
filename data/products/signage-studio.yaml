@@ -1,7 +1,7 @@
 name: Signage Studio
 slug: signage-studio
 description: Digital signage software for creating and managing display presentations and content.
-website: https://lcdledsigns.com.au/digital-signage-products/digital-signage-software/signage-studio.html
+website: https://web.archive.org/web/20250312055701/https://lcdledsigns.com.au/digital-signage-products/digital-signage-software/signage-studio.html
 year_founded: 2010
 headquarters:
   - Australia
@@ -9,7 +9,7 @@ open_source: false
 has_docs: false
 docs_url: null
 self_signup: false
-discontinued: false
+discontinued: true
 categories:
   - CMS
 platforms:

@@ -1,7 +1,7 @@
 name: SageVIEW
 slug: sageview
 description: Targeted media digital signage platform for location-based content delivery.
-website: https://www.sagenet.com/service/sageview/
+website: https://web.archive.org/web/20260715040956/https://www.sagenet.com/service/sageview/
 year_founded: 2021
 headquarters:
   - USA
@@ -9,7 +9,7 @@ open_source: false
 has_docs: false
 docs_url: null
 self_signup: false
-discontinued: false
+discontinued: true
 categories:
   - CMS
 platforms: []

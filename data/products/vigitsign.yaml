@@ -1,7 +1,7 @@
 name: VIGITSIGN
 slug: vigitsign
 description: ""
-website: https://v-series.net/software/vigitsign/
+website: https://web.archive.org/web/20190310120723/http://v-series.net/v2/vigitsign/
 year_founded: 2005
 headquarters:
   - Malaysia
@@ -9,7 +9,7 @@ open_source: false
 has_docs: false
 docs_url: null
 self_signup: false
-discontinued: false
+discontinued: true
 categories:
   - CMS
 platforms: []

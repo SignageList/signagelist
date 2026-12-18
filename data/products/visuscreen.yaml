@@ -1,7 +1,7 @@
 name: VisuScreen
 slug: visuscreen
 description: Digital signage software for managing and displaying dynamic content with an integrated image library.
-website: https://en.wedeko.com/digital-signage-software
+website: https://web.archive.org/web/20251211171739/https://en.wedeko.com/digital-signage-software
 year_founded: 2021
 headquarters:
   - Germany
@@ -10,7 +10,7 @@ open_source: false
 has_docs: false
 docs_url: null
 self_signup: false
-discontinued: false
+discontinued: true
 categories:
   - CMS
 platforms: []
