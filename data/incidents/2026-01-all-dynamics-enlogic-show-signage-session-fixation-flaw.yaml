@@ -1,0 +1,18 @@
+date: "2026-01-06"
+title: "All-Dynamics enlogic:show signage session fixation flaw allows authentication bypass"
+location: "Global"
+country: "Global"
+sector: vendor
+type: vulnerability
+summary: "NVD published CVE-2020-36913, a session fixation flaw in All-Dynamics Software's enlogic:show Digital Signage System 2.0.2. An attacker can set a predefined PHP session identifier during login and send forged GET requests to welcome.php with that token, bypassing authentication and opening the way to cross-site request forgery. VulnCheck scored it 8.5 under CVSS v4 and lists version 2.0.3 in the vendor changelog. Zero Science Lab first reported it in 2020 as ZSL-2020-5577."
+products:
+  - "All-Dynamics enlogic:show Digital Signage System"
+cve:
+  - CVE-2020-36913
+sources:
+  - url: "https://nvd.nist.gov/vuln/detail/CVE-2020-36913"
+    publisher: "NIST NVD"
+    title: "CVE-2020-36913"
+  - url: "https://www.vulncheck.com/advisories/all-dynamics-software-enlogicshow-session-fixation-authentication-bypass"
+    publisher: "VulnCheck"
+    title: "All-Dynamics Software enlogic:show 2.0.2 Session Fixation Authentication Bypass"
