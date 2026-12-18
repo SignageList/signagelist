@@ -1,0 +1,8 @@
+name: "Google"
+slug: google
+website: https://www.google.com/
+headquarters:
+  - USA
+parent: null
+status: active
+notes: []

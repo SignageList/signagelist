@@ -1,0 +1,19 @@
+date: "2026-08-26"
+type: acquisition
+title: "DAZN acquires EverPass Media, owner of UPshow"
+company: everpass-media
+acquirer: dazn
+products:
+  - upshow
+outcome: unknown
+summary: "DAZN announced an agreement to acquire EverPass Media on August 26, 2026. EverPass is the commercial venue sports distributor that bought UPshow in 2024. Terms were not disclosed. EverPass's owners RedBird Capital Partners, 32 Equity and TKO Group Holdings become minority shareholders in DAZN. EverPass is to rebrand as DAZN for Business, with its venue screen platform as the base of that business. No completion date was published, but everpass.com now states that EverPass has been acquired by DAZN For Business, and upshow.tv redirects to everpass.com."
+sources:
+  - url: "https://everpass.com/dazn-to-acquire-everpass-media/"
+    publisher: "EverPass Media"
+    title: "DAZN to Acquire EverPass Media, Accelerating U.S. Expansion and Strengthening Its Next-Generation Commercial Distribution Platform"
+  - url: "https://www.tvtechnology.com/business/dazn-accelerates-u-s-expansion-with-acquisition-of-everpass-media"
+    publisher: "TV Tech"
+    title: "DAZN Accelerates U.S. Expansion with Acquisition of EverPass Media"
+  - url: "https://frontofficesports.com/dazn-everpass-media-nfl-sunday-ticket-rights/"
+    publisher: "Front Office Sports"
+    title: "DAZN Acquires EverPass Media, Gains NFL Sunday Ticket's Commercial Rights"

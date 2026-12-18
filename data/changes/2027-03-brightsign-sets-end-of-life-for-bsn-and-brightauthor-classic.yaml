@@ -1,0 +1,16 @@
+date: "2027-03"
+announced: "2025-07-30"
+type: end_of_life
+title: "BrightSign sets end of life for BSN, BSNEE and BrightAuthor classic"
+company: brightsign
+products:
+  - brightsign
+outcome: continues
+summary: "BrightSign announced on July 30, 2025 that its legacy BrightSign Network (BSN), BSN Enterprise Edition and BrightAuthor classic software would reach end of life. BSNEE maintenance renewals stopped after December 2025 and its support ends in December 2026. Final BSN subscription renewals ended by March 2026, and BSN and BrightAuthor classic shut down in March 2027. BrightSign points customers to BrightSign Control and BrightSign Author Plus."
+sources:
+  - url: "https://www.brightsign.biz/end-of-life/"
+    publisher: "BrightSign"
+    title: "End-of-Life & Migration Information | BrightSign"
+  - url: "https://docs.brightsign.biz/releases/end-of-life-eol-policy"
+    publisher: "BrightSign documentation"
+    title: "End of Life (EOL) Policy"

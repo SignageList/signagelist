@@ -1,0 +1,16 @@
+date: "2025-10-15"
+type: acquisition
+title: "Dashing Group acquires Seen Technology, maker of SeenCMP"
+company: seen-technology
+acquirer: dashing-group
+products:
+  - seencmp
+outcome: continues
+summary: "Australian agency Dashing Group bought Seen Technology, a digital signage and display hardware company, reported on October 15, 2025. Terms were not disclosed. The business now trades as Seen by Dashing. seentechnology.com.au redirects to seenbydashing.com.au, which still lists SeenCMP as a product."
+sources:
+  - url: "https://www.bandt.com.au/dashing-group-acquires-digital-signage-solution-company-seen-technology/"
+    publisher: "B&T"
+    title: "Dashing Group Acquires Digital Signage Solution Company Seen Technology"
+  - url: "https://www.seenbydashing.com.au/seencmp"
+    publisher: "Seen by Dashing"
+    title: "SeenCMP"

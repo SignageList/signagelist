@@ -1,0 +1,17 @@
+date: "2025-06"
+announced: "2025-04-08"
+type: acquisition
+title: "Valsoft acquires Qmatic"
+company: qmatic
+acquirer: valsoft
+products:
+  - qmatic-display
+outcome: continues
+summary: "Altor Fund II agreed to sell Qmatic Group AB, the queue management and customer journey software company based in Mölndal, Sweden, to Valsoft Corporation Ireland, part of the Montreal-based vertical software group Valsoft. Altor had owned Qmatic since 2007. The deal was announced in April 2025 and completed in June 2025. Terms were not disclosed."
+sources:
+  - url: "https://www.mainsights.io/ma-news/altor-divests-qmatic-its-queue-management-solutions-company-to-valsoft"
+    publisher: "Mainsights"
+    title: "Altor divests Qmatic, its queue management solutions company, to Valsoft"
+  - url: "https://www.rwbaird.com/transactions/investment-banking/dealcard/6522/"
+    publisher: "Baird"
+    title: "Qmatic Is Acquired by Valsoft"

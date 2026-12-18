@@ -1,0 +1,9 @@
+name: "DAZN"
+slug: dazn
+website: https://www.dazn.com/
+headquarters:
+  - United Kingdom
+parent: null
+status: active
+notes:
+  - "Sports streaming company."

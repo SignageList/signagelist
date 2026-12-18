@@ -1,0 +1,17 @@
+date: "2025-03-01"
+announced: "2025-02-25"
+type: asset_purchase
+title: "Bütema buys the assets of Wedeko"
+company: wedeko
+acquirer: butema
+products:
+  - visuscreen
+outcome: unknown
+summary: "German retail display maker Bütema AG took over the business of Wedeko GmbH of Erbach, the digital signage company behind VisuScreen, with effect from March 1, 2025, including its eleven staff and existing customers. Wedeko had about EUR 3 million in annual turnover. Bütema kept the Wedeko name for digital signage totems and shop window products. The price was not disclosed. wedeko.com now redirects to Bütema, whose own digital signage software page does not mention VisuScreen."
+sources:
+  - url: "https://invidis.com/news/2025/03/butema-wedeko-is-an-ideal-addition/"
+    publisher: "invidis"
+    title: "Bütema: \"Wedeko is an Ideal Addition\""
+  - url: "https://fashionunited.de/nachrichten/business/einzelhandelslosungen-butema-ag-ubernimmt-wedeko-gmbh/2025022560411"
+    publisher: "FashionUnited"
+    title: "Einzelhandelslösungen: Bütema AG übernimmt Wedeko GmbH"
