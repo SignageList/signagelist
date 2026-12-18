@@ -1,0 +1,14 @@
+date: "2025-12-31"
+title: "Taoyuan airport bus displays show pro-unification slogans after vendor back end is breached"
+location: "Route 1968, Xindian to Taoyuan International Airport, Taiwan"
+country: "Taiwan"
+sector: transit
+type: hijack
+summary: "Early on December 31, 2025, the on-board scrolling stop displays on Da-You Bus route 1968 to Taoyuan International Airport showed slogans such as 'Taiwan independence forces will perish', during Chinese military drills around Taiwan. The operator said the display control centre was maintained by Chunghwa Telecom and its server was entered at about 1 a.m.; the fault was cleared about an hour after a 9 a.m. passenger report. The Highway Bureau said a cooperating vendor's back-end system was hacked and ordered all bus operators to check their displays daily. Chunghwa Telecom said its own system was not hacked and that a client account password had leaked. The attacker is unknown."
+sources:
+  - url: "https://www.ithome.com.tw/news/173238"
+    publisher: "iThome"
+  - url: "https://news.ltn.com.tw/news/life/breakingnews/5297560"
+    publisher: "Liberty Times"
+  - url: "https://news.tvbs.com.tw/life/3089743"
+    publisher: "TVBS"

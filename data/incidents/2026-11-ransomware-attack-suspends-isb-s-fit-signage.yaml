@@ -1,0 +1,14 @@
+date: "2026-11-24"
+title: "Ransomware attack suspends ISB's FiT Signage digital signage service in Japan"
+location: "Japan"
+country: "Japan"
+sector: vendor
+type: ransomware
+summary: "ISB Co., Ltd. found traces of unauthorized access on the servers behind its FiT SDM device management service and its FiT Signage digital signage service on November 24, 2026. It suspended both services from 10:30 that day and cut the servers off from outside networks. A second notice on November 30 said police and an outside security firm were involved. A third notice on December 7 said it was ransomware that encrypted some files and that some customer-related information may have leaked. The number of affected customers, the group responsible and a restart date were not disclosed."
+products:
+  - "FiT Signage"
+sources:
+  - url: "https://scan.netsecurity.ne.jp/article/2026/12/11/57019.html"
+    publisher: "ScanNetSecurity"
+  - url: "https://www.issoh.co.jp/tech/details/20206/"
+    publisher: "Issoh"

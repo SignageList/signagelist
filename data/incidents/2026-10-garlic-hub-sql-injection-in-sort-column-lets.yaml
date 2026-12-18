@@ -1,0 +1,15 @@
+date: "2026-10-14"
+title: "Garlic-Hub SQL injection in sort_column lets any logged-in user read the database"
+location: "Global"
+country: "Global"
+sector: vendor
+type: vulnerability
+summary: "Garlic-Hub before 1.1.5 placed the sort_column parameter, used on pages such as /playlists, into the ORDER BY clause of its SQLite queries without validation. Any logged-in user could run blind SQL injection to extract table names, usernames, password hashes, user tokens and OAuth2 credentials, or slow the server with expensive subqueries. Write access was not possible. The project published the advisory on October 14, 2026 with a CVSS score of 6.5 and no CVE. The fix is in version 1.1.5. Garlic-Hub is a self-hosted tool for managing digital signage devices, content and playlists."
+products:
+  - "Garlic-Hub"
+related_products:
+  - garlic-signage
+sources:
+  - url: "https://github.com/garlic-signage/garlic-hub/security/advisories/GHSA-mxv7-9529-qqv6"
+    publisher: "Garlic-Hub"
+    title: "SQL Injection in sort_column parameter allows database-wide data exfiltration"

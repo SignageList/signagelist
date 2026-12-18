@@ -1,0 +1,14 @@
+date: "2026-08-27"
+title: "Displaydata, a UK electronic shelf label maker, listed by Qilin ransomware"
+location: "United Kingdom"
+country: "United Kingdom"
+sector: vendor
+type: breach
+summary: "The Qilin ransomware group listed Displaydata, a UK maker of electronic shelf labels and retail display systems, on its leak site on August 27, 2026, threatening to publish data unless the company made contact. The data claimed, its size and any company confirmation are unknown, and the trackers note the claim is unverified."
+sources:
+  - url: "https://www.dexpose.io/qilin-targets-electronics-firm-displaydata/"
+    publisher: "DeXpose"
+    title: "Qilin Targets Electronics Firm Displaydata"
+  - url: "https://www.breachsense.com/breaches/displaydata-data-breach/"
+    publisher: "Breachsense"
+    title: "Displaydata Data Breach in 2026"
