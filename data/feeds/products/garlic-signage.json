@@ -1,7 +1,13 @@
 {
   "source": "GarlicSignage",
-  "fetched_at": "2026-12-17T11:33:36.221Z",
+  "fetched_at": "2026-12-18T11:03:51.734Z",
   "items": [
+    {
+      "title": "Android Digital Signage Player: Setup Guide",
+      "link": "https://garlic-signage.com/resources/tutorials/android-digital-signage-setup/",
+      "date": "2026-12-17T11:00:00.000Z",
+      "description": "Step-by-step guide to turn an Android device into a locked-down 24/7 digital signage player with Garlic-Player 1.0 and Garlic-Launcher, without root."
+    },
     {
       "title": "Raspberry Pi Digital Signage: Self-Hosted Setup Guide",
       "link": "https://garlic-signage.com/resources/tutorials/raspberry-pi-digital-signage-setup/",
