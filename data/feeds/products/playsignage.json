@@ -1,7 +1,19 @@
 {
   "source": "Play Digital Signage (PlaySignage)",
-  "fetched_at": "2026-12-17T11:33:36.221Z",
+  "fetched_at": "2026-12-18T11:03:51.734Z",
   "items": [
+    {
+      "title": "Calendar on Digital Signage: Google, Outlook or Any iCal Link",
+      "link": "https://playsignage.com/blog/calendar-digital-signage-google-outlook-ical/",
+      "date": "2026-12-18T00:00:00.000Z",
+      "description": "Calendar is a Play Digital Signage plugin that shows events from Google Calendar, Outlook or any iCal link on your screens, as an agenda, a meeting room busy/free sign, a day timeline, a week and mor…"
+    },
+    {
+      "title": "New: Custom Roles for Your Digital Signage Team",
+      "link": "https://playsignage.com/blog/custom-roles-choose-what-each-team-member-can-do/",
+      "date": "2026-12-17T00:00:00.000Z",
+      "description": "Owners can now make roles of their own and tick exactly what each may do, from files and publishing to screens and billing. A content editor who can't publish, a screen technician who can't touch pla…"
+    },
     {
       "title": "24/7 Digital Signage Support With Real People | Play",
       "link": "https://playsignage.com/blog/play-digital-signage-24-7-support-2026/",

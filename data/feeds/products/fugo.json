@@ -1,7 +1,19 @@
 {
   "source": "Fugo",
-  "fetched_at": "2026-12-17T11:33:36.221Z",
+  "fetched_at": "2026-12-18T11:03:51.734Z",
   "items": [
+    {
+      "title": "How To Put a Salesforce Dashboard on a TV",
+      "link": "https://www.fugo.ai/blog/how-to-put-a-salesforce-dashboard-on-a-tv/",
+      "date": "2026-12-18T10:00:00.000Z",
+      "description": "Three ways to put a Salesforce dashboard on a TV, what each one is good for, and how to keep a Salesforce TV dashboard signed in and up to date."
+    },
+    {
+      "title": "How to measure employee engagement effectively",
+      "link": "https://www.fugo.ai/blog/how-to-measure-employee-engagement/",
+      "date": "2026-12-18T09:30:00.000Z",
+      "description": "How to measure employee engagement with surveys, pulse checks, conversations and workplace data, and how to include frontline staff and act on the results."
+    },
     {
       "title": "Everything you can do with Fugo in 2026",
       "link": "https://www.fugo.ai/blog/everything-you-can-do-with-fugo/",
