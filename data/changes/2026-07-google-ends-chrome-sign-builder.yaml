@@ -1,0 +1,16 @@
+date: "2026-07"
+announced: "2025-07-17"
+type: end_of_life
+title: "Google ends Chrome Sign Builder"
+company: google
+products:
+  - chrome-sign-builder
+outcome: discontinued
+summary: "Google announced on July 17, 2025 that Chrome Sign Builder, its Chrome app for scheduling content on managed ChromeOS kiosk devices, would be removed from the Chrome Web Store at the end of ChromeOS M150, as part of the phase-out of Chrome apps in kiosk mode. ChromeOS 150, scheduled for July 2026, is the last release to support Chrome apps in kiosk mode; devices on the long-term support channel keep support until April 2027. Google suggested Comeen or a self-deployed web app as replacements."
+sources:
+  - url: "https://www.androidenterprise.community/product-updates/chrome-sign-builder-deprecation-84"
+    publisher: "Android Enterprise Community"
+    title: "Chrome Sign Builder: Deprecation"
+  - url: "https://support.google.com/chrome/a/answer/15950395?hl=en"
+    publisher: "Google"
+    title: "End of support for Chrome apps - Chrome Enterprise and Education Help"

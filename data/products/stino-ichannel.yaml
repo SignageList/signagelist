@@ -1,7 +1,7 @@
 name: STiNO iChannel
 slug: stino-ichannel
 description: ""
-website: https://www.stino.biz/en/produkte
+website: https://web.archive.org/web/20260420181313/https://www.stino.biz/en/produkte
 year_founded: 2000
 headquarters:
   - Germany
@@ -10,7 +10,7 @@ rss_feed_url: https://www.stino.biz/en/produkte/feed/
 has_docs: false
 docs_url: null
 self_signup: false
-discontinued: false
+discontinued: true
 categories:
   - CMS
 platforms:

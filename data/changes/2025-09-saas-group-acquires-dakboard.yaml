@@ -1,0 +1,14 @@
+date: "2025-09"
+announced: "2025-09-17"
+type: acquisition
+title: "saas.group acquires DAKboard"
+company: dakboard
+acquirer: saas-group
+products:
+  - dakboard
+outcome: unknown
+summary: "saas.group, a buyer of software businesses, acquired DAKboard, the Syracuse, New York maker of wall display software and hardware founded in 2017. saas.group called it its 25th acquisition. The price and the future of the DAKboard brand were not disclosed."
+sources:
+  - url: "https://saas.group/blog/saas-group-announces-acquisition-of-dakboard/"
+    publisher: "saas.group"
+    title: "saas.group announces acquisition of DAKboard"

@@ -1,8 +1,9 @@
 name: EZ Plus
 slug: eztv
 description: Digital signage software for Apple TV with Google integrations, RSS feeds, and emergency alerts.
-website: https://eztv.plus/
+website: https://urbanloop.ai/signage
 year_founded: 2019
+owner: urbanloop
 headquarters:
   - USA
 open_source: false

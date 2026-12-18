@@ -1,10 +1,11 @@
 name: SeenCMP
 slug: seencmp
 description: ""
-website: https://www.seentechnology.com.au/seencmp-introduction
+website: https://www.seenbydashing.com.au/seencmp
 year_founded: 2014
 headquarters:
   - Australia
+owner: seen-technology
 open_source: false
 has_docs: false
 docs_url: null

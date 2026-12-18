@@ -1,0 +1,9 @@
+name: "LumApps"
+slug: lumapps
+website: https://www.lumapps.com/
+headquarters:
+  - France
+parent: null
+status: active
+notes:
+  - "Employee experience platform."

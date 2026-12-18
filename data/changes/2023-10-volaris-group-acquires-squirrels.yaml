@@ -1,0 +1,13 @@
+date: "2023-10-06"
+type: acquisition
+title: "Volaris Group acquires Squirrels, maker of Ditto"
+company: squirrels
+acquirer: volaris-group
+products:
+  - ditto
+outcome: continues
+summary: "Volaris Group acquired Squirrels LLC, the maker of the Ditto screen mirroring and digital signage service, AirParrot and Reflector. Squirrels' CEO stayed on and the products continued. The price was not disclosed."
+sources:
+  - url: "https://press.airsquirrels.com/volaris-group-acquires-squirrels-llc"
+    publisher: "Squirrels"
+    title: "Volaris Group Acquires Squirrels LLC"

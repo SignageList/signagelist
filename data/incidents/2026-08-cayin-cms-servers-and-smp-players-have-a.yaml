@@ -1,0 +1,29 @@
+date: "2026-08-26"
+title: "CAYIN CMS servers and SMP players have a file upload flaw that allows web shells"
+location: "Global"
+country: "Global"
+sector: vendor
+type: vulnerability
+summary: "TWCERT/CC published two flaws in CAYIN Technology's signage products. CVE-2026-80233 is an arbitrary file upload flaw in CMS-WS 1.0.25336, CMS-SE 11.0.25336, SMP 4.0.25336 and earlier versions: a remote attacker with privileged access can upload and run a web shell, giving code execution on the server (CVSS 3.1 score 7.2). CVE-2026-80234 is a missing authentication flaw in CMS-WS and CMS-SE that lets an unauthenticated remote attacker get a list of media files (CVSS 3.1 score 5.3). Both are fixed in CMS-WS 1.0.26198, CMS-SE 11.0.26198 and SMP 4.0.26198."
+products:
+  - "CAYIN CMS-WS"
+  - "CAYIN CMS-SE"
+  - "CAYIN SMP series"
+cve:
+  - CVE-2026-80233
+  - CVE-2026-80234
+related_products:
+  - cayin
+sources:
+  - url: "https://www.twcert.org.tw/en/cp-139-11135-189f7-2.html"
+    publisher: "TWCERT/CC"
+    title: "CAYIN Technology | CAYIN CMS-WS/CMS-SE/SMP - Arbitrary File Upload"
+  - url: "https://www.twcert.org.tw/en/cp-139-11136-f7bd2-2.html"
+    publisher: "TWCERT/CC"
+    title: "CAYIN Technology | CAYIN CMS-WS/CMS-SE - Missing Authentication"
+  - url: "https://nvd.nist.gov/vuln/detail/CVE-2026-80233"
+    publisher: "NIST NVD"
+    title: "CVE-2026-80233"
+  - url: "https://nvd.nist.gov/vuln/detail/CVE-2026-80234"
+    publisher: "NIST NVD"
+    title: "CVE-2026-80234"

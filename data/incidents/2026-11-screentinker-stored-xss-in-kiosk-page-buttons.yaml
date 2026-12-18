@@ -1,10 +1,10 @@
-date: "2026-11-19"
-title: "ScreenTinker stored XSS in kiosk page buttons can hijack an admin session (CVE-2026-132752)"
+date: "2026-11-17"
+title: "ScreenTinker patches stored XSS, cross-tenant and role boundary flaws in four November advisories"
 location: "Global"
 country: "Global"
 sector: vendor
 type: vulnerability
-summary: "ScreenTinker before 3.2.4 lets a user with kiosk page edit rights store a javascript: URL in a page button. When an administrator activates the button, the script runs in the dashboard's origin, which can hijack the session and give full control of the instance. VulnCheck scores it 5.4 under CVSS 3.1. The fix is in version 3.2.4."
+summary: "ScreenTinker published four high severity advisories between November 17 and 22, 2026. Workspace editors could run shell commands, install APKs and change the server URL on screens, every workspace member received other users' shell output, and the dashboard put the 7-day session token in screenshot URLs (fixed in 3.2.3). On the hosted service, an organization owner could turn off widget sandbox isolation so text widget script ran on the shared dashboard origin and could read other tenants' sessions (fixed in 3.2.4). A user with kiosk page edit rights could store a javascript: URL in a page button that runs in the dashboard origin when an administrator clicks it (CVE-2026-132752, fixed in 3.2.4). An internal review found six more issues fixed in 3.2.5: stored XSS in the playlist preview banner, deletion of other tenants' media through subtitle_url, a template sandbox bypass on the SSSP3 widget path, pairing code guessing limited only per IP address, a denial of service through HTML bundles, and account squatting on the hosted service."
 products:
   - "ScreenTinker"
 cve:
@@ -21,3 +21,12 @@ sources:
   - url: "https://www.vulncheck.com/advisories/screentinker-before-3.2.4-stored-xss-via-kiosk-page-button-javascript-url"
     publisher: "VulnCheck"
     title: "ScreenTinker before 3.2.4 Stored XSS via Kiosk Page Button javascript: URL"
+  - url: "https://github.com/screentinker/screentinker/security/advisories/GHSA-rvxj-33gm-crwp"
+    publisher: "ScreenTinker"
+    title: "Workspace role boundaries (editor/viewer) and session token exposure"
+  - url: "https://github.com/screentinker/screentinker/security/advisories/GHSA-2cc7-p32g-q7f4"
+    publisher: "ScreenTinker"
+    title: "Hosted tenants could disable widget sandbox isolation and run text-widget script on the shared dashboard origin"
+  - url: "https://github.com/screentinker/screentinker/security/advisories/GHSA-885f-qv76-v54j"
+    publisher: "ScreenTinker"
+    title: "Stored XSS on the dashboard origin, cross-tenant media deletion, and four further issues from an internal review"

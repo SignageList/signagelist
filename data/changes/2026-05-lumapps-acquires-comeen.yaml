@@ -1,0 +1,20 @@
+date: "2026-05"
+announced: "2026-04-21"
+type: acquisition
+title: "LumApps acquires Comeen"
+company: comeen
+acquirer: lumapps
+products:
+  - comeen
+outcome: continues
+summary: "LumApps, a French employee experience platform, signed a definitive agreement on April 21, 2026 to acquire Comeen, a French workplace experience platform covering space management, digital signage and visitor services. The price was not disclosed. Comeen says the deal closed in May 2026. The product is presented as \"Comeen by LumApps\" for now, existing contracts and pricing are unchanged, and Comeen's CEO leads a new LumApps business line called WEX (Workplace Experience)."
+sources:
+  - url: "https://www.lumapps.com/insights/press-releases/lumapps-to-acquire-comeen-to-expand-its-ai-employee-hub-into-workplace-experience"
+    publisher: "LumApps"
+    title: "LumApps to Acquire Comeen to Expand its AI Employee Hub into Workplace Experience"
+  - url: "https://comeen.com/comeen-lumapps-acquisition"
+    publisher: "Comeen"
+    title: "Comeen Joins LumApps: Building the Future of Workplaces"
+  - url: "https://invidis.com/news/2026/04/enterprise-communication-lumapps-to-acquire-comeen/"
+    publisher: "invidis"
+    title: "Enterprise Communication: Lumapps to Acquire Comeen"

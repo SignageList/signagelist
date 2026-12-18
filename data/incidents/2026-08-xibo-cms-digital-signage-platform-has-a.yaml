@@ -1,18 +1,40 @@
-date: "2026-08-31"
-title: "Xibo CMS digital signage platform has a privilege escalation flaw"
+date: "2026-08-11"
+title: "Xibo CMS has six flaws, including two authenticated remote code execution bugs"
 location: "Global"
 country: "Global"
 sector: vendor
 type: vulnerability
-summary: "NVD published a privilege escalation flaw in Xibo CMS. Xibo is an open source digital signage platform with a web content management system and Windows display player software."
+summary: "Xibo published five advisories on August 11, 2026 for Xibo CMS 4.4.3 and earlier, all fixed in 4.4.4. Two allow authenticated remote code execution: path traversal in remote template import lets a user with Layout Editor access write an attacker-fetched file anywhere under the CMS filesystem when the Xibo Exchange connector is enabled (CVE-2026-77577, CVSS 8.0), and a stalled library upload via URL lets a user with Library and Applications access leave a PHP web shell on the server (CVE-2026-77588, CVSS 7.2). A path traversal in module asset serving lets a user with Developer Template access read any file the web server can read (CVE-2026-77578, CVSS 8.8). The others are an open redirect through SAML RelayState when SAML is enabled (CVE-2026-77579) and file upload through a crafted layout ZIP (CVE-2026-77580). On August 31 NVD also published CVE-2026-52730, a missing authorization check in module settings fixed in 4.4.3. Xibo is an open source digital signage platform with a web content management system and Windows display player software."
 products:
   - "Xibo CMS"
 cve:
+  - CVE-2026-77577
+  - CVE-2026-77578
+  - CVE-2026-77579
+  - CVE-2026-77580
+  - CVE-2026-77588
   - CVE-2026-52730
 related_products:
   - xibo
 sources:
+  - url: "https://github.com/xibosignage/xibo-cms/security/advisories/GHSA-mgjq-cpf4-pjjw"
+    publisher: "Xibo"
+    title: "Authenticated RCE via Path Traversal Arbitrary File Write in Remote Template Import"
+  - url: "https://github.com/xibosignage/xibo-cms/security/advisories/GHSA-3xgq-r5vq-c9ff"
+    publisher: "Xibo"
+    title: "Authenticated Remote Code Execution via Path Traversal"
+  - url: "https://github.com/xibosignage/xibo-cms/security/advisories/GHSA-pc3g-2hhm-46qc"
+    publisher: "Xibo"
+    title: "Arbitrary File Read via Module Asset Path Traversal"
+  - url: "https://github.com/xibosignage/xibo-cms/security/advisories/GHSA-vhmj-m55w-4xxc"
+    publisher: "Xibo"
+    title: "URL Redirection to an untrusted Site when SAML is enabled"
+  - url: "https://github.com/xibosignage/xibo-cms/security/advisories/GHSA-xr7g-gv5j-ph8q"
+    publisher: "Xibo"
+    title: "Unrestricted media type injection and arbitrary file upload via crafted layout ZIP"
   - url: "https://nvd.nist.gov/vuln/detail/CVE-2026-52730"
     publisher: "NIST NVD"
     title: "CVE-2026-52730"
   - url: "https://github.com/xibosignage/xibo-cms/security/advisories/GHSA-6h64-j36j-h2v2"
+    publisher: "Xibo"
+    title: "Missing Authorization in Module::settingsForm due to PHP operator precedence"

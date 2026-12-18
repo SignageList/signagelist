@@ -1,0 +1,15 @@
+date: "2026-12-15"
+title: "ScreenTinker unauthenticated stored XSS via device pairing code"
+location: "Global"
+country: "Global"
+sector: vendor
+type: vulnerability
+summary: "ScreenTinker 3.3.2 and earlier let an unauthenticated client that can reach the device Socket.IO endpoint register a provisioning device with an arbitrary pairing code. The value was stored without strict validation and shown on the dashboard provisioning card without HTML escaping. The dashboard's content security policy allowed inline event handlers, so script ran in the session of any operator or administrator who opened the list of provisioning devices. ScreenTinker rated it critical with a CVSS score of 9.3 and published the advisory on December 15, 2026 with no CVE. The flaw was found by static review of the source, and no exploit was run against any system. The fix is in version 3.4.0."
+products:
+  - "ScreenTinker"
+related_products:
+  - screentinker
+sources:
+  - url: "https://github.com/screentinker/screentinker/security/advisories/GHSA-45r9-7j76-h8g4"
+    publisher: "ScreenTinker"
+    title: "Unauthenticated stored XSS via device-supplied pairing_code in dashboard provisioning card"

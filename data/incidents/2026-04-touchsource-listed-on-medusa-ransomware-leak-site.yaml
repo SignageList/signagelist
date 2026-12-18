@@ -1,0 +1,16 @@
+date: "2026-04-02"
+title: "Signage vendor TouchSource listed on Medusa ransomware leak site"
+location: "Colorado, USA"
+country: "USA"
+sector: vendor
+type: breach
+summary: "The Medusa ransomware group listed TouchSource, a US provider of interactive digital signage, wayfinding directories and kiosks, on its leak site on April 2, 2026, and threatened to publish company data unless TouchSource negotiated. No ransom amount or data size was published. The claim comes from leak-site trackers, and no statement from the company was found."
+products:
+  - "TouchSource"
+sources:
+  - url: "https://www.dexpose.io/medusa-ransomware-targets-touchsource/"
+    publisher: "DeXpose"
+    title: "Medusa Ransomware Targets TouchSource"
+  - url: "https://www.breachsense.com/breaches/touchsource-data-breach/"
+    publisher: "Breachsense"
+    title: "TouchSource data breach"

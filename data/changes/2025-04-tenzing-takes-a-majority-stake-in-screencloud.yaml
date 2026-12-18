@@ -1,0 +1,19 @@
+date: "2025-04-08"
+type: acquisition
+title: "Tenzing takes a majority stake in ScreenCloud"
+company: screencloud
+acquirer: tenzing
+products:
+  - screencloud
+outcome: continues
+summary: "Tenzing, a UK and European growth equity investor, made a majority investment in London-based ScreenCloud, announced on April 8, 2025. It was the fourth investment from Tenzing's £900m Fund III. Financial terms were not disclosed. The money is meant for sales, product development including AI, and selective acquisitions."
+sources:
+  - url: "https://silverpeakib.com/silverpeak-advises-screencloud-on-investment-from-tenzing"
+    publisher: "Silverpeak"
+    title: "Silverpeak advises ScreenCloud on investment from Tenzing to support next phase of global growth"
+  - url: "https://invidis.com/news/2025/04/cms-screencloud-secures-new-investor/"
+    publisher: "invidis"
+    title: "CMS: Screencloud Secures Strategic Investor"
+  - url: "https://www.lincolninternational.com/transactions/tenzing-has-made-an-investment-in-screencloud/"
+    publisher: "Lincoln International"
+    title: "Tenzing has made an investment in ScreenCloud"
