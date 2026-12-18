@@ -1,0 +1,13 @@
+date: "2025-12-16"
+type: acquisition
+title: "Univerus acquires Capital Networks"
+company: capital-networks
+acquirer: univerus
+products:
+  - audience-cms
+outcome: continues
+summary: "Univerus, an enterprise software company in Burnaby, British Columbia, acquired Capital Networks Limited, the Toronto digital signage company founded in 1991 that makes the Audience CMS. Capital Networks said it would keep operating with its current leadership and staff, and that integration with the Univerus platform would begin. The price was not disclosed."
+sources:
+  - url: "https://www.capitalnetworks.com/univerus-acquires-capital-networks-limited-to-expand-digital-signage-and-communication-solutions/"
+    publisher: "Capital Networks"
+    title: "Univerus Acquires Capital Networks Limited"

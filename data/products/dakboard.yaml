@@ -3,6 +3,7 @@ slug: dakboard
 description: WiFi-connected wall display for showing photos, calendars, news, and weather.
 website: https://dakboard.com/site
 year_founded: 2015
+owner: dakboard
 headquarters:
     - USA
 open_source: false

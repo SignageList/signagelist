@@ -1,0 +1,13 @@
+date: "2023-12-07"
+type: acquisition
+title: "REDYREF acquires Livewire Digital"
+company: livewire-digital
+acquirer: redyref
+products:
+  - engageiot
+outcome: continues
+summary: "REDYREF, a US maker of kiosks and interactive displays, acquired Livewire Digital, the developer of the Engage IoT signage and device management platform. The price was not disclosed."
+sources:
+  - url: "https://livewiredigital.com/redyref-acquires-livewire-digital/"
+    publisher: "Livewire Digital"
+    title: "REDYREF Acquires Livewire Digital"
