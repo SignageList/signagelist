@@ -1,7 +1,7 @@
 name: Neovo Signage
 slug: neovo-signage
 description: Cloud-based digital signage system combining displays, media players, and management software.
-website: https://solutions.agneovo.com/neovo-signage-cloud-based-digital-signage-solution
+website: https://web.archive.org/web/20260118005559/https://solutions.agneovo.com/neovo-signage-cloud-based-digital-signage-solution
 year_founded: 2019
 headquarters:
   - Taiwan
@@ -10,7 +10,7 @@ rss_feed_url: https://solutions.agneovo.com/neovo-signage-cloud-based-digital-si
 has_docs: false
 docs_url: null
 self_signup: true
-discontinued: false
+discontinued: true
 categories:
   - CMS
 platforms:

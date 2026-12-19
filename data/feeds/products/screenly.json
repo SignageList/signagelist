@@ -1,7 +1,13 @@
 {
   "source": "Screenly",
-  "fetched_at": "2026-12-08T16:26:53.198Z",
+  "fetched_at": "2026-12-18T11:03:51.734Z",
   "items": [
+    {
+      "title": "Screenly Sync 0x11: December updates from Screenly",
+      "link": "https://www.screenly.io/blog/2026/12/07/screenly-sync-0x11/",
+      "date": "2026-12-07T00:00:00.000Z",
+      "description": "Welcome to the 12th edition of Screenly Sync, where we share the latest product, app, and community updates from Screenly. The last few weeks brought a security test with no serious findings, a dashb…"
+    },
     {
       "title": "Screenly penetration test 2026: Pen Test Partners results",
       "link": "https://www.screenly.io/blog/2026/12/04/pen-test-partners-network-assessment/",

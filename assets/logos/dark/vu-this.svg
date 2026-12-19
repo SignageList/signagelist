@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-labelledby="t">
+<title id="t">V U This</title>
+<path fill="#2B52F5" d="M4 0H16V16H0V4A4 4 0 0 1 4 0Z"/>
+<path fill="#FFB825" d="M16 0H28A4 4 0 0 1 32 4V16H16Z"/>
+<path fill="#E84420" d="M0 16H32V28A4 4 0 0 1 28 32H4A4 4 0 0 1 0 28Z"/>
+</svg>

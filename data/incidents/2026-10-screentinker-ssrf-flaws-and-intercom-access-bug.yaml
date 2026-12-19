@@ -1,0 +1,26 @@
+date: "2026-10-13"
+title: "ScreenTinker fixes two SSRF flaws and an intercom access bug in version 2.6.2"
+location: "Global"
+country: "Global"
+sector: vendor
+type: vulnerability
+summary: "ScreenTinker published three advisories on October 13, 2026 for versions before 2.6.2. In hosted mode, the check on workspace admin supplied AI endpoint URLs looked only at the hostname string and never resolved it, so internal DNS names, IPv6 loopback literals or redirects let the server reach loopback, private network or cloud metadata services (CVE-2026-29019, published to NVD on December 18). A second SSRF passed the image URL returned by a custom AI endpoint straight to a server-side fetch (CVSS 7.7). The third let a read-only workspace viewer attach to an active two-way voice intercom session on a screen, to listen in or inject audio. All three are fixed in 2.6.2."
+products:
+  - "ScreenTinker"
+cve:
+  - CVE-2026-29019
+related_products:
+  - screentinker
+sources:
+  - url: "https://nvd.nist.gov/vuln/detail/CVE-2026-29019"
+    publisher: "NIST NVD"
+    title: "CVE-2026-29019"
+  - url: "https://github.com/screentinker/screentinker/security/advisories/GHSA-p76c-wc5c-r8v9"
+    publisher: "ScreenTinker"
+    title: "SSRF filter bypass in AI endpoint configuration allows tenant access to internal services and cloud metadata"
+  - url: "https://github.com/screentinker/screentinker/security/advisories/GHSA-4xm6-rpcp-w9j3"
+    publisher: "ScreenTinker"
+    title: "AI Image Generation SSRF via Unvalidated Returned Image URL"
+  - url: "https://github.com/screentinker/screentinker/security/advisories/GHSA-72xr-pphh-6v3m"
+    publisher: "ScreenTinker"
+    title: "Talk (voice intercom) publish/view REST endpoints use checkDeviceRead instead of checkDeviceOwnership"

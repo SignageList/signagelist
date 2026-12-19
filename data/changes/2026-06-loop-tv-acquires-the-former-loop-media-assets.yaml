@@ -1,0 +1,16 @@
+date: "2026-06-02"
+type: asset_purchase
+title: "Loop TV acquires the former Loop Media assets"
+company: loop-media
+acquirer: loop-tv
+products:
+  - loop-tv
+outcome: continues
+summary: "Loop TV announced on June 2, 2026 that it had completed the acquisition of the former Loop Media assets, which had been liquidated in 2025, and relaunched as an independent operating company under new leadership. The price was not disclosed. The venue network covers more than 5,000 bars, restaurants, gyms, hotels, retail locations and other venues, and runs with support from affiliated companies Fuzebox.AI and VIP Play."
+sources:
+  - url: "https://www.01net.it/loop-tv-relaunches-under-new-ownership-and-leadership/"
+    publisher: "Business Wire via 01net"
+    title: "Loop TV Relaunches Under New Ownership and Leadership"
+  - url: "https://invidis.com/news/2026/06/dooh-loop-tv-relaunches-under-new-ownership"
+    publisher: "invidis"
+    title: "DooH: Loop TV Relaunches Under New Ownership"

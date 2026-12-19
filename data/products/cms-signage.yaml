@@ -1,15 +1,15 @@
 name: CMS Signage
 slug: cms-signage
-description: ""
-website: https://cmssignage.com/
+description: Cloud digital signage CMS for Android and Fire TV screens, with playlists, multi-zone layouts, templates, widgets, weekday and time scheduling, and uptime and playback reports.
+website: https://www.cmssignage.com/
 year_founded: 2019
 headquarters:
   - India
 open_source: false
-has_docs: false
-docs_url: null
+has_docs: true
+docs_url: https://www.cmssignage.com/help
 self_signup: true
-discontinued: true
+discontinued: false
 categories:
   - CMS
 platforms:
@@ -26,12 +26,20 @@ models:
         billing_basis: per_device
         monthly: 10
         yearly: 110
+      - name: Enterprise
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: null
+        yearly: null
 stats:
   screens:
     total: 700
-    source: https://cmssignage.com/
-    date: 2025-04
-notes: []
+    source: https://www.cmssignage.com/
+    date: 2026-12
+notes:
+  - Developed by Opiekun Technologies Private Limited.
+  - "Enterprise plan for deployments above 50 screens: custom pricing with a private cloud setup."
+  - White-label branding options are available.
 features: []
 integrations: []
 target_audience: []

@@ -1,8 +1,8 @@
 name: SignDooh
 slug: signdooh
-description: Cloud digital signage CMS from Mexico for restaurants, retail and advertising screens, with Android TV, Fire TV and webOS players.
+description: Cloud digital signage platform from Mexico for managing, scheduling and updating advertising content on televisions across multiple locations, with AI image generation and IPTV advertising integration.
 website: https://signdooh.com/
-year_founded: 2025
+year_founded: 2024
 headquarters:
   - Mexico
 open_source: false
@@ -15,38 +15,45 @@ categories:
 platforms:
   - Android
   - Fire OS
+  - Raspberry Pi
+  - Tizen
   - webOS
+  - Windows
 models:
   - delivery: cloud
     free_trial: false
     pricing_available: true
     has_freemium: false
     pricing:
-      - name: Básico
+      - name: Basic
         payment_model: subscription
         billing_basis: per_device
-        monthly: 160
-        yearly: null
+        monthly: 8.18
+        yearly: 98.12
       - name: Plus
         payment_model: subscription
         billing_basis: per_device
-        monthly: 250
-        yearly: null
+        monthly: 12.58
+        yearly: 150.95
       - name: Pro
         payment_model: subscription
         billing_basis: per_device
-        monthly: 350
-        yearly: null
-      - name: Élite
+        monthly: 17.61
+        yearly: 211.34
+      - name: Elite
         payment_model: subscription
         billing_basis: per_device
-        monthly: 450
-        yearly: null
+        monthly: 22.64
+        yearly: 271.72
 stats: {}
 notes:
-  - Prices are in MXN per screen per month and can be changed or cancelled at any time. A custom Empresarial plan is quoted on request.
+  - "Prices are per device and billed annually. They are approximate USD conversions from Mexican pesos and vary with the exchange rate; monthly figures are the annual price divided by twelve."
+  - SignDooh is based in Chihuahua, Mexico.
   - Accounts are set up through sales, by WhatsApp, phone or the contact form.
-  - Players are listed for Android TV and Google TV, Fire TV, onn TV, LG webOS and Chrome. The vendor also sells display hardware, including totems and LED posters.
+  - Supported devices include Samsung Tizen and LG webOS smart TVs, Windows, Raspberry Pi, Android TV and Fire TV. For incompatible televisions, the vendor sells its own SignDooh TV Box.
+  - Features include AI image generation for promotional content, an integrated editor with over 48,000 images, OTA software updates, and IPTV advertising integration for inserting scheduled ads into television programming.
+  - Playback covers images, video and animation, YouTube video and background music, scrolling text scheduled by day and time, clock and local temperature widgets, split screen, horizontal and vertical orientation, Google Maps for business locations, and playback statistics and reports.
+  - Features vary by plan, and 24/7 operation depends on the subscription plan.
 features: []
 integrations: []
 target_audience: []

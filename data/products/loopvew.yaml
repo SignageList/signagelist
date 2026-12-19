@@ -1,0 +1,65 @@
+name: Loopvew
+slug: loopvew
+description: Digital signage CMS for scheduling playlists across screens on Android, Fire TV, Windows, Linux, Samsung Tizen, LG webOS and web browsers, with a free plan for two screens and a self-hosted Enterprise option.
+website: https://loopvew.com/
+year_founded: 2026
+headquarters:
+  - India
+open_source: false
+rss_feed_url: https://loopvew.com/changelog/rss.xml
+has_docs: true
+docs_url: https://loopvew.com/docs
+self_signup: true
+discontinued: false
+categories:
+  - CMS
+platforms:
+  - Android
+  - Fire OS
+  - Linux
+  - Tizen
+  - Web Browser
+  - webOS
+  - Windows
+models:
+  - delivery: cloud
+    free_trial: true
+    pricing_available: true
+    has_freemium: true
+    pricing:
+      - name: Free
+        payment_model: free
+        billing_basis: flat_rate
+        monthly: 0
+        yearly: 0
+        included_screens: 2
+        max_screens: 2
+      - name: Pro
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: 4.49
+        yearly: 48.48
+      - name: Enterprise
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: null
+        yearly: null
+  - delivery: on-premise
+    free_trial: false
+    pricing_available: false
+    has_freemium: false
+    pricing: []
+stats: {}
+notes:
+  - Loopvew is built by AdEvolve Technologies Private Limited in Hyderabad, India.
+  - The first two screens are free on every plan and need no card. Pro bills from the third screen at $4.49 per screen per month, or $4.04 billed yearly, with 5% off from 11 paid screens and 10% off from 51.
+  - The on-premise version is part of Enterprise, sold as a one-time license priced by quote, and keeps playing with no internet connection.
+  - Android support includes Android TV and Google TV. Raspberry Pi, Amazon Signage Stick and ChromeOS players are listed as coming soon.
+features: []
+integrations: []
+target_audience: []
+deployment_options: []
+support_channels: []
+languages: []
+screenshots: []
+last_verified: null

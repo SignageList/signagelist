@@ -1,7 +1,31 @@
 {
   "source": "Fugo",
-  "fetched_at": "2026-12-08T16:26:53.198Z",
+  "fetched_at": "2026-12-18T11:03:51.734Z",
   "items": [
+    {
+      "title": "How To Put a Salesforce Dashboard on a TV",
+      "link": "https://www.fugo.ai/blog/how-to-put-a-salesforce-dashboard-on-a-tv/",
+      "date": "2026-12-18T10:00:00.000Z",
+      "description": "Three ways to put a Salesforce dashboard on a TV, what each one is good for, and how to keep a Salesforce TV dashboard signed in and up to date."
+    },
+    {
+      "title": "How to measure employee engagement effectively",
+      "link": "https://www.fugo.ai/blog/how-to-measure-employee-engagement/",
+      "date": "2026-12-18T09:30:00.000Z",
+      "description": "How to measure employee engagement with surveys, pulse checks, conversations and workplace data, and how to include frontline staff and act on the results."
+    },
+    {
+      "title": "Everything you can do with Fugo in 2026",
+      "link": "https://www.fugo.ai/blog/everything-you-can-do-with-fugo/",
+      "date": "2026-12-16T09:30:00.000Z",
+      "description": "A 2026 tour of Fugo for teams comparing digital signage software, from dashboards behind a login and event-driven screens to AI control, content, players and multi-site management."
+    },
+    {
+      "title": "How to plan a signage rollout or refresh as hardware costs rise into 2027",
+      "link": "https://www.fugo.ai/blog/plan-signage-rollout-refresh-memory-shortage-hardware-costs/",
+      "date": "2026-12-11T10:38:57.000Z",
+      "description": "Memory shortages are raising hardware costs, and one player maker expects no major relief in 2027. How IT and internal communications teams can budget, phase and choose players for a signage rollout …"
+    },
     {
       "title": "Grafana kiosk mode vs TV dashboard software for wall screens",
       "link": "https://www.fugo.ai/blog/grafana-kiosk-mode-vs-tv-dashboard-software/",

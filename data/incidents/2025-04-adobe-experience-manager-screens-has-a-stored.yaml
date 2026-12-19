@@ -1,0 +1,17 @@
+date: "2025-04-08"
+title: "Adobe Experience Manager Screens has a stored cross-site scripting flaw"
+location: "Global"
+country: "Global"
+sector: vendor
+type: vulnerability
+summary: "Adobe disclosed a stored cross-site scripting flaw in AEM Screens FP11.3 and earlier, rated CVSS 5.4. A low-privileged attacker can put script into form fields that runs in a victim's browser when the victim opens the page. Adobe covered it in bulletin APSB25-32."
+products:
+  - "Adobe Experience Manager Screens"
+cve:
+  - CVE-2025-27205
+related_products:
+  - aem-screens
+sources:
+  - url: "https://nvd.nist.gov/vuln/detail/CVE-2025-27205"
+    publisher: "NIST NVD"
+    title: "CVE-2025-27205"

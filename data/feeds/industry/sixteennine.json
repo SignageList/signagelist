@@ -1,7 +1,361 @@
 {
   "source": "Sixteen:Nine",
-  "fetched_at": "2026-12-08T16:26:53.198Z",
+  "fetched_at": "2026-12-18T11:03:51.734Z",
   "items": [
+    {
+      "title": "invidis Year in Review 2026/2027: Steve Durkee &#124; Brightsign",
+      "link": "https://invidis.com/news/2026/12/invidis-year-in-review-2026-2027-steve-durkee-brightsign/",
+      "date": "2026-12-18T10:40:00.000Z",
+      "description": "Steve Durkee, CEO of Brightsign, adresses in his invidis Year in Review some of the pressing topics of digital signage: Security, Remote Device Management, AI and the rising importance of measurement…"
+    },
+    {
+      "title": "At Hollywood Palladium: Samsung Tests E-Paper And 3D Signage",
+      "link": "https://invidis.com/news/2026/12/at-hollywood-palladium-samsung-tests-e-paper-and-3d-signage/",
+      "date": "2026-12-18T09:58:00.000Z",
+      "description": "The one-week pilot at the Los Angeles music venue combined three-color e-paper displays with two Spatial Signage screens to promote events and membership offerings. Samsung Electronics America has co…"
+    },
+    {
+      "title": "Bailey Nelson: Global Network Moves to Fusion Signage",
+      "link": "https://invidis.com/news/2026/12/bailey-nelson-global-network-moves-to-fusion-signage/",
+      "date": "2026-12-18T09:40:00.000Z",
+      "description": "The international eyewear brand Bailey Nelson has reported significant reductions in operational costs after migrating its digital signage. Bailey Nelson, an eyewear brand with 120 stores across Aust…"
+    },
+    {
+      "title": "ISE 2027: Leyard Europe Brings Cobra LED to Barcelona",
+      "link": "https://invidis.com/news/2026/12/ise-2027-leyard-europe-brings-cobra-led-to-barcelona/",
+      "date": "2026-12-18T08:55:00.000Z",
+      "description": "Fine pixel pitches, doubled subpixels: Leyard Europe is putting Planar&#8217;s MicroLED technology center stage. Everpixel and Trumicro are designed to work in tandem. Leyard Europe will showcase Pla…"
+    },
+    {
+      "title": "invidis Year in Review 2026/2027: Ron Haans &#124; First Impression",
+      "link": "https://invidis.com/news/2026/12/invidis-year-in-review-2026-2027-ron-haans-first-impression/",
+      "date": "2026-12-17T15:30:33.000Z",
+      "description": "Acceleration through AI, new creative approaches and growth in lifecycle management: In his invidis Year in Review, Ron Haans, CEO of First Impression, focuses on the challenges and opportunities tha…"
+    },
+    {
+      "title": "DooH in Dubai: Elevision Brings DooH To Dubai’s Air Taxi Network",
+      "link": "https://invidis.com/news/2026/12/dooh-in-dubai-elevision-brings-dooh-to-dubais-air-taxi-network/",
+      "date": "2026-12-17T14:47:00.000Z",
+      "description": "Dubai’s emerging air taxi network will offer advertisers new opportunities through digital screens, branding and naming rights at four passenger terminals. Dubai-based media operator Elevision is off…"
+    },
+    {
+      "title": "ISE 2027: Absen to Show See-Trough Aether Max Displays",
+      "link": "https://invidis.com/news/2026/12/ise-2027-absen-to-show-see-trough-aether-max-displays/",
+      "date": "2026-12-17T12:43:41.000Z",
+      "description": "Absen is targeting stages and tours with Aether Max. The transparent LED series is IP65-rated, can be curved and comes in two pixel pitches. At ISE 2027 in Barcelona, Absen will show its transparent …"
+    },
+    {
+      "title": "Haynes Column: What Are The Big Issues Facing The Digital Signage Market in 2027?",
+      "link": "https://invidis.com/news/2026/12/haynes-column-what-are-the-big-issues-facing-the-digital-signage-market-in-2027/",
+      "date": "2026-12-17T12:40:00.000Z",
+      "description": "AI, the supply chain, hurdles for retail media and a global shift in vendors: In his last 2026 column, Dave Haynes identifies the topics that could dominate the digital signage market next year. As t…"
+    },
+    {
+      "title": "Education: LED Video Wall Transforms High School Theater",
+      "link": "https://invidis.com/news/2026/12/education-led-video-wall-transforms-high-school-theater/",
+      "date": "2026-12-17T12:30:00.000Z",
+      "description": "A $12.5 million auditorium renovation at Permian High School in Texas includes a large-format LED stage backdrop for theatrical productions and other performing arts events. Permian High School in Od…"
+    },
+    {
+      "title": "Industry Community: Broadsign Team Raises More Than CA$52,000 for Children&#8217;s Charities",
+      "link": "https://invidis.com/news/2026/12/industry-community-broadsign-team-raises-more-than-ca52000-for-childrens-charities/",
+      "date": "2026-12-17T12:00:45.000Z",
+      "description": "&#160;Members of the Broadsign team participated in the 24h Tremblant sporting challenge in Quebec, Canada, with support from several digital signage and OoH industry partners. Members of the Broadsi…"
+    },
+    {
+      "title": "Airport DooH: Exterior Plus Expands Spanish Airport Advertising Network",
+      "link": "https://invidis.com/news/2026/12/airport-dooh-exterior-plus-expands-spanish-airport-advertising-network/",
+      "date": "2026-12-17T08:01:00.000Z",
+      "description": "Exterior Plus has secured advertising rights at four airports in the Balearic Islands, expanding its portfolio to include Spain’s three busiest airports. Spanish outdoor advertising operator Exterior…"
+    },
+    {
+      "title": "invidis Year in Review 2026/2027: Kaleo Lee &#124; Optisigns",
+      "link": "https://invidis.com/news/2026/12/invidis-year-in-review-2026-2027-kaleo-lee-optisigns/",
+      "date": "2026-12-16T17:55:19.000Z",
+      "description": "Kaleo Lee of Optisigns focuses in his invidis Year in Review on the changes in buyers and sellers of digital signage and why he sees enterprise signage in 2027 as a fleet, not a showcase. Ask a signa…"
+    },
+    {
+      "title": "OoH Infrastructure: Wildstone Secures £580 Million Refinancing",
+      "link": "https://invidis.com/news/2026/12/ooh-infrastructure-wildstone-secures-580-million-refinancing/",
+      "date": "2026-12-16T16:12:00.000Z",
+      "description": "Outdoor media infrastructure owner Wildstone has secured £580 million in financing to accelerate its digital rollout, international expansion and strategic acquisitions. London-based Wildstone has co…"
+    },
+    {
+      "title": "Immersive Experiences: New Sphere Venue Planned for Universal Orlando",
+      "link": "https://invidis.com/news/2026/12/immersive-experiences-new-sphere-venue-planned-for-universal-orlando/",
+      "date": "2026-12-16T15:09:56.000Z",
+      "description": "The 18,000-seat venue is set to be located next to Universal&#8217;s Epic Universe theme park, and to offer a new attraction to Orlando&#8217;s millions of annual visitors. Immersive technology speci…"
+    },
+    {
+      "title": "Operating Systems 101: No OS, No Digital Signage",
+      "link": "https://invidis.com/news/2026/12/operating-systems-101-no-os-no-digital-signage/",
+      "date": "2026-12-16T13:29:54.000Z",
+      "description": "A fitting and functioning operating system is the base of all digital signage: What OS does and how it integrates into the other elements of digital signage. An Digital Signage OS 101 by Dave Haynes.…"
+    },
+    {
+      "title": "ISE 2027: Vitec to Present Expanded Portfolio",
+      "link": "https://invidis.com/news/2026/12/ise-2027-vitec-to-present-expanded-portfolio/",
+      "date": "2026-12-16T13:06:00.000Z",
+      "description": "Vitec will make its first major trade show appearance in Barcelona since the integration of Datapath. The company aims to demonstrate how its solutions work together. Vitec has announced that it will…"
+    },
+    {
+      "title": "invidis Year in Review 2026/2027: Bryan Meszaros &#124; Openeye Global",
+      "link": "https://invidis.com/news/2026/12/invidis-year-in-review-2026-2027-bryan-meszaros-openeye-global/",
+      "date": "2026-12-16T12:17:18.000Z",
+      "description": "Evolution of AI and creative tools and more creative voices in 2027: In his Year in Review, Bryan Meszaros of Openeye Global focuses on putting a greater emphasis on creative for purpose and value. T…"
+    },
+    {
+      "title": "Immersive Experience Center: Microsoft Brings Pacific Northwest To Life",
+      "link": "https://invidis.com/news/2026/12/immersive-experience-center-microsoft-brings-pacific-northwest-to-life/",
+      "date": "2026-12-16T08:55:00.000Z",
+      "description": "An immersive digital portal featuring evolving nature scenes and real-time weather data is among the experiential installations at Microsoft&#8217;s Experience Center One in Redmond, Washington. Micr…"
+    },
+    {
+      "title": "Programmatic DooH: Eskimi Partners With Viooh To Access 50 Markets",
+      "link": "https://invidis.com/news/2026/12/programmatic-dooh-eskimi-partners-with-viooh-to-access-50-markets/",
+      "date": "2026-12-15T16:55:00.000Z",
+      "description": "A partnership with Viooh gives media buying platform Eskimi access to more than 465,000 digital screens worldwide, expanding its programmatic DooH offering. Global media and creative technology platf…"
+    },
+    {
+      "title": "Stadium Technology: Football Fans Want More And Better Stadium Screens",
+      "link": "https://invidis.com/news/2026/12/stadium-technology-football-fans-want-more-and-better-stadium-screens/",
+      "date": "2026-12-15T15:45:15.000Z",
+      "description": "A survey by LG Electronics of 2,000 US professional football fans highlights demand for larger video boards, additional concourse displays, and faster self-service concessions. Digital displays play …"
+    },
+    {
+      "title": "invidis Year in Review 2026/2027: Sanket Rambhia &#124; LEDX Technology",
+      "link": "https://invidis.com/news/2026/12/invidis-year-in-review-2026-2027-sanket-rambhia-ledx-technology/",
+      "date": "2026-12-15T15:18:00.000Z",
+      "description": "Sanket Rambhia of LEDX Technology reminisces in his invidis Year in Review on the history of the company, what shaped it in 2026 and gives his opinion on where LED manufacturing is headed in 2027. Wh…"
+    },
+    {
+      "title": "ISE 2027: Axion Displays Debuts in Barcelona",
+      "link": "https://invidis.com/news/2026/12/ise-2027-axion-displays-debuts-in-barcelona/",
+      "date": "2026-12-15T14:03:50.000Z",
+      "description": "Axion Displays will showcase three new Digital Projection projectors at ISE 2027. It is the first time the company will exhibit at the trade show in Barcelona. German-based Axion Displays makes its d…"
+    },
+    {
+      "title": "Appointment: Diversified Taps Mark Pritchard for CFO",
+      "link": "https://invidis.com/news/2026/12/appointment-diversified-taps-mark-pritchard-for-cfo/",
+      "date": "2026-12-15T12:36:44.000Z",
+      "description": "This latest in a series of leadership appointments forms part of the global AV integrator&#8217;s ongoing focus on long-term growth. Diversified has appointed Mark Pritchard as its new chief financia…"
+    },
+    {
+      "title": "invidis Year in Review 2026/2027: John Schweikert &#124; Poppulo",
+      "link": "https://invidis.com/news/2026/12/invidis-year-in-review-2026-2027-john-schweikert-poppulo/",
+      "date": "2026-12-15T10:45:00.000Z",
+      "description": "In his invidis Year in Review, John Schweikert of Poppulo talks about how AI changes digital signage at a rate never seen before, which new markets the company explores and what else he expects for 2…"
+    },
+    {
+      "title": "ISE 2027: Megatrends Program More Than Doubled",
+      "link": "https://invidis.com/news/2026/12/ise-2027-megatrends-program-more-than-doubled/",
+      "date": "2026-12-15T09:18:43.000Z",
+      "description": "Six trends in 30+ hours: ISE has more than doubled its Megatrends program for 2027. With this expansion, it aims to address the major challenges facing the AV industry. Integrated Systems Europe 2027…"
+    },
+    {
+      "title": "Adobe: Early Indicator or Temporary Boom?",
+      "link": "https://invidis.com/news/2026/12/adobe-early-indicator-or-temporary-boom/",
+      "date": "2026-12-14T16:20:47.000Z",
+      "description": "Adobe&#8217;s latest earnings may offer a valuable clue about where the software industry is heading in the age of agentic AI. While the company delivered another year of solid growth, investors focu…"
+    },
+    {
+      "title": "Immersive Experiences: Las Vegas Nightclub Integrates Gold-Mirrored LED Displays",
+      "link": "https://invidis.com/news/2026/12/immersive-experiences-las-vegas-nightclub-integrates-gold-mirrored-led-displays/",
+      "date": "2026-12-14T16:19:06.000Z",
+      "description": "The renovated XS nightclub at Wynn Las Vegas features more than 3,700 square feet of custom LED video displays across 11 surfaces, integrating digital technology into the venue&#8217;s interior archi…"
+    },
+    {
+      "title": "Personnel: Clear Channel Outdoor Restructures Senior Leadership",
+      "link": "https://invidis.com/news/2026/12/personnel-clear-channel-outdoor-restructures-senior-leadership/",
+      "date": "2026-12-14T16:18:28.000Z",
+      "description": "US OoH media operator Clear Channel Outdoor has announced several senior leadership changes to support its growth strategy, including the expansion of its digital advertising network. Clear Channel O…"
+    },
+    {
+      "title": "invidis Year in Review 2026/2027: Irfan Khan &#124; Skykit",
+      "link": "https://invidis.com/news/2026/12/invidis-year-in-review-2026-2027-irfan-khan-skykit/",
+      "date": "2026-12-14T13:12:22.000Z",
+      "description": "In his invidis Year in Review, Irfan Khan of Skykit explores what is shaping digital signage, including why security reviews now extend all the way to firmware, what market consolidation means for bu…"
+    },
+    {
+      "title": "Germany: Drone Light Show Wins LIT Design Award",
+      "link": "https://invidis.com/news/2026/12/germany-drone-light-show-wins-lit-design-award/",
+      "date": "2026-12-14T13:10:21.000Z",
+      "description": "The drone show The Secret Garden by Germany based Lunatx Special Effects and Singapore based Wow Drone has won an award for Drone Light Art. The show was created for the 2026 State Garden Show in Neu…"
+    },
+    {
+      "title": "DooH UK: Ocean Outdoor Expands Two Towers Network To Southampton",
+      "link": "https://invidis.com/news/2026/12/dooh-uk-ocean-outdoor-expands-two-towers-network-to-southampton/",
+      "date": "2026-12-14T12:04:00.000Z",
+      "description": "Ocean Outdoor has expanded its premium roadside DooH network to Southampton, installing two large-format Daktronics displays and investing in local environmental initiatives. Ocean Outdoor has extend…"
+    },
+    {
+      "title": "Airport Advertising: Neooh Expands Brazilian Network To 60 Airports",
+      "link": "https://invidis.com/news/2026/12/airport-advertising-neooh-expands-brazilian-network-to-60-airports/",
+      "date": "2026-12-14T09:38:00.000Z",
+      "description": "Brazilian OoH media operator Neooh has added 18 regional airports to its advertising network through an agreement with transport infrastructure operator Socicam. Brazilian out-of-home media operator …"
+    },
+    {
+      "title": "Ready for Bigger Deals: Vertiseit Steps Up to Nasdaq’s Main Market",
+      "link": "https://invidis.com/news/2026/12/ready-for-bigger-deals-vertiseit-steps-up-to-nasdaqs-main-market/",
+      "date": "2026-12-14T07:11:28.000Z",
+      "description": "Swedish digital signage group Vertiseit has moved to Nasdaq Stockholm’s Main Market, aiming to attract a broader investor base and support its international expansion. The shareholder and voting stru…"
+    },
+    {
+      "title": "HP Dimension with Google Beam: 3D for The C-Level Conference Room",
+      "link": "https://invidis.com/news/2026/12/hp-dimension-with-google-beam-3d-for-the-c-level-conference-room/",
+      "date": "2026-12-11T15:39:45.000Z",
+      "description": "Munich &#124; A light-field display, seven cameras and an AI-generated image from the cloud: With HP Dimension with Google Beam, the two companies are bringing 3D telepresence to the US, Germany, and…"
+    },
+    {
+      "title": "Sports Venues: Nebraska Athletics Connects 1,800 Screens With Uniguest",
+      "link": "https://invidis.com/news/2026/12/sports-venues-nebraska-athletics-connects-1800-screens-with-uniguest/",
+      "date": "2026-12-11T15:10:00.000Z",
+      "description": "The University of Nebraska is using Uniguest Sports Hub to centrally manage IPTV, digital signage, and concession menu boards across its athletic facilities. Nebraska Athletics has deployed Uniguest …"
+    },
+    {
+      "title": "invidis Year in Review 2026/2027: Filip Cogghe &#124; Leyard Europe",
+      "link": "https://invidis.com/news/2026/12/invidis-year-in-review-2026-2027-filip-cogghe-leyard-europe/",
+      "date": "2026-12-11T14:40:34.000Z",
+      "description": "In his invidis Year in Review Filip Cogghe from Leyard Europe, reflects on the LED market in 2026, the technologies shaping its future and why total cost of ownership is becoming an increasingly impo…"
+    },
+    {
+      "title": "Crystal LED Unify Screens: Sony Enables Crestron Integration",
+      "link": "https://invidis.com/news/2026/12/crystal-led-unify-screens-sony-enables-crestron-integration/",
+      "date": "2026-12-11T14:38:53.000Z",
+      "description": "The 135-inch All-in-One LED Unify from Sony has been added to the Crestron ecosystem for easy deployment in existing enterprise and educational installations. Sony Electronics has announced that its …"
+    },
+    {
+      "title": "Digital Art: Nobel Week Lights Transform Stockholm",
+      "link": "https://invidis.com/news/2026/12/digital-art-nobel-week-lights-transform-stockholm/",
+      "date": "2026-12-11T14:34:52.000Z",
+      "description": "Architectural projections, interactive installations, and immersive light art transform public spaces across the Swedish capital as part of the Nobel Prize&#8217;s 125th anniversary celebrations. Sto…"
+    },
+    {
+      "title": "NextGen Signage: Business As Usual Was Yesterday",
+      "link": "https://invidis.com/news/2026/12/nextgen-signage-business-as-usual-was-yesterday/",
+      "date": "2026-12-11T12:33:00.000Z",
+      "description": "AI, geopolitics and new competitors are changing the industry. Business needs to transform to get ready for NextGen Signage. The last two years were full of disruptions: global polycrisis, AI on the …"
+    },
+    {
+      "title": "Immersive Venues: YB Bowl Makes the Case for Shared VR Experiences",
+      "link": "https://invidis.com/news/2026/12/immersive-venues-yb-bowl-makes-the-case-for-shared-vr-experiences/",
+      "date": "2026-12-11T12:01:00.000Z",
+      "description": "The collaboration combines LED dome infrastructure with spatial content production to create customizable, immersive 360-degree environments. Immersive technology and content production company YB ha…"
+    },
+    {
+      "title": "Space DooH: Nasa Premieres New Telescope on Piccadilly Lights",
+      "link": "https://invidis.com/news/2026/12/space-dooh-nasa-premieres-new-telescope-on-piccadilly-lights/",
+      "date": "2026-12-11T10:20:00.000Z",
+      "description": "The space agency just released the first images from its Nancy Grace Roman space telescope. Seven of these cosmic views were broadcast on Piccadilly Lights December 8. Nasa revealed the first images …"
+    },
+    {
+      "title": "Cyber Security: Finland&#8217;s Digital Signage Industry Steps Up",
+      "link": "https://invidis.com/news/2026/12/cyber-security-finlands-digital-signage-industry-steps-up/",
+      "date": "2026-12-10T17:54:25.000Z",
+      "description": "Helsinki &#124; More than 70 digital signage specialists gathered in Helsinki for a cybersecurity conference hosted by Samsung and supported by invidis. The focus: AI-driven threats, quantum computin…"
+    },
+    {
+      "title": "AI in Signage: Hardware Is Ready &#8211; Software Access Is Not",
+      "link": "https://invidis.com/news/2026/12/ai-in-signage-hardware-is-ready-software-access-is-not/",
+      "date": "2026-12-10T16:50:16.000Z",
+      "description": "A new lab study from device management specialist SignageOS highlights a growing disconnect in the digital signage industry: AI-capable hardware is arriving, but software cannot yet benefit from it. …"
+    },
+    {
+      "title": "Ströer&#8217;s New Owners: What the Takeover Means for DooH",
+      "link": "https://invidis.com/news/2026/12/stroers-new-owners-what-the-takeover-means-for-dooh/",
+      "date": "2026-12-10T14:32:00.000Z",
+      "description": "After several failed attempts to find a buyer, Germany&#8217;s largest Out-of-Home advertising company is finally getting new owners. This could have significant impact &#8211; on the company itself …"
+    },
+    {
+      "title": "After Stratacache: Dot2Dot Returns To Independent Ownership",
+      "link": "https://invidis.com/news/2026/12/after-stratacache-dot2dot-returns-to-independent-ownership/",
+      "date": "2026-12-10T11:14:00.000Z",
+      "description": "Canadian digital signage and OoH software provider Dot2Dot Communications has returned to independent ownership after Andy McRae and John Devonshire repurchased the company&#8217;s shares from Strata…"
+    },
+    {
+      "title": "Agentic AI Comes to Signage and DooH: The Beginning of the Post-CMS Era?",
+      "link": "https://invidis.com/news/2026/12/agentic-ai-comes-to-signage-and-dooh-the-beginning-of-the-post-cms-era/",
+      "date": "2026-12-10T11:10:14.000Z",
+      "description": "Within 24 hours, two product launches from opposite sides of the world offered a glimpse into what could become the next disruption for digital signage and DooH. An op-ed by Florian Rotberg Brazilian…"
+    },
+    {
+      "title": "Announcements: GSTV Appoints Leigh Lowery as CRO",
+      "link": "https://invidis.com/news/2026/12/announcements-gstv-appoints-leigh-lowery-as-cro/",
+      "date": "2026-12-10T11:02:02.000Z",
+      "description": "US-based DooH network GSTV has appointed former Captivate and Outfront Media executive Leigh Lowery as chief revenue officer to expand its advertising business. US-based digital out-of-home (DooH) ne…"
+    },
+    {
+      "title": "M&#038;A: Samsung’s US$14.5bn Bet on AI Data Center Cooling",
+      "link": "https://invidis.com/news/2026/12/ma-samsungs-usd-14-5bn-bet-on-ai-data-center-cooling/",
+      "date": "2026-12-10T04:53:47.000Z",
+      "description": "Samsung is making its biggest acquisition ever. The South Korean technology group has agreed to acquire US cooling specialist Modexus Solutions for US$14.5 billion, marking a major step in its strate…"
+    },
+    {
+      "title": "Haynes Column: How Airports Can Be Great References For Digital Signage Done Well",
+      "link": "https://invidis.com/news/2026/12/haynes-column-how-airports-can-be-great-references-for-digital-signage-done-well/",
+      "date": "2026-12-09T18:42:42.000Z",
+      "description": "The newly-opened JFK T6 put big LED information displays everywhere. Dave Haynes approves this &#8211; and explains why information beats art in this environment. I’ve been suggesting for a few years…"
+    },
+    {
+      "title": "DooH: New Megascreen In Seoul",
+      "link": "https://invidis.com/news/2026/12/dooh-new-megascreen-in-seoul/",
+      "date": "2026-12-09T17:30:00.000Z",
+      "description": "Lotte Town Light is the new screen-giant in the Myeongdong shopping district. A new addition for South Korea’s “Free DooH Advertising Zones”. The Lotte Department Store in South Korea’s capital Seoul…"
+    },
+    {
+      "title": "OoH as Infrastructure: Why I Squared Is Betting on Ströer",
+      "link": "https://invidis.com/news/2026/12/ooh-as-infrastructure-why-i-squared-is-betting-on-stroer/",
+      "date": "2026-12-09T17:14:46.000Z",
+      "description": "When infrastructure investors I Squared and Infravia buy Ströer for around €2.5bn, they aren&#8217;t buying a media company. They&#8217;re buying urban infrastructure, and the oOh!media deal in Austr…"
+    },
+    {
+      "title": "Programmatic DooH: Broadsign Enables Automated Guaranteed Buying In New Zealand",
+      "link": "https://invidis.com/news/2026/12/programmatic-dooh-broadsign-enables-automated-guaranteed-buying-in-new-zealand/",
+      "date": "2026-12-09T16:32:09.000Z",
+      "description": "Media agency Lassoo has booked a guaranteed DooH campaign directly through a demand-side platform, marking a first for Broadsign&#8217;s technology in Australia and New Zealand. OoH ad tech developer…"
+    },
+    {
+      "title": "Emergency Communications: Handy AV Partners With Lenovo On Venue Safety",
+      "link": "https://invidis.com/news/2026/12/emergency-communications-handy-av-partners-with-lenovo-on-venue-safety/",
+      "date": "2026-12-09T16:03:11.000Z",
+      "description": "UK systems integrator Handy AV has partnered with Lenovo to provide a scalable hardware platform for its emergency alerting system, which integrates digital signage, audio, and security infrastructur…"
+    },
+    {
+      "title": "German OoH Market: Ströer Signs Deal with I Squared and Infravia",
+      "link": "https://invidis.com/news/2026/12/german-ooh-market-stroer-signs-deal-with-i-squared-and-infravia/",
+      "date": "2026-12-09T13:40:29.000Z",
+      "description": "After months of speculation, Germany&#8217;s OoH market leader has found its buyers. CEO Udo Müller stays on board and keeps a stake in the company. Ströer has signed an investment agreement with I S…"
+    },
+    {
+      "title": "invidis Year in Review 2026/2027: Dietmar Otto &#124; P.O.S. The Instore Experience",
+      "link": "https://invidis.com/news/2026/12/invidis-year-in-review-2026-2027-dietmar-otto-p-o-s-the-instore-experience/",
+      "date": "2026-12-09T12:25:01.000Z",
+      "description": "Radio P.O.S. Group, operating under the brand P.O.S. The Instore Experience is one of the largest integrators in Germany. In his invidis Year in Review, CEO Dietmar Otto explains why responsibility m…"
+    },
+    {
+      "title": "DooH: New 92-Square-Meter DooH Screen For Plymouth",
+      "link": "https://invidis.com/news/2026/12/dooh-new-92-square-meter-dooh-screen-for-plymouth/",
+      "date": "2026-12-09T10:36:00.000Z",
+      "description": "Ocean Outdoor has added a large-format roadside display in Plymouth to its UK DooH portfolio with Netflix as the launch advertiser. A new 92-square-meter (995-square-foot) roadside DooH screen is exp…"
+    },
+    {
+      "title": "Signage: Screenrig launches free AI-agent-based CMS",
+      "link": "https://invidis.com/news/2026/12/signage-screenrig-launches-free-ai-agent-based-cms/",
+      "date": "2026-12-08T18:54:16.000Z",
+      "description": "More disruption for the digital signage software market: Vancouver-based TelemetryTV, an experienced signage industry player, is launching Screenrig, a CMS that users operate through the AI agent the…"
+    },
+    {
+      "title": "Omdia Market Research: Public Display Shipments Rise 6.8% In Q3",
+      "link": "https://invidis.com/news/2026/12/omdia-market-research-public-display-shipments-rise-6-8-percent-in-q3/",
+      "date": "2026-12-08T16:26:00.000Z",
+      "description": "China and the Middle East drive quarterly growth in global public display shipments, although rising component costs and supply chain pressures remain concerns heading into 2027. Global shipments of …"
+    },
+    {
+      "title": "Brightsign: Record Year, Memory Crisis And The Case for Simplicity",
+      "link": "https://invidis.com/news/2026/12/brightsign-record-year-memory-crisis-and-the-case-for-simplicity/",
+      "date": "2026-12-08T15:19:00.000Z",
+      "description": "Indian Wells &#124; Brightsign is heading for another record year, even as the memory price shock, tariffs and the AI rush put pressure on the media player market. In an exclusive interview, CEO Stev…"
+    },
     {
       "title": "M&#038;A: Ströer Subsidiary Blowup Media Buys Pop Media",
       "link": "https://invidis.com/news/2026/12/ma-stroer-subsidiary-blowup-media-buys-pop-media/",

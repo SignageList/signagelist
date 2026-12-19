@@ -80,7 +80,7 @@ Pages: `/changes/` and `/changes/{slug}/` (`layouts/changes/`), `/companies/` an
 
 ### Product Data Schema
 
-Each product YAML in `data/products/` has normalized fields: `name`, `slug`, `description`, `website`, `year_founded`, `headquarters` (always `string[]`), `owner` (company slug or null), `open_source`, `self_signup`, `discontinued`, `has_logo`, `categories`, `platforms` (top-level, always `string[]`), `models` (pricing/delivery), `stats`, `notes`, and future fields (`features`, `integrations`, `target_audience`, etc.). See `scripts/lib/schema.ts` for the full Zod schema.
+Each product YAML in `data/products/` has normalized fields: `name`, `slug`, `description`, `website`, `year_founded`, `headquarters` (always `string[]`), `owner` (company slug or null), `open_source`, `self_signup`, `discontinued`, `has_logo`, `categories`, `platforms` (top-level, always `string[]`), `models` (pricing/delivery), `stats`, `notes`, `aliases` (former slugs; each gets a redirect page), and future fields (`features`, `integrations`, `target_audience`, etc.). See `scripts/lib/schema.ts` for the full Zod schema.
 
 ### SEO
 

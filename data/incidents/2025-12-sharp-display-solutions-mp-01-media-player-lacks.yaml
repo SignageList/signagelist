@@ -1,0 +1,18 @@
+date: "2025-12-22"
+title: "Sharp Display Solutions MP-01 media player lacks authentication on its web interface"
+location: "Global"
+country: "Global"
+sector: vendor
+type: vulnerability
+summary: "CVE-2025-12049 covers a missing authentication flaw in all versions of the Sharp Display Solutions (formerly NEC Display) MP-01 media player. An attacker can reach the player's web interface without logging in, change settings and push content from the authoring software to the player. Sharp's notice says the flaw can also be used to run arbitrary commands. It is scored 9.2 under CVSS v4. Sharp's only listed mitigation is to keep the player on a protected internal network behind a firewall and off the internet."
+products:
+  - "Sharp Display Solutions MP-01 media player"
+cve:
+  - CVE-2025-12049
+sources:
+  - url: "https://sharp-displays.jp.sharp/global/support/info/MP01-CVE-2025-12049.html"
+    publisher: "Sharp Display Solutions"
+    title: "Vulnerability of Missing Authentication in Media Player (CVE-2025-12049)"
+  - url: "https://nvd.nist.gov/vuln/detail/CVE-2025-12049"
+    publisher: "NIST NVD"
+    title: "CVE-2025-12049"

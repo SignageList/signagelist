@@ -1,7 +1,7 @@
 name: LED display CMS
 slug: led-display-cms
 description: Digital signage CMS for LED display management.
-website: https://www.corumview.com/led-display-cms-platform/
+website: https://web.archive.org/web/20260717112910/https://corumview.com/led-display-cms-platform/
 year_founded: 2022
 headquarters:
   - Canada
@@ -10,7 +10,7 @@ rss_feed_url: https://www.corumview.com/led-display-cms-platform/feed/
 has_docs: false
 docs_url: null
 self_signup: false
-discontinued: false
+discontinued: true
 categories:
   - CMS
 platforms: []

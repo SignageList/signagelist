@@ -9,7 +9,7 @@ open_source: false
 has_docs: false
 docs_url: null
 self_signup: false
-discontinued: false
+discontinued: true
 categories:
   - CMS
 platforms: []

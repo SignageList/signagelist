@@ -1,7 +1,31 @@
 {
   "source": "MyVideoSpot",
-  "fetched_at": "2026-12-08T16:26:53.198Z",
+  "fetched_at": "2026-12-18T11:03:51.734Z",
   "items": [
+    {
+      "title": "The Hidden Cost of Free Video Platforms for Schools",
+      "link": "https://www.myvideospot.com/blog/the-hidden-cost-of-free-video-platforms-for-schools/",
+      "date": "2026-12-17T21:32:33.000Z",
+      "description": "Digital video content plays an important role in modern education. Teachers use it to explain complex topics, students create their own videos, schools use…"
+    },
+    {
+      "title": "Get More Out of Your School’s Digital Signs",
+      "link": "https://www.myvideospot.com/blog/get-more-out-of-your-schools-digital-signs/",
+      "date": "2026-12-17T21:06:33.000Z",
+      "description": "Most schools already have digital signs in their hallways, cafeterias, and front offices. However, keeping them all in sync and updated can devolve into…"
+    },
+    {
+      "title": "How to Use Live Streaming to Connect With Your School Community",
+      "link": "https://www.myvideospot.com/blog/how-to-use-live-streaming-to-connect-with-your-school-community/",
+      "date": "2026-12-17T21:02:23.000Z",
+      "description": "School communities run on shared moments such as school concerts, assemblies, games, graduations, and more. But many factors can prevent family members from being…"
+    },
+    {
+      "title": "How to Create Compelling Video Content for Schools",
+      "link": "https://www.myvideospot.com/blog/how-to-create-compelling-video-content-for-schools/",
+      "date": "2026-12-17T20:42:23.000Z",
+      "description": "You don&#8217;t need a professional camera crew or a big production budget to make great school videos. In fact, some of the most engaging…"
+    },
     {
       "title": "Getting Started with MyVideoSpot: A Step-by-Step Guide for Schools",
       "link": "https://www.myvideospot.com/getting-started-with-myvideospot/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=getting-started-with-myvideospot",
@@ -9,8 +33,20 @@
       "description": "Getting Started with MyVideoSpot: A Step-by-Step Guide for Schools Implementing a new digital platform across a school or district can feel like a daunting task. MyVideoSpot is here to help. Our vide…"
     },
     {
+      "title": "Getting Started with MyVideoSpot: A Step-by-Step Guide for Schools",
+      "link": "https://www.myvideospot.com/blog/getting-started-with-myvideospot/",
+      "date": "2026-08-26T16:11:42.000Z",
+      "description": "Implementing a new digital platform across a school or district can feel like a daunting task. MyVideoSpot is here to help. Our video platform…"
+    },
+    {
       "title": "Release Notes Update",
       "link": "https://www.myvideospot.com/release-notes-update/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=release-notes-update",
+      "date": "2026-08-03T12:44:32.000Z",
+      "description": "Release notes are now located at: https://live.myvideospot.com/release-notes"
+    },
+    {
+      "title": "Release Notes Updates",
+      "link": "https://www.myvideospot.com/blog/release-notes-update/",
       "date": "2026-08-03T12:44:32.000Z",
       "description": "Release notes are now located at: https://live.myvideospot.com/release-notes"
     },
@@ -21,10 +57,22 @@
       "description": "Why Schools Need a Unified Video Platform School superintendents and technology directors are tasked with keeping up with the massive influx of classroom tech over the years and mitigating the result…"
     },
     {
+      "title": "Why Schools Need a Unified Video Platform",
+      "link": "https://www.myvideospot.com/blog/why-schools-need-a-unified-video-platform/",
+      "date": "2026-07-14T19:19:27.000Z",
+      "description": "School superintendents and technology directors are tasked with keeping up with the massive influx of classroom tech over the years and mitigating the resulting…"
+    },
+    {
       "title": "Using Video to Strengthen Family &#038; Community Engagement",
       "link": "https://www.myvideospot.com/using-video-to-strengthen-family-community-engagement/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=using-video-to-strengthen-family-community-engagement",
       "date": "2026-06-29T19:56:11.000Z",
       "description": "Using Video to Strengthen Family & Community Engagement In a hectic modern world, parents often feel disconnected from school events and school pride. Busy schedules, language barriers, and lack of i…"
+    },
+    {
+      "title": "Using Video to Strengthen Family &#038; Community Engagement",
+      "link": "https://www.myvideospot.com/blog/using-video-to-strengthen-family-community-engagement/",
+      "date": "2026-06-29T19:56:11.000Z",
+      "description": "Using Video to Strengthen Family &#38; Community Engagement In a hectic modern world, parents often feel disconnected from school events and school pride. Busy…"
     },
     {
       "title": "How to Build an Engaging Video Library for your School District",
@@ -33,10 +81,22 @@
       "description": "How to Build an Engaging Video Library for your School District Good file management matters whether you're dealing with documents, sound files, images, or videos. But because videos take up so much …"
     },
     {
+      "title": "How to Build an Engaging Video Library for your School District",
+      "link": "https://www.myvideospot.com/blog/how-to-build-an-engaging-video-library-for-your-school-district/",
+      "date": "2026-04-23T15:26:37.000Z",
+      "description": "How to Build an Engaging Video Library for your School District Good file management matters whether you’re dealing with documents, sound files, images, or…"
+    },
+    {
       "title": "Release Notes 26.03.09",
       "link": "https://www.myvideospot.com/release-notes-26-03-09/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=release-notes-26-03-09",
       "date": "2026-03-09T18:42:54.000Z",
       "description": "Release Notes New Video on Demand library has been added for MyVideoSpot related tutorials Access by opening the bottom menu with your name and select 'Request Help' and then 'View Videos' under the …"
+    },
+    {
+      "title": "Release Notes 26.03.09",
+      "link": "https://www.myvideospot.com/blog/release-notes-26-03-09/",
+      "date": "2026-03-09T18:42:54.000Z",
+      "description": "New Video on Demand library has been added for MyVideoSpot related tutorials Access by opening the bottom menu with your name and select ‘Request…"
     },
     {
       "title": "Release Notes 26.03.02",
@@ -45,10 +105,22 @@
       "description": "Release Notes Streaming Player UI updates. Showcase UI updates. New 'custom order' sort option Accessibility updates for the UI throughout the site. This includes widgets-- please note the homepage M…"
     },
     {
+      "title": "Release Notes 26.03.02",
+      "link": "https://www.myvideospot.com/blog/release-notes-26-03-02/",
+      "date": "2026-03-02T16:20:10.000Z",
+      "description": "Streaming Player UI updates. Showcase UI updates. New ‘custom order’ sort option Accessibility updates for the UI throughout the site. This includes widgets– please…"
+    },
+    {
       "title": "Release Notes 26.02.16",
       "link": "https://www.myvideospot.com/release-notes-26-02-16/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=release-notes-26-02-16",
       "date": "2026-02-16T16:51:26.000Z",
       "description": "Release Notes UI Updates. Added new Matching and Ordering blocks to Insights. Added Canva as an embed option. Video Player updates."
+    },
+    {
+      "title": "Release Notes 26.02.16",
+      "link": "https://www.myvideospot.com/blog/release-notes-26-02-16/",
+      "date": "2026-02-16T16:51:26.000Z",
+      "description": "UI Updates. Added new Matching and Ordering blocks to Insights. Added Canva as an embed option. Video Player updates."
     },
     {
       "title": "Release Notes 26.01.26",
@@ -57,10 +129,22 @@
       "description": "Release Notes Video, Screen, and Audio Recorders now all have the ability to trim recordings on the fly To try it out, make a recording and check below the playback Bug fixes"
     },
     {
+      "title": "Release Notes 26.01.26",
+      "link": "https://www.myvideospot.com/blog/release-notes-26-01-26/",
+      "date": "2026-01-26T15:04:13.000Z",
+      "description": "Video, Screen, and Audio Recorders now all have the ability to trim recordings on the fly To try it out, make a recording and…"
+    },
+    {
       "title": "Release Notes 26.01.19",
       "link": "https://www.myvideospot.com/release-notes-26-01-19/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=release-notes-26-01-19",
       "date": "2026-01-19T15:05:49.000Z",
       "description": "1. Added default thumbnail for instances when fetching external thumbnails fail. 2. Added CC icon to thumbnails of media items with closed captioning. 3. Added AI Tools for districts to opt into. - G…"
+    },
+    {
+      "title": "Release Notes 26.01.19",
+      "link": "https://www.myvideospot.com/blog/release-notes-26-01-19/",
+      "date": "2026-01-19T15:05:49.000Z",
+      "description": "1. Added default thumbnail for instances when fetching external thumbnails fail. 2. Added CC icon to thumbnails of media items with closed captioning. 3.…"
     },
     {
       "title": "A Note to You, From Bill",

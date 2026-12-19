@@ -1,7 +1,7 @@
 name: Halo
 slug: halo
 description: ""
-website: https://nomadixinternational.com/halo
+website: https://web.archive.org/web/20250913195412/https://nomadixinternational.com/halo
 year_founded: 2020
 headquarters:
   - United Kingdom
@@ -9,7 +9,7 @@ open_source: false
 has_docs: false
 docs_url: null
 self_signup: false
-discontinued: false
+discontinued: true
 categories:
   - CMS
 platforms: []

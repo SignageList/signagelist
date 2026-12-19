@@ -1,7 +1,43 @@
 {
   "source": "Play Digital Signage (PlaySignage)",
-  "fetched_at": "2026-12-08T16:26:53.198Z",
+  "fetched_at": "2026-12-18T11:03:51.734Z",
   "items": [
+    {
+      "title": "Calendar on Digital Signage: Google, Outlook or Any iCal Link",
+      "link": "https://playsignage.com/blog/calendar-digital-signage-google-outlook-ical/",
+      "date": "2026-12-18T00:00:00.000Z",
+      "description": "Calendar is a Play Digital Signage plugin that shows events from Google Calendar, Outlook or any iCal link on your screens, as an agenda, a meeting room busy/free sign, a day timeline, a week and mor…"
+    },
+    {
+      "title": "New: Custom Roles for Your Digital Signage Team",
+      "link": "https://playsignage.com/blog/custom-roles-choose-what-each-team-member-can-do/",
+      "date": "2026-12-17T00:00:00.000Z",
+      "description": "Owners can now make roles of their own and tick exactly what each may do, from files and publishing to screens and billing. A content editor who can't publish, a screen technician who can't touch pla…"
+    },
+    {
+      "title": "24/7 Digital Signage Support With Real People | Play",
+      "link": "https://playsignage.com/blog/play-digital-signage-24-7-support-2026/",
+      "date": "2026-12-15T00:00:00.000Z",
+      "description": "Every Play Digital Signage customer, free screen included, can reach a real person by live chat at any hour, on any day, at no extra cost. In 2026 our support team helped 2,940 customers across 4,515…"
+    },
+    {
+      "title": "How CAP Emergency Alerts Work in Play Digital Signage",
+      "link": "https://playsignage.com/blog/cap-emergency-alerts-play-digital-signage/",
+      "date": "2026-12-14T00:00:00.000Z",
+      "description": "Yes, Play Digital Signage supports CAP emergency alerts, and it is confirmed with Alertus and Raptor Alert. Most of the setup happens in the dashboard: an emergency playlist, the CAP alert plugin and…"
+    },
+    {
+      "title": "New: Live Traffic on Your Screens",
+      "link": "https://playsignage.com/blog/traffic-map-live-traffic-on-your-screens/",
+      "date": "2026-12-09T00:00:00.000Z",
+      "description": "Google Maps live traffic around your office, hotel or showroom, right where people stand before they leave. Three layouts, from the streets nearby to a whole region, and a QR code that puts the map o…"
+    },
+    {
+      "title": "Digital Signage Security: CASA, 2FA, SSO and SOC 2",
+      "link": "https://playsignage.com/blog/digital-signage-security-casa-2fa-sso-soc-2/",
+      "date": "2026-12-09T00:00:00.000Z",
+      "description": "Play Digital Signage does not claim SOC 2 or any other formal security certification. It has completed a Tier 2 CASA assessment with a full external codebase review. IT teams can check the rest for t…"
+    },
     {
       "title": "First Digital Signage MCP Connector With Full Control",
       "link": "https://playsignage.com/blog/first-digital-signage-mcp-connector-full-control/",

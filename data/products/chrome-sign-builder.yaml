@@ -5,11 +5,12 @@ website: https://chromewebstore.google.com/detail/chrome-sign-builder/odjaaghieh
 year_founded: 2015
 headquarters:
   - Ireland
+owner: google
 open_source: false
 has_docs: true
 docs_url: https://support.google.com/chrome/a/answer/6180529
 self_signup: false
-discontinued: false
+discontinued: true
 categories:
   - CMS
 platforms:

@@ -6,7 +6,7 @@ year_founded: 2024
 headquarters: []
 open_source: true
 license: MIT
-source_code_url: https://github.com/niclet/screenlite
+source_code_url: https://github.com/screenlite/screenlite
 has_docs: true
 docs_url: https://github.com/screenlite/screenlite
 self_signup: false

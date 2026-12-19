@@ -1,0 +1,17 @@
+date: "2026-11-27"
+title: "AV integrator AVI-SPL claimed on ransomware and extortion leak sites"
+location: "Tampa, Florida, USA"
+country: "USA"
+sector: vendor
+type: breach
+summary: "AVI-SPL, a Tampa-based audiovisual integrator whose services include digital signage, was listed by the group Iah6477 on its leak site on November 27, 2026. Breachsense separately logged a claim by a group called cinder on November 30 with a stated size of 2.3 TB. No data samples or company confirmation were found, and the trackers say the claims are unverified. It is unknown whether the claims refer to one intrusion or several."
+sources:
+  - url: "https://www.ransomware.live/id/YXZpc3BsQGlhaDY0Nzc="
+    publisher: "ransomware.live"
+    title: "avispl (Iah6477)"
+  - url: "https://www.dexpose.io/iah647-ransomware-attack-on-avi-spl/"
+    publisher: "DeXpose"
+    title: "IAH647 Ransomware Attack on AVI-SPL"
+  - url: "https://www.breachsense.com/breaches/avi-spl-data-breach/"
+    publisher: "Breachsense"
+    title: "AVI-SPL Data Breach in 2026"

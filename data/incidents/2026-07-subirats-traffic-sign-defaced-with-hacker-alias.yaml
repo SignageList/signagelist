@@ -1,0 +1,16 @@
+date: "2026-07-05"
+title: "Variable message sign in Subirats, Spain defaced with hacker alias"
+location: "El Pago, Subirats, Barcelona, Spain"
+country: "Spain"
+sector: road sign
+type: hijack
+summary: "A variable message sign at a roundabout in El Pago, Subirats, displayed \"@kr0x6 hacked @kr0x6\" in a photo posted on X on July 5, 2026. Two days later an actor using that alias offered access for sale on a forum, claiming root access to 38 variable message signs in Barcelona province plus nearby cameras and routers, for 7,000 US dollars. Those claims, and a link to the sign maker Fixalia made by Dataminr, are unverified. The DGT said none of its own panels, radars or other equipment had been hacked, and that the affected company makes panels for many clients."
+sources:
+  - url: "https://www.dataminr.com/resources/intel-brief/alleged-root-level-compromise-of-dgt-traffic-signage/"
+    publisher: "Dataminr"
+    title: "Alleged root-level compromise of DGT traffic signage"
+  - url: "https://www.escudodigital.com/ciberseguridad/un-actor-de-amenazas-compromete-algunas-senales-de-trafico-electronicas-en-barcelona.html"
+    publisher: "Escudo Digital"
+    title: "Un actor de amenazas compromete señales de tráfico electrónicas en Barcelona"
+  - url: "https://www.adslzone.net/e-movilidad/noticias-tecnologia/hackeo-paneles-informacion-dgt-08-julio/"
+    publisher: "ADSLZone"

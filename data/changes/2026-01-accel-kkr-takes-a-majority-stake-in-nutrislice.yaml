@@ -1,0 +1,16 @@
+date: "2026-01-15"
+type: acquisition
+title: "Accel-KKR takes a majority stake in Nutrislice"
+company: nutrislice
+acquirer: accel-kkr
+products:
+  - nutrislice
+outcome: continues
+summary: "Software investment firm Accel-KKR made a majority investment in Nutrislice, the Denver digital menu, ordering and signage platform for non-commercial foodservice used at more than 30,000 locations. Terms were not disclosed. Nutrislice keeps its brand and its CEO."
+sources:
+  - url: "https://accel-kkr.com/accel-kkr-makes-majority-investment-in-nutrislice-to-accelerate-innovation-in-digital-dining"
+    publisher: "Accel-KKR"
+    title: "Accel-KKR Makes Majority Investment in Nutrislice to Accelerate Innovation in Digital Dining"
+  - url: "https://nutrislice.com/accel-kkr-makes-majority-investment-in-nutrislice-to-accelerate-innovation-in-digital-dining/"
+    publisher: "Nutrislice"
+    title: "Accel-KKR Makes Majority Investment in Nutrislice to Accelerate Innovation in Digital Dining"
