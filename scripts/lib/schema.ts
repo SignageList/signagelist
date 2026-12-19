@@ -169,6 +169,8 @@ const ProductSchema = z
 		languages: z.array(z.string()).default([]),
 		screenshots: z.array(z.string()).default([]),
 		last_verified: z.string().nullable().default(null),
+		// Former slugs; each gets a redirect page to this product
+		aliases: z.array(z.string()).default([]),
 	})
 	.refine((data) => !data.has_docs || data.docs_url !== null, {
 		message: 'docs_url is required when has_docs is true',
