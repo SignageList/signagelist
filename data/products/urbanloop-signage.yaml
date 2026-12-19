@@ -1,0 +1,46 @@
+name: UrbanLoop Signage
+slug: urbanloop-signage
+description: Cloud digital signage for Apple TV, Android TV, Fire TV and web browsers, with playlist scheduling, screen groups, remote monitoring and Google Slides, Drive and Calendar content.
+website: https://urbanloop.ai/signage
+year_founded: 2019
+owner: urbanloop
+headquarters:
+  - USA
+open_source: false
+rss_feed_url: null
+has_api: true
+developer_portal_url: https://docs.urbanloop.ai/guides/api.html
+has_docs: true
+docs_url: https://urbanloop.ai/signage/how-to
+has_mcp: true
+self_signup: true
+discontinued: false
+categories:
+  - CMS
+platforms:
+  - Android
+  - Fire OS
+  - tvOS
+  - Web Browser
+models:
+  - delivery: cloud
+    free_trial: true
+    pricing_available: false
+    has_freemium: false
+    pricing: []
+stats: {}
+notes:
+  - Formerly EZ Plus, also called EZ+ and EZTV.
+  - Pricing is by quote, based on screen count and whether the service is self-managed or managed.
+  - API access requires contacting UrbanLoop to register an OAuth client, as self-serve API keys are not offered.
+  - The Web Player can run on compatible Zoom Rooms setups.
+features: []
+integrations: []
+target_audience: []
+deployment_options: []
+support_channels: []
+languages: []
+screenshots: []
+last_verified: null
+aliases:
+  - eztv

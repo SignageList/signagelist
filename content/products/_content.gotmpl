@@ -32,5 +32,11 @@
     "title" $product.name
     "params" $params
   }}
+  {{/* Former slugs redirect to the current page */}}
+  {{ with $product.aliases }}
+    {{ $aliases := slice }}
+    {{ range . }}{{ $aliases = $aliases | append (printf "/products/%s/" .) }}{{ end }}
+    {{ $page = merge $page (dict "aliases" $aliases) }}
+  {{ end }}
   {{ $.AddPage $page }}
 {{ end }}
