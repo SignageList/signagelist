@@ -1,0 +1,40 @@
+name: smartPerform
+slug: smartperform
+description: Software for interactive presentations, digital signage and touch applications without programming, with the smartCMS content management system.
+website: https://www.smartperform.de
+year_founded: null
+headquarters:
+  - Germany
+open_source: false
+self_signup: false
+discontinued: false
+categories:
+  - CMS
+platforms: []
+models:
+  - delivery: on-premise
+    free_trial: true
+    pricing_available: false
+    has_freemium: false
+    pricing: []
+  - delivery: cloud
+    free_trial: true
+    pricing_available: false
+    has_freemium: false
+    pricing: []
+stats: {}
+compliance: {}
+notes:
+  - smartPerform and smartCMS are developed and sold by Immersion7 GmbH in Reutlingen.
+  - It is sold as a lifetime license run in the customer's own infrastructure, or as a monthly SaaS subscription with cloud hosting. No prices are published.
+  - The vendor says it runs on almost any hardware, including displays, touchscreens, video walls and LED installations.
+  - A sample application can be downloaded for free and an online demo can be booked.
+  - The website is in German.
+features: []
+integrations: []
+target_audience: []
+deployment_options: []
+support_channels: []
+languages: []
+screenshots: []
+last_verified: null

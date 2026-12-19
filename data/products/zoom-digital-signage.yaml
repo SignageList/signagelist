@@ -1,0 +1,50 @@
+name: Zoom Digital Signage
+slug: zoom-digital-signage
+description: Cloud-managed digital signage from Zoom for office screens, sold as an add-on to Zoom Rooms or for standalone screens.
+website: https://www.zoom.com/en/products/digital-signage/
+year_founded: null
+headquarters:
+  - USA
+open_source: false
+self_signup: true
+discontinued: false
+categories:
+  - CMS
+platforms:
+  - BrightSign
+  - Fire OS
+  - macOS
+  - Windows
+  - Yealink RoomCast E2
+  - Zoom Rooms
+models:
+  - delivery: cloud
+    free_trial: true
+    pricing_available: true
+    has_freemium: false
+    pricing:
+      - name: Signage
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: 10
+        yearly: 100
+      - name: Signage Plus
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: 25
+        yearly: 250
+stats: {}
+compliance: {}
+notes:
+  - Zoom Digital Signage is made by Zoom and managed from one dashboard.
+  - Plans are billed per device, monthly or yearly, and can be bought online or through sales.
+  - New Zoom Rooms purchases include a 3 month free trial of Signage for one device per room.
+  - It runs on Zoom Rooms, PCs, Macs, BrightSign players, Amazon Fire TV Sticks and Yealink RoomCast E2.
+features: []
+integrations: []
+target_audience: []
+deployment_options: []
+support_channels: []
+languages: []
+screenshots: []
+last_verified: null
