@@ -1,0 +1,57 @@
+name: V U This
+slug: vu-this
+description: Browser-based tool for showing photos, PDFs, notices, clocks, timers and playlists on a TV or projector, controlled from a phone paired by QR code, with nothing to install on the screen.
+website: https://vuthis.com/
+year_founded: 2026
+headquarters:
+  - United Kingdom
+open_source: false
+has_api: false
+has_docs: false
+self_signup: true
+discontinued: false
+categories:
+  - CMS
+platforms:
+  - Web Browser
+models:
+  - delivery: cloud
+    free_trial: false
+    pricing_available: true
+    has_freemium: true
+    pricing:
+      - name: Free
+        payment_model: free
+        billing_basis: flat_rate
+        monthly: 0
+        yearly: 0
+      - name: 24-hour pass
+        payment_model: one-time
+        billing_basis: flat_rate
+        monthly: null
+        yearly: null
+        price: 5.99
+      - name: 7-day pass
+        payment_model: one-time
+        billing_basis: flat_rate
+        monthly: null
+        yearly: null
+        price: 15.99
+      - name: Pass
+        payment_model: subscription
+        billing_basis: flat_rate
+        monthly: 32.99
+        yearly: 299.99
+stats: {}
+notes:
+  - Free sessions last 60 minutes on a single connection, with up to 20 photos and one PDF of up to 20 pages a day. No account is needed.
+  - A pass adds several screens at once, sessions as long as the pass, the playlist queue and 250 MB of file storage. The 24-hour ($5.99) and 7-day ($15.99) passes are one-off purchases; the monthly and yearly passes renew.
+  - "Single-screen control: one phone controls a screen at a time, the queue runs until the session ends, and there is no time-of-day scheduling or fleet management."
+features: []
+integrations: []
+target_audience: []
+deployment_options: []
+support_channels: []
+languages: []
+screenshots: []
+last_verified: null
