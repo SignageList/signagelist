@@ -1,0 +1,42 @@
+name: CodeeSuite
+slug: codeesuite
+description: Cloud digital signage for cafes, restaurants and shops that plays scheduled slides on Android TV or in a web browser, managed from the same dashboard as CodeeSuite's digital menus and QR codes.
+website: https://www.codeesuite.com/en/solutions/digital-signage
+year_founded: 2024
+headquarters:
+  - Greece
+open_source: false
+has_docs: true
+docs_url: https://www.codeesuite.com/en/content/docs/packages/digital-signage
+self_signup: true
+discontinued: false
+categories:
+  - CMS
+platforms:
+  - Android
+  - Web Browser
+models:
+  - delivery: cloud
+    free_trial: true
+    pricing_available: true
+    has_freemium: false
+    pricing:
+      - name: Digital Signage
+        payment_model: subscription
+        billing_basis: per_device
+        monthly: 10.5
+        yearly: 83.88
+stats: {}
+notes:
+  - CodeeSuite is made by CodeeHut Digital Solutions, based in Piraeus, Greece.
+  - Pricing is listed in EUR excluding VAT. Digital Signage is €10.50 per screen per month, or €83.88 per screen per year (€6.99 a month). Each screen includes 10 QR codes and one user; extra users are €3.99 a month.
+  - The free trial lasts 30 days.
+  - "Screens play through the CodeeSuite Signage app on Android TV and other Android devices with Google Play, or by opening a public display URL in a web browser."
+features: []
+integrations: []
+target_audience: []
+deployment_options: []
+support_channels: []
+languages: []
+screenshots: []
+last_verified: null
