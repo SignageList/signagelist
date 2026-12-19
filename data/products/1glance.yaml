@@ -1,6 +1,6 @@
 name: 1Glance
 slug: 1glance
-description: Digital signage app for creating custom screens on Apple TV using iPhone.
+description: App for iPhone and iPad that designs custom information screens and shows them on a TV through Apple TV or iPad Screen Sharing.
 website: https://1glance.app/
 year_founded: 2023
 headquarters:
@@ -13,15 +13,39 @@ discontinued: false
 categories:
   - CMS
 platforms:
+  - iOS
   - tvOS
 models:
   - delivery: cloud
     free_trial: false
-    pricing_available: false
-    has_freemium: false
-    pricing: []
+    pricing_available: true
+    has_freemium: true
+    pricing:
+      - name: Free
+        payment_model: free
+        billing_basis: flat_rate
+        monthly: 0
+        yearly: 0
+        max_screens: 5
+      - name: Plus
+        payment_model: subscription
+        billing_basis: flat_rate
+        monthly: 2.99
+        yearly: null
+        max_screens: 5
+      - name: Pro
+        payment_model: subscription
+        billing_basis: flat_rate
+        monthly: 9.99
+        yearly: null
+        max_screens: 50
 stats: {}
-notes: []
+notes:
+  - Screens are designed in the iPhone and iPad app and shown on a TV through the free Apple TV app, or from an iPad with Screen Sharing, so an Apple TV is not required.
+  - Plans are Apple in-app subscriptions. Free allows 10 images per slideshow and shows a "Powered by 1Glance" logo, Plus allows 50 images without the logo, and Pro allows 150 images without the logo.
+  - Plus and Pro unlocks are shared with the seller's other apps on the same 360 Buzz account, but screen limits apply separately in each app.
+  - The former one-time Max 10 Screens upgrade is no longer sold. Existing buyers keep it.
+  - The App Store listing is 1Glance App, sold by 360 Buzz LLC.
 features: []
 integrations: []
 target_audience: []
