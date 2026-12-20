@@ -55,6 +55,8 @@ export const IncidentSchema = z
 		cve: z.array(z.string().regex(/^CVE-\d{4}-\d{4,}$/)).default([]),
 		// Slugs of SignageList products the incident concerns
 		related_products: z.array(z.string()).default([]),
+		// Former slugs; each gets a redirect page
+		aliases: z.array(z.string()).default([]),
 		sources: z.array(IncidentSourceSchema).min(1),
 	})
 	.strict()

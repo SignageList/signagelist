@@ -11,5 +11,10 @@
     "params" (merge $i (dict "incident_date" $i.date))
     "content" (dict "mediaType" "text/html" "value" "")
   }}
+  {{ with $i.aliases }}
+    {{ $aliases := slice }}
+    {{ range . }}{{ $aliases = $aliases | append (printf "/incidents/%s/" .) }}{{ end }}
+    {{ $page = merge $page (dict "aliases" $aliases) }}
+  {{ end }}
   {{ $.AddPage $page }}
 {{ end }}
