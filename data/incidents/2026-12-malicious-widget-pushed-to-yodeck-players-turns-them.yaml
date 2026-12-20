@@ -10,7 +10,7 @@ products:
 related_products:
   - yodeck
 sources:
-  - url: "https://www.reddit.com/r/digitalsignage/comments/1yp8862/anyone_else_having_issues_with_yodeck_players/"
+  - url: "https://web.archive.org/web/20261220120718/https://www.reddit.com/r/digitalsignage/comments/1yp8862/anyone_else_having_issues_with_yodeck_players/"
     publisher: "Reddit r/digitalsignage"
     title: "Anyone else having issues with Yodeck? Players beaconing / hitting a DDoS domain"
   - url: "https://status.yodeck.com/incident/1161221"
