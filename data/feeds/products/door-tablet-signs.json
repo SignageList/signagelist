@@ -1,7 +1,25 @@
 {
   "source": "Door Tablet SIGNS",
-  "fetched_at": "2026-12-19T10:34:17.347Z",
+  "fetched_at": "2026-12-20T10:45:39.772Z",
   "items": [
+    {
+      "title": "Slide or Video Show Display",
+      "link": "http://www.door-tablet.com/doortablet/dthelp.nsf/6C8E6B0F2A8147F8802579800078EC27/32C786ABD422204580257D95007BE5E9",
+      "date": "2026-12-19T16:09:52.000Z",
+      "description": "Use a dedicated display to play a repeating show of images or MP4 videos on a lobby TV. Meetings do not interrupt the show, so you can leave the ON and OFF time slices unset. VIDEO: Slide shows in..."
+    },
+    {
+      "title": "Slide or Video Shows",
+      "link": "http://www.door-tablet.com/doortablet/dthelp.nsf/6C8E6B0F2A8147F8802579800078EC27/1418ED6076F13C4080257D71005FBE2C",
+      "date": "2026-12-19T15:51:29.000Z",
+      "description": "Use an idle room display to show announcements, photos or a full-screen MP4 playlist. Touch the screen to see room details and booking controls. After a period of inactivity, the show returns and a..."
+    },
+    {
+      "title": "NO-SHOW Action",
+      "link": "http://www.door-tablet.com/doortablet/dthelp.nsf/6C8E6B0F2A8147F8802579800078EC27/85A5A75DA670843C80258ED1005AAA36",
+      "date": "2026-12-18T16:51:34.000Z",
+      "description": "When a meeting is not checked in within the configured grace period, Door Tablet automatically releases the workspace, making it available for other users. You can control how Door Tablet handles..."
+    },
     {
       "title": "Special Customisation",
       "link": "http://www.door-tablet.com/doortablet/dthelp.nsf/6C8E6B0F2A8147F8802579800078EC27/91335D9A0FC4040A80257D07006BBD75",
