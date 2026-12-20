@@ -9,6 +9,8 @@ products:
   - "Yodeck"
 related_products:
   - yodeck
+aliases:
+  - 2026-12-malicious-widget-pushed-to-yodeck-players-turns-them
 sources:
   - url: "https://web.archive.org/web/20261220120718/https://www.reddit.com/r/digitalsignage/comments/1yp8862/anyone_else_having_issues_with_yodeck_players/"
     publisher: "Reddit r/digitalsignage"
