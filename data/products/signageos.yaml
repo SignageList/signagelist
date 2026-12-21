@@ -9,6 +9,7 @@ owner: signageos
 open_source: false
 has_docs: true
 docs_url: https://developers.signageos.io/docs/
+status_page_url: https://status.signageos.io/
 self_signup: true
 discontinued: false
 categories:

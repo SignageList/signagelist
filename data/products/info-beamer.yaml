@@ -11,6 +11,7 @@ has_api: true
 developer_portal_url: https://info-beamer.com/doc/api
 has_docs: true
 docs_url: https://info-beamer.com/doc/index
+status_page_url: https://status.infobeamer.com/
 self_signup: true
 discontinued: false
 categories:

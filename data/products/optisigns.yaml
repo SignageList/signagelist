@@ -10,6 +10,7 @@ has_api: true
 developer_portal_url: https://docs.optisigns.com/introduction
 has_docs: true
 docs_url: https://support.optisigns.com/hc/en-us
+status_page_url: https://status.optisigns.com/
 self_signup: true
 discontinued: false
 categories:

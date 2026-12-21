@@ -9,6 +9,7 @@ open_source: false
 rss_feed_url: https://progic.com.br/en/digital-signage/feed/
 has_docs: true
 docs_url: https://help.progic.com.br/pt
+status_page_url: https://status.progic.com.br/
 self_signup: false
 discontinued: false
 categories:

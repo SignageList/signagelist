@@ -13,6 +13,7 @@ has_sso: true
 has_saml: true
 has_docs: true
 docs_url: https://support.carouselsignage.com/hc/en-us
+status_page_url: https://status.carouselsignage.net/
 self_signup: false
 discontinued: false
 categories:

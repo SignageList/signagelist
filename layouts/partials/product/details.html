@@ -90,6 +90,14 @@
 		</div>
 		{{ end }}
 
+		{{ with $p.status_page_url }}
+		{{ $urlStatus := partial "outbound-url.html" (dict "url" . "campaign" "product_status") | safeURL }}
+		<div>
+			<dt class="text-xs text-neutral-400 mb-0.5">Status page</dt>
+			<dd><a href="{{ $urlStatus }}" target="_blank" rel="noopener nofollow ugc" class="text-neutral-900 hover:text-neutral-600 transition-colors">View status</a></dd>
+		</div>
+		{{ end }}
+
 		{{ with $p.stats }}{{ with .screens }}{{ if .total }}
 		<div>
 			<dt class="text-xs text-neutral-400 mb-0.5">Active screens</dt>

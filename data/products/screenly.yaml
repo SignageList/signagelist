@@ -11,6 +11,7 @@ has_api: true
 developer_portal_url: https://developer.screenly.io
 has_docs: true
 docs_url: https://support.screenly.io/hc/en-us
+status_page_url: https://status.screenly.io/
 has_cli: true
 has_mcp: true
 has_sso: true

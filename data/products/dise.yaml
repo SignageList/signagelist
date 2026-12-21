@@ -11,6 +11,7 @@ rss_feed_url: https://www.dise.com/feed/
 # Knowledge base at kb8.dise.com could not be accessed (connection refused); docs status unverified
 has_docs: true
 docs_url: https://support.dise.com/
+status_page_url: https://status.dise.com/
 self_signup: false
 discontinued: false
 categories:

@@ -10,6 +10,7 @@ has_api: true
 developer_portal_url: https://developers.fusionsignage.com.au
 has_docs: true
 docs_url: https://support.fusionsignage.com.au/
+status_page_url: https://fusionsignage.statuspage.io/
 has_saml: true
 rss_feed_url: https://fusionsignage.com.au/news/rss.xml
 self_signup: true

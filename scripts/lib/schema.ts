@@ -135,6 +135,7 @@ const ProductSchema = z
 		developer_portal_url: z.string().url().nullable().default(null),
 		has_docs: z.boolean().default(false),
 		docs_url: z.string().url().nullable().default(null),
+		status_page_url: z.string().url().nullable().default(null),
 		has_cli: z.boolean().default(false),
 		has_mcp: z.boolean().default(false),
 		has_sso: z.boolean().default(false),

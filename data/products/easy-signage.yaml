@@ -9,6 +9,7 @@ open_source: false
 has_api: true
 has_docs: true
 docs_url: https://easysignage.com/help
+status_page_url: https://status.easysignage.com/
 has_sso: true
 has_saml: true
 self_signup: true

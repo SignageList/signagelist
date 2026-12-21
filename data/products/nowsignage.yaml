@@ -10,6 +10,7 @@ has_api: true
 developer_portal_url: https://knowledgebase.nowsignage.com/technical-api-documentation?hsLang=en
 has_docs: true
 docs_url: https://knowledgebase.nowsignage.com
+status_page_url: https://nowsignage.statuspage.io/
 self_signup: true
 discontinued: false
 categories:

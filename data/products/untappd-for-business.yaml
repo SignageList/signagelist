@@ -8,6 +8,7 @@ headquarters:
 open_source: false
 has_docs: true
 docs_url: https://help.untappd.com/hc/en-us/categories/360001962551-Untappd-for-Business
+status_page_url: https://status.untappd.com/
 self_signup: true
 discontinued: false
 categories:

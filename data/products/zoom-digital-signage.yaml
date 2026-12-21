@@ -6,6 +6,7 @@ year_founded: null
 headquarters:
   - USA
 open_source: false
+status_page_url: https://www.zoomstatus.com/
 self_signup: true
 discontinued: false
 categories:

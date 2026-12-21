@@ -10,6 +10,7 @@ has_api: true
 developer_portal_url: https://piathome.com/apidocs/
 has_docs: true
 docs_url: https://pisignage.com/doc
+status_page_url: https://status.pisignage.com/
 has_sso: true
 has_saml: true
 self_signup: true

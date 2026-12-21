@@ -8,6 +8,7 @@ headquarters:
 open_source: false
 has_docs: true
 docs_url: https://support.sippo.io/en/
+status_page_url: https://sippo.statuspage.io/
 self_signup: true
 discontinued: false
 categories:

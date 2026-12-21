@@ -14,6 +14,7 @@ has_sso: true
 has_saml: true
 has_docs: true
 docs_url: https://screenrig.ai/docs
+status_page_url: https://screenrig.ai/status
 self_signup: true
 discontinued: false
 categories:
