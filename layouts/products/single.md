@@ -37,6 +37,9 @@ Source: {{ .Permalink }}
 {{- with $p.developer_portal_url }}
 | API documentation | {{ . }} |
 {{- end }}
+{{- with $p.status_page_url }}
+| Status page | {{ . }} |
+{{- end }}
 {{- with $f.deliveries }}
 | Delivery | {{ delimit . ", " }} |
 {{- end }}

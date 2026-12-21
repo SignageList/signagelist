@@ -10,6 +10,7 @@ open_source: false
 rss_feed_url: https://broadsign.com/rss.xml
 has_docs: true
 docs_url: https://docs.broadsign.com/
+status_page_url: https://status.broadsign.com/
 self_signup: false
 discontinued: false
 categories:

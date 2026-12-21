@@ -10,6 +10,7 @@ has_api: true
 developer_portal_url: https://github.com/onsigntv/apps/tree/master/docs
 has_docs: true
 docs_url: https://docs.onsign.com
+status_page_url: https://status.onsign.com/
 self_signup: true
 discontinued: false
 categories:

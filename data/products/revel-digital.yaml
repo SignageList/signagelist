@@ -10,6 +10,7 @@ has_api: true
 developer_portal_url: https://developer.reveldigital.com
 has_docs: true
 docs_url: https://support.reveldigital.com/
+status_page_url: https://status.reveldigital.com/
 has_mcp: true
 has_sso: true
 self_signup: true

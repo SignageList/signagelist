@@ -11,6 +11,7 @@ has_api: true
 developer_portal_url: https://documenter.getpostman.com/view/8098574/SVSGNAGs
 has_docs: true
 docs_url: https://dakboard.freshdesk.com/support/home
+status_page_url: https://stats.uptimerobot.com/v5goruELVo
 self_signup: true
 discontinued: false
 categories:

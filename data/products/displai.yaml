@@ -9,6 +9,7 @@ owner: displai
 open_source: false
 has_docs: true
 docs_url: https://help.displai.ai/
+status_page_url: https://status.displai.ai/
 self_signup: false
 discontinued: false
 categories:

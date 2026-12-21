@@ -7,6 +7,7 @@ headquarters:
   - USA
 open_source: false
 has_api: true
+status_page_url: https://status.firstarriving.com/
 self_signup: false
 discontinued: false
 categories:

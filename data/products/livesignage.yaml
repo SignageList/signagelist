@@ -8,6 +8,7 @@ headquarters:
 open_source: false
 has_docs: true
 docs_url: https://help.livesignage.com/
+status_page_url: https://livesignage.statuspage.io/
 self_signup: false
 discontinued: false
 categories:

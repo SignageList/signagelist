@@ -10,6 +10,7 @@ has_api: true
 developer_portal_url: https://api.nordicscreen.com/
 has_docs: true
 docs_url: https://help.nordicscreen.com/portal/en/home
+status_page_url: https://status.nordicscreen.com/
 has_sso: true
 has_saml: true
 self_signup: true

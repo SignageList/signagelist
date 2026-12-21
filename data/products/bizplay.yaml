@@ -8,6 +8,7 @@ headquarters:
 open_source: false
 has_docs: true
 docs_url: https://help.bizplay.com
+status_page_url: https://status.bizplay.com/
 self_signup: true
 discontinued: false
 categories:

@@ -10,6 +10,7 @@ has_api: true
 developer_portal_url: https://www.lucit.cc/developers
 has_docs: true
 docs_url: https://lucit.app/docs
+status_page_url: https://lucit.statuspage.io/
 has_cli: true
 has_mcp: true
 self_signup: true

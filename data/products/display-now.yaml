@@ -8,6 +8,7 @@ headquarters:
 open_source: false
 has_docs: true
 docs_url: https://help.displaynow.io/
+status_page_url: https://status.displaynow.io/
 self_signup: true
 discontinued: false
 categories:

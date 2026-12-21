@@ -9,6 +9,7 @@ open_source: false
 rss_feed_url: https://www.myeasycms.com/feed/
 has_docs: true
 docs_url: https://www.myeasycms.com/support/
+status_page_url: https://www.myeasycms.com/status/
 self_signup: false
 discontinued: false
 categories:

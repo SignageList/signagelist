@@ -9,6 +9,7 @@ open_source: false
 rss_feed_url: https://www.yodeck.com/feed/
 has_docs: true
 docs_url: https://www.yodeck.com/documentation/
+status_page_url: https://status.yodeck.com/
 self_signup: true
 discontinued: false
 categories:

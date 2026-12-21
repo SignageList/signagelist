@@ -7,6 +7,7 @@ headquarters: []
 open_source: false
 has_docs: true
 docs_url: https://developer.aitrios.sony-semicon.com/en/docs
+status_page_url: https://status.aitrios.sony-semicon.com/
 self_signup: false
 discontinued: false
 categories:

@@ -15,6 +15,7 @@ has_sso: true
 has_saml: true
 has_docs: true
 docs_url: https://www.novisign.com/help-center/
+status_page_url: https://novisign.statuspage.io/
 self_signup: true
 discontinued: false
 categories:

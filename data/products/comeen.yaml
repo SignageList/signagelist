@@ -11,6 +11,7 @@ has_api: true
 developer_portal_url: https://api.comeen.io/docs/index.html
 has_docs: true
 docs_url: https://support.comeen.com/
+status_page_url: https://status.play.comeen.com/
 self_signup: true
 discontinued: false
 categories:

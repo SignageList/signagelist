@@ -10,6 +10,7 @@ has_api: true
 developer_portal_url: https://www.gibeon.io/dev
 has_docs: true
 docs_url: https://www.gibeon.io/docs/
+status_page_url: https://status.gibeon.io/
 has_mcp: true
 has_sso: true
 self_signup: true

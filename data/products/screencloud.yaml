@@ -9,6 +9,7 @@ owner: screencloud
 open_source: false
 has_docs: true
 docs_url: https://help.screencloud.com/en/
+status_page_url: https://status.screencloud.com/
 self_signup: true
 discontinued: false
 categories:

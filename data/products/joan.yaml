@@ -9,6 +9,7 @@ open_source: false
 rss_feed_url: https://getjoan.com/workplace-digital-signage/feed/
 has_docs: true
 docs_url: https://support.getjoan.com/knowledge
+status_page_url: https://status.getjoan.com/
 self_signup: false
 discontinued: false
 categories:

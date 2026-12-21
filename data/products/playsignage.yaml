@@ -11,6 +11,7 @@ has_api: true
 developer_portal_url: https://api.playsignage.com/docs
 has_docs: true
 docs_url: https://playsignage.com/support/
+status_page_url: https://status.playsignage.com/
 self_signup: true
 discontinued: false
 categories:
