@@ -6,6 +6,7 @@ year_founded: 2007
 headquarters:
   - USA
 open_source: false
+rss_feed_url: https://flosync.com/blog/feed.xml
 has_docs: true
 docs_url: https://flosync.com/docs/
 self_signup: true
@@ -27,6 +28,17 @@ models:
         monthly: 0
         yearly: 0
 stats: {}
+reviews:
+  g2:
+    url: https://www.g2.com/products/flosync/reviews
+    rating: 4.5
+    review_count: 2
+    retrieved: "2026-12-21"
+  capterra:
+    url: https://www.capterra.com/p/10040589/FloSync/
+    rating: 4.5
+    review_count: 2
+    retrieved: "2026-12-21"
 notes: []
 features: []
 integrations: []
@@ -36,4 +48,3 @@ support_channels: []
 languages: []
 screenshots: []
 last_verified: null
-# 2026-07-27 - RSS feed not found
