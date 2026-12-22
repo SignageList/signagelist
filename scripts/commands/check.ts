@@ -64,6 +64,14 @@ export const command: Command = {
 			}
 		}
 
+		// based_on must name another listed product
+		for (const p of products) {
+			const base = p.data?.based_on
+			if (!base) continue
+			if (base === p.slug) p.issues.push('based_on: a product cannot be based on itself')
+			else if (!productSlugs.has(base)) p.issues.push(`based_on: unknown product "${base}"`)
+		}
+
 		const incidents = parseAllIncidents(productSlugs)
 
 		log.info(`Validating ${products.length} product files...\n`)

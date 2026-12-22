@@ -24,6 +24,12 @@ Source: {{ .Permalink }}
 {{- with $p.owner }}{{ with site.GetPage (printf "/companies/%s" .) }}
 | Owner | [{{ .Title }}]({{ .Permalink }}) |
 {{- end }}{{ end }}
+{{- with $p.based_on }}{{ with site.GetPage (printf "/products/%s" .) }}
+| Built on | [{{ .Title }}]({{ .Permalink }}) |
+{{- end }}{{ end }}
+{{- with where (where site.RegularPages "Section" "products") "Params.based_on" $p.slug }}
+| Platform for | {{ range $i, $b := sort . "Title" }}{{ if $i }}, {{ end }}[{{ $b.Title }}]({{ $b.Permalink }}){{ end }} |
+{{- end }}
 {{- with $p.year_founded }}
 | Founded | {{ . }} |
 {{- end }}

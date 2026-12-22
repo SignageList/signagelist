@@ -15,6 +15,10 @@
 {{ end }}
 {{ $s = $s | append (printf "%s." $one) }}
 
+{{ with $p.based_on }}{{ with site.GetPage (printf "/products/%s" .) }}
+	{{ $s = $s | append (printf "It runs on the %s platform." .Title) }}
+{{ end }}{{ end }}
+
 {{ if $p.discontinued }}
 	{{ $s = $s | append "The product has been discontinued and is no longer offered to new customers." }}
 {{ end }}
