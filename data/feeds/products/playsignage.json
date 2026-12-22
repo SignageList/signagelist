@@ -1,7 +1,19 @@
 {
   "source": "Play Digital Signage (PlaySignage)",
-  "fetched_at": "2026-12-21T12:51:02.004Z",
+  "fetched_at": "2026-12-22T12:32:11.625Z",
   "items": [
+    {
+      "title": "Dim Screens at Night, and Keep Passwords on the Player",
+      "link": "https://playsignage.com/blog/dim-screens-at-night-and-keep-passwords-on-the-player/",
+      "date": "2026-12-22T00:00:00.000Z",
+      "description": "A shop that stays lit after closing, a lobby screen that glares at night, a dashboard that needs a login: two player updates that keep the screen comfortable and the password off the portal."
+    },
+    {
+      "title": "Secure Alternative to Yodeck: What to Check Before You Switch",
+      "link": "https://playsignage.com/blog/secure-alternative-to-yodeck/",
+      "date": "2026-12-21T00:00:00.000Z",
+      "description": "Play Digital Signage is an alternative to Yodeck with single sign-on and two-factor authentication on every plan, an external review of its full codebase, and real people on live chat 24/7. Here is w…"
+    },
     {
       "title": "Calendar on Digital Signage: Google, Outlook or Any iCal Link",
       "link": "https://playsignage.com/blog/calendar-digital-signage-google-outlook-ical/",

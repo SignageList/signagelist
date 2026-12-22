@@ -1,7 +1,13 @@
 {
   "source": "Display Star",
-  "fetched_at": "2026-12-21T12:51:02.004Z",
+  "fetched_at": "2026-12-22T12:32:11.625Z",
   "items": [
+    {
+      "title": "Schnittstellen-Anbindung im Digital Signage &#124; Display Star",
+      "link": "https://www.kommatec-red.de/blog/schnittstellen-anbindung/",
+      "date": "2026-12-22T11:03:59.000Z",
+      "description": "Schluss mit doppelter Datenpflege! Wie Display Star Echtzeitdaten aus O365, SAP &#38; PMS vollautomatisch auf Ihre Bildschirme bringt. Der Beitrag Schnittstellen-Anbindung im Digital Signage | Displa…"
+    },
     {
       "title": "IT-Sicherheit in Digital Signage: Display Star 4.1",
       "link": "https://www.kommatec-red.de/blog/it-sicherheit-in-digital-signage/",
