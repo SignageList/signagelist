@@ -127,6 +127,8 @@ const ProductSchema = z
 		headquarters: z.array(z.string()),
 		// Slug of the company in data/companies that owns the product today
 		owner: z.string().nullable().default(null),
+		// Slug of the listed product whose platform this one runs on (a white label or reseller build)
+		based_on: z.string().nullable().default(null),
 		open_source: z.boolean(),
 		license: z.string().nullable().default(null),
 		source_code_url: z.string().url().nullable().default(null),

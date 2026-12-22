@@ -33,6 +33,20 @@
 		</div>
 		{{ end }}{{ end }}
 
+		{{ with $p.based_on }}{{ with site.GetPage (printf "/products/%s" .) }}
+		<div class="min-w-0">
+			<dt class="text-xs text-neutral-400 mb-0.5">Built on</dt>
+			<dd class="truncate"><a href="{{ .RelPermalink }}" class="text-neutral-900 hover:text-neutral-600 transition-colors">{{ .Title }}</a></dd>
+		</div>
+		{{ end }}{{ end }}
+
+		{{ with where (where site.RegularPages "Section" "products") "Params.based_on" $p.slug }}
+		<div class="min-w-0">
+			<dt class="text-xs text-neutral-400 mb-0.5">Platform for</dt>
+			<dd class="text-neutral-900">{{ range $i, $b := sort . "Title" }}{{ if $i }}, {{ end }}<a href="{{ $b.RelPermalink }}" class="hover:text-neutral-600 transition-colors">{{ $b.Title }}</a>{{ end }}</dd>
+		</div>
+		{{ end }}
+
 		{{ with $p.year_founded }}
 		<div>
 			<dt class="text-xs text-neutral-400 mb-0.5">Founded</dt>

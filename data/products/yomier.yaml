@@ -1,0 +1,41 @@
+name: Yomier
+slug: yomier
+description: Cloud digital signage CMS from Yamato Signage in Japan, running on the Yodeck platform.
+website: https://yamato-signage.com/product/yomier/
+year_founded: 2019
+headquarters:
+  - Japan
+based_on: yodeck
+open_source: false
+self_signup: false
+discontinued: false
+categories:
+  - CMS
+platforms:
+  - Android
+  - BrightSign
+  - Fire OS
+  - Raspberry Pi
+  - Windows
+models:
+  - delivery: cloud
+    free_trial: false
+    pricing_available: true
+    has_freemium: false
+    pricing: []
+stats: {}
+notes:
+  - "Pricing is listed in JPY excluding tax: 5,000 yen per month plus a 25,000 yen setup fee. The product page does not say whether the monthly fee is per screen."
+  - Yamato Signage markets Yomier as its own CMS. Its December 2026 incident notices name Yodeck as the cloud delivery platform Yomier runs on.
+  - year_founded is the year Yamato Signage was founded (July 2019). Yomier's launch year is not published.
+features: []
+integrations: []
+target_audience: []
+deployment_options: []
+support_channels:
+  - Email
+  - Chat
+languages:
+  - Japanese
+screenshots: []
+last_verified: "2026-12-22"
