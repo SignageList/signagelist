@@ -1,7 +1,25 @@
 {
   "source": "Fugo",
-  "fetched_at": "2026-12-22T12:32:11.625Z",
+  "fetched_at": "2026-12-23T12:09:14.921Z",
   "items": [
+    {
+      "title": "How to show a Power BI dashboard on an office TV securely",
+      "link": "https://www.fugo.ai/blog/power-bi-dashboard-on-office-tv-securely/",
+      "date": "2026-12-23T09:30:00.000Z",
+      "description": "Compare the four ways to show a Power BI dashboard on an office TV securely, without leaving an unlocked laptop logged in or exposing internal data through Publish to web."
+    },
+    {
+      "title": "Can You Use Apple TV for Digital Signage?",
+      "link": "https://www.fugo.ai/blog/can-you-use-apple-tv-for-digital-signage/",
+      "date": "2026-12-23T01:42:58.000Z",
+      "description": "Apple TV hasn't always been an obvious choice for digital signage. We look at what has changed, how to run dedicated signage on tvOS, and whether it's the right hardware for your business."
+    },
+    {
+      "title": "What the December 2026 signage CMS attacks teach IT teams about blast radius",
+      "link": "https://www.fugo.ai/blog/yodeck-breach-digital-signage-blast-radius/",
+      "date": "2026-12-22T12:49:00.000Z",
+      "description": "On December 19, 2026, an intruder in Yodeck’s cloud sent code to its players and blanked screens, and other signage platforms reported attacks within days. What the wave shows about blast radius, and…"
+    },
     {
       "title": "How to set up NOC dashboard screens",
       "link": "https://www.fugo.ai/blog/how-to-set-up-noc-dashboard-screens/",
