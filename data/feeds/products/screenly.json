@@ -1,7 +1,19 @@
 {
   "source": "Screenly",
-  "fetched_at": "2026-12-22T12:32:11.625Z",
+  "fetched_at": "2026-12-23T12:09:14.921Z",
   "items": [
+    {
+      "title": "What to do if your digital signage vendor is attacked",
+      "link": "https://www.screenly.io/blog/2026/12/22/what-to-do-if-your-signage-vendor-is-attacked/",
+      "date": "2026-12-22T00:00:00.000Z",
+      "description": "This week several digital signage vendors came under attack, and at least one had its cloud breached and code pushed to its players that, by the vendor's own account, mined cryptocurrency and joined …"
+    },
+    {
+      "title": "The December 2026 digital signage attacks were a warning shot",
+      "link": "https://www.screenly.io/blog/2026/12/22/december-2026-digital-signage-attacks/",
+      "date": "2026-12-22T00:00:00.000Z",
+      "description": "Since December 16, someone has been working through digital signage vendors one by one. On December 21 it was our turn. We found no sign that any part of the attack worked: no customer data was acces…"
+    },
     {
       "title": "Screenly Sync 0x11: December updates from Screenly",
       "link": "https://www.screenly.io/blog/2026/12/07/screenly-sync-0x11/",

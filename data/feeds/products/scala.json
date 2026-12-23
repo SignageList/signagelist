@@ -1,7 +1,13 @@
 {
   "source": "Scala",
-  "fetched_at": "2026-12-22T12:32:11.625Z",
+  "fetched_at": "2026-12-23T12:09:14.921Z",
   "items": [
+    {
+      "title": "Year in Review",
+      "link": "https://www.scala.com/year-in-review/",
+      "date": "2026-12-22T17:10:28.000Z",
+      "description": "2026 was a year full of changes. From acquiring Scala, to bringing together two businesses and onboarding new partners, Sebastian Kryh reflects on the main highlights that happened during the year. T…"
+    },
     {
       "title": "Security management: questions to ask about an in-store experience management platform",
       "link": "https://www.scala.com/in-store-experience-management-platform-security/",
