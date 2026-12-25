@@ -1,0 +1,18 @@
+date: "2026-11-13"
+title: "VITEC EZ TV Platform flaw lets anyone upload and run code on the server"
+location: "Global"
+country: "Global"
+sector: vendor
+type: vulnerability
+summary: "VITEC EZ TV Platform Server, which manages IPTV and digital signage, accepted file uploads in versions before 8.5.0 without checking who was sending them or what type of file it was. An attacker with network access to the server could upload an ASPX file to a web-accessible folder and have the web server run it, with no login needed. VulnCheck published the flaw as CVE-2026-82504 on November 13, 2026 with a CVSS 4.0 score of 9.3 and credited Daly Whyte of Solusec. Patches are available for versions 8.3.0, 8.3.1, 8.4.0 and 8.4.1, and older releases should move to 8.5.0 or later."
+products:
+  - "VITEC EZ TV Platform"
+cve:
+  - CVE-2026-82504
+sources:
+  - url: "https://www.vulncheck.com/advisories/vitec-ez-tv-platform-server-unauthenticated-file-upload-via-uploadhandler-ashx"
+    publisher: "VulnCheck"
+    title: "VITEC EZ TV Platform Server Unauthenticated File Upload via UploadHandler.ashx"
+  - url: "https://nvd.nist.gov/vuln/detail/CVE-2026-82504"
+    publisher: "NVD"
+    title: "CVE-2026-82504"

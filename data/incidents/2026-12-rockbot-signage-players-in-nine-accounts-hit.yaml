@@ -1,0 +1,15 @@
+date: "2026-12-21"
+title: "Rockbot signage players in nine customer accounts hit in industry-wide attack"
+location: "Global"
+country: "Global"
+sector: vendor
+type: breach
+summary: "Rockbot said a security incident on December 21, 2026 affected digital signage players in nine customer accounts, less than 0.1% of its player network. Affected screens showed the venue's logo instead of their scheduled content, and configuration details for a small number of players were viewed. Music players were not affected. Rockbot said it cut off the access and closed the vulnerability the same day, and that customers did not need to take any action. Its notice, posted on December 23, described the incident as part of a broader cyberattack on several digital signage providers. It did not say what the vulnerability was."
+products:
+  - "Rockbot"
+related_products:
+  - rockbot
+sources:
+  - url: "https://status.rockbot.com/notices/l1n0il0x1khqh3nm-rockbot-security-notice"
+    publisher: "Rockbot"
+    title: "Rockbot Security Notice"

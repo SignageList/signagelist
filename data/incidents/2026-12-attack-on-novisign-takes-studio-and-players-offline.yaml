@@ -1,0 +1,18 @@
+date: "2026-12-21"
+title: "Attack on NoviSign takes its Studio and customer screens offline"
+location: "Global"
+country: "Global"
+sector: vendor
+type: outage
+summary: "NoviSign suspended its digital signage service on December 21, 2026. Its first status notice, at 09:02 UTC, said the team had identified and isolated an issue and told customers not to enter credentials on any unexpected login page. Players were showing their scheduled content again by 20:06 UTC that evening, while access to NoviSign Studio stayed suspended for additional security checks until 11:49 UTC on December 22. NoviSign then recommended that all users change their passwords and enable two-factor authentication, and marked the incident resolved on December 23 at 14:58 UTC. The status page does not call it an attack, but NoviSign confirmed to invidis that it had been attacked. invidis, citing analysis shared by Yodeck, reported that the same actor was behind the breach of Yodeck two days earlier. NoviSign has not said how the attacker got in or whether customer data was accessed."
+products:
+  - "NoviSign"
+related_products:
+  - novisign
+sources:
+  - url: "https://stspg.io/25r5swdxf98q"
+    publisher: "NoviSign"
+    title: "Temporary suspend of NoviSign services"
+  - url: "https://invidis.com/news/2026/12/breaking-cms-providers-under-attack-digital-signage-industry-on-alert/"
+    publisher: "invidis"
+    title: "Update: CMS Providers Under Attack"
