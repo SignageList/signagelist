@@ -72,7 +72,7 @@
   <div class="grid grid-cols-2 gap-4 mt-4">
     {{ range slice $a $b }}
     {{ $url := partial "outbound-url.html" (dict "url" .website "campaign" "compare_cta") | safeURL }}
-    <a href="{{ $url }}" target="_blank" rel="noopener nofollow ugc" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-neutral-900 text-white text-sm font-medium rounded-xl hover:bg-neutral-700 transition-colors">Visit {{ .name }}</a>
+    <a href="{{ $url }}" target="_blank" rel="noopener nofollow ugc" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-neutral-900 text-white text-sm font-medium rounded-xl hover:bg-neutral-700 transition-colors" data-product="{{ .slug }}">Visit {{ .name }}</a>
     {{ end }}
   </div>
 
