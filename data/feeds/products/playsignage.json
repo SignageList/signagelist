@@ -1,7 +1,13 @@
 {
   "source": "Play Digital Signage (PlaySignage)",
-  "fetched_at": "2026-12-26T11:33:46.940Z",
+  "fetched_at": "2026-12-27T11:42:23.139Z",
   "items": [
+    {
+      "title": "New: Turn an iPad into a Digital Sign",
+      "link": "https://playsignage.com/blog/ipad-digital-signage-player-app/",
+      "date": "2026-12-25T00:00:00.000Z",
+      "description": "The iPad on the counter, at reception or outside the meeting room can now run Play as a real app: install it from the App Store, enter a code, and it plays your content, also offline."
+    },
     {
       "title": "Dim Screens at Night, and Keep Passwords on the Player",
       "link": "https://playsignage.com/blog/dim-screens-at-night-and-keep-passwords-on-the-player/",
