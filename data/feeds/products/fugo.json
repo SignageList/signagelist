@@ -1,7 +1,13 @@
 {
   "source": "Fugo",
-  "fetched_at": "2026-12-27T11:42:23.139Z",
+  "fetched_at": "2026-12-28T14:02:01.764Z",
   "items": [
+    {
+      "title": "Incident reporting, and how to build a culture where near misses get reported",
+      "link": "https://www.fugo.ai/blog/incident-reporting/",
+      "date": "2026-12-28T09:30:00.000Z",
+      "description": "What incident reporting is, what the rules ask for in the US and Great Britain, why people stay quiet, and how near-miss boards and a days-since counter on site screens can keep reports coming."
+    },
     {
       "title": "How to show a Power BI dashboard on an office TV securely",
       "link": "https://www.fugo.ai/blog/power-bi-dashboard-on-office-tv-securely/",
