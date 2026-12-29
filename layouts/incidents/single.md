@@ -15,6 +15,6 @@
 
 ## Sources
 
-{{ range $p.sources }}- [{{ .title | default .url }}]({{ .url }}){{ with .publisher }} ({{ . }}){{ end }}
+{{ range $p.sources }}- [{{ .title | default .url }}]({{ .url }}){{ with .publisher }} ({{ . }}){{ end }}{{ if .removed }} (page removed by the publisher){{ end }}
 {{ end }}
 Page: {{ .Permalink }}

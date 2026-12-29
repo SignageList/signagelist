@@ -38,6 +38,8 @@ const IncidentSourceSchema = z
 		url: z.string().url(),
 		publisher: z.string().optional(),
 		title: z.string().optional(),
+		// The publisher took the page down after it was cited; the link stays, marked as removed
+		removed: z.boolean().optional(),
 	})
 	.strict()
 

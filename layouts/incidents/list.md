@@ -10,6 +10,6 @@ Source: {{ .Permalink }}
 
 {{ .Params.summary }}
 
-Sources: {{ range $i, $s := .Params.sources }}{{ if $i }}, {{ end }}[{{ $s.publisher | default "source" }}]({{ $s.url }}){{ end }}
+Sources: {{ range $i, $s := .Params.sources }}{{ if $i }}, {{ end }}[{{ $s.publisher | default "source" }}]({{ $s.url }}){{ if $s.removed }} (page removed by the publisher){{ end }}{{ end }}
 
 {{ end }}
