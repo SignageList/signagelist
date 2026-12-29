@@ -1,7 +1,13 @@
 {
   "source": "Fugo",
-  "fetched_at": "2026-12-28T14:02:01.764Z",
+  "fetched_at": "2026-12-29T13:25:39.229Z",
   "items": [
+    {
+      "title": "The Christmas signage botnet ran in the browser. What IT should check on every player",
+      "link": "https://www.fugo.ai/blog/christmas-signage-botnet-browser-player-checks/",
+      "date": "2026-12-29T10:34:44.000Z",
+      "description": "Over the Christmas holidays, an automated campaign hijacked signage player fleets and used the browser or web view to mine Monero and send DDoS traffic. What invidis reported on December 28, and nine…"
+    },
     {
       "title": "Incident reporting, and how to build a culture where near misses get reported",
       "link": "https://www.fugo.ai/blog/incident-reporting/",
