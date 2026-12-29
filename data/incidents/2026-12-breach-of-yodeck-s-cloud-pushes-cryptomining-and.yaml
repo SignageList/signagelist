@@ -20,9 +20,11 @@ sources:
   - url: "https://status.yodeck.com/incident/1161426"
     publisher: "Yodeck"
     title: "IMPORTANT - PLEASE READ"
+    removed: true
   - url: "https://status.yodeck.com/incident/1161221"
     publisher: "Yodeck"
     title: "Incident update"
+    removed: true
   - url: "https://www.yodeck.com/security-incident-december-2026/"
     publisher: "Yodeck"
     title: "Yodeck security incident report, December 2026"

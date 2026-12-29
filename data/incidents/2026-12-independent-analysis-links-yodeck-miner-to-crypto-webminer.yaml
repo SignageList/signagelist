@@ -1,0 +1,15 @@
+date: "2026-12-22"
+title: "Independent analysis links the Yodeck breach miner to the public Crypto Webminer service"
+location: "Global"
+country: "Global"
+sector: vendor
+type: research
+summary: "Yanky Wilson published an independent analysis of the December 19 Yodeck breach on GitHub on December 22, 2026. It concludes, with moderate confidence, that the code mining cryptocurrency on Yodeck players was likely Crypto Webminer, a public browser-mining library, and that 202.61.204.169, the address players contacted on TCP port 10007, is a server of that mining service and not the attacker's own. It ties the attacker to pwnd[.]click, a domain registered on November 15, 34 days before the breach. The ddos subdomain, which players flooded with requests, showed a page titled \"Yodeck Fleet DDoS Control\" on December 20. The library files contained no flood, remote command or data theft code, so the analysis attributes the flood to separate code written by the attacker. It draws on the memory of one affected customer's player and on static analysis of library files downloaded on December 22, which are not proven identical to what ran on the players. The malicious widget itself was not recovered, so the flood code and the attacker's wallet are still unknown, and the analysis does not name an attacker. The repository includes indicators of compromise and detection rules for YARA, KQL and Suricata. The author reports testing only the YARA rules, against the recovered files."
+products:
+  - "Yodeck"
+related_products:
+  - yodeck
+sources:
+  - url: "https://github.com/yankywilson/yodeck-signage-supply-chain-breach"
+    publisher: "Yanky Wilson"
+    title: "Yodeck Signage Supply Chain Breach: Independent Analysis"

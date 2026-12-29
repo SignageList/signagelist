@@ -43,7 +43,7 @@
       <h2 class="text-xs text-neutral-400 mb-2">Sources</h2>
       <ul class="space-y-1.5">
         {{ range $p.sources }}
-        <li class="text-sm"><a href="{{ .url }}" target="_blank" rel="noopener nofollow" class="text-neutral-900 underline underline-offset-2 hover:text-neutral-600">{{ .title | default .url }}</a>{{ with .publisher }} <span class="text-neutral-500">· {{ . }}</span>{{ end }}</li>
+        <li class="text-sm"><a href="{{ .url }}" target="_blank" rel="noopener nofollow" class="text-neutral-900 underline underline-offset-2 hover:text-neutral-600">{{ .title | default .url }}</a>{{ with .publisher }} <span class="text-neutral-500">· {{ . }}</span>{{ end }}{{ if .removed }} <span class="text-neutral-500">· Page removed by the publisher</span>{{ end }}</li>
         {{ end }}
       </ul>
     </div>
