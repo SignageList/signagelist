@@ -1,7 +1,19 @@
 {
   "source": "Play Digital Signage (PlaySignage)",
-  "fetched_at": "2026-12-28T14:02:01.764Z",
+  "fetched_at": "2026-12-29T13:25:39.229Z",
   "items": [
+    {
+      "title": "New: Your Grafana Dashboards on Your Screens",
+      "link": "https://playsignage.com/blog/grafana-dashboards-on-your-screens/",
+      "date": "2026-12-29T00:00:00.000Z",
+      "description": "Your Grafana dashboards on the office, NOC or factory screen: a whole dashboard or one panel, refreshed every few minutes, with nothing to sign in to on the screen and read-only access to Grafana."
+    },
+    {
+      "title": "New: Your Tableau Dashboards on Your Screens",
+      "link": "https://playsignage.com/blog/tableau-dashboards-on-your-screens/",
+      "date": "2026-12-28T00:00:00.000Z",
+      "description": "Your Tableau dashboards on the office, shop or factory screen: live, refreshed by themselves, and with nobody signed in to Tableau on the screen. For Tableau Cloud and Tableau Public."
+    },
     {
       "title": "New: Turn an iPad into a Digital Sign",
       "link": "https://playsignage.com/blog/ipad-digital-signage-player-app/",

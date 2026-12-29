@@ -1,7 +1,19 @@
 {
   "source": "PRTV",
-  "fetched_at": "2026-12-28T14:02:01.764Z",
+  "fetched_at": "2026-12-29T13:25:39.229Z",
   "items": [
+    {
+      "title": "Салоны красоты, парикмахерские, магазины косметики",
+      "link": "https://s.prtv.su/salony-krasoty-parikmaherskie",
+      "date": "2026-12-28T14:40:10.000Z",
+      "description": ""
+    },
+    {
+      "title": "Медицинские центры, аптеки",
+      "link": "https://s.prtv.su/mediczinskie-czentry-apteki",
+      "date": "2026-12-28T14:36:24.000Z",
+      "description": ""
+    },
     {
       "title": "Информационные экраны в отеле",
       "link": "https://s.prtv.su/otraslevye-resheniya/informaczionnye-ekrany-v-otele-kak-uluchshit-servis-dlya-gostej-s-pomoshhyu-obychnyh-televizorov",

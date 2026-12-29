@@ -1,7 +1,13 @@
 {
   "source": "GreenScreens",
-  "fetched_at": "2026-12-28T14:02:01.764Z",
+  "fetched_at": "2026-12-29T13:25:39.229Z",
   "items": [
+    {
+      "title": "Can I Print Dispensary Menus and Shelf Cards From My POS Data?",
+      "link": "https://greenscreens.tv/v2/blog/print-dispensary-menus-shelf-cards-from-pos-data/",
+      "date": "2026-12-28T00:00:00.000Z",
+      "description": "Yes. Either your menu software reads the POS and prints for you, or you export a product list and lay it out by hand. Here is what each route can and cannot print, the paper and card sizes involved, …"
+    },
     {
       "title": "What Is the Best Digital Signage for a Dispensary Chain With Several Locations?",
       "link": "https://greenscreens.tv/v2/blog/choose-digital-signage-dispensary-chain-multiple-locations/",
