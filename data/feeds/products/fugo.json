@@ -1,7 +1,13 @@
 {
   "source": "Fugo",
-  "fetched_at": "2026-12-29T13:25:39.229Z",
+  "fetched_at": "2026-12-30T12:44:36.997Z",
   "items": [
+    {
+      "title": "How to improve supply chain visibility",
+      "link": "https://www.fugo.ai/blog/how-to-improve-supply-chain-visibility/",
+      "date": "2026-12-30T09:30:00.000Z",
+      "description": "How to improve supply chain visibility: find where status gets lost, pick the numbers that prompt action, match refresh to the data, and get them to the people who act."
+    },
     {
       "title": "The Christmas signage botnet ran in the browser. What IT should check on every player",
       "link": "https://www.fugo.ai/blog/christmas-signage-botnet-browser-player-checks/",
