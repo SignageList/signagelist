@@ -1,7 +1,13 @@
 {
   "source": "Taplist",
-  "fetched_at": "2026-12-30T12:44:36.997Z",
+  "fetched_at": "2027-01-01T13:33:10.014Z",
   "items": [
+    {
+      "title": "Brand new TV menu board themes",
+      "link": "https://taplist.io/blog/fall-2026-new-themes",
+      "date": "2026-11-02T00:00:00.000Z",
+      "description": "Ten new TV menu board themes, built to be read from across the bar, with new ways to customize your look. Available now to every Taplist.io customer."
+    },
     {
       "title": "Easily restore your previous TV edits",
       "link": "https://taplistio-homepage.splatboard.workers.dev/blog/easily-restore-your-previous-tv-edits",

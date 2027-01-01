@@ -1,7 +1,19 @@
 {
   "source": "Screenly",
-  "fetched_at": "2026-12-31T12:59:01.447Z",
+  "fetched_at": "2027-01-01T13:33:10.014Z",
   "items": [
+    {
+      "title": "Screenly Sync 0x12: 2026 year in review",
+      "link": "https://www.screenly.io/blog/2026/12/31/screenly-sync-0x12/",
+      "date": "2026-12-31T00:00:00.000Z",
+      "description": "Hi everyone, Salman here. Think about the last screen you walked past. Maybe it told you where to go, or how the day was going on the factory floor. You read it and kept walking. You didn't wonder wh…"
+    },
+    {
+      "title": "Screenly security and compliance: 2026 in review",
+      "link": "https://www.screenly.io/blog/2026/12/31/screenly-security-2026-year-in-review/",
+      "date": "2026-12-31T00:00:00.000Z",
+      "description": "In 2026, Screenly was certified to ISO/IEC 27001:2022, fixed the 2 low-risk findings from a penetration test, and removed passwords from every account. On December 21, we were attacked, and we found …"
+    },
     {
       "title": "What to do if your digital signage vendor is attacked",
       "link": "https://www.screenly.io/blog/2026/12/22/what-to-do-if-your-signage-vendor-is-attacked/",
